@@ -217,7 +217,7 @@ export default function Dashboard() {
         {page==="coupons"&&<><CouponReportsPanel key={sync==="guest"?"guest":"account"} reports={workspace.couponReports} canSave={sync==="ready"} save={save}/><TrackedCouponsPanel/><Coupons items={coupons} archive={archives} edit={setEditor}/></>}
         {page==="tasks"&&<Tasks workspace={workspace} edit={setEditor}/>}
         {page==="change-requests"&&<ChangeRequests/>}
-        <footer className="footer"><span><ShieldCheck size={16}/> MatchAnaliz AI · Sanal analiz ve model doğrulama</span><span><Clock3 size={15}/> Başlangıç arşivi · Kasım 2026</span></footer>
+        <footer className="footer"><span><ShieldCheck size={16}/> MatchAnaliz AI · Sanal analiz ve model doğrulama</span><a href="https://github.com/cigdemeren777-design/matchanaliz-ai-panel" target="_blank" rel="noopener noreferrer">Kaynak kodu (GitHub)</a><span><Clock3 size={15}/> Başlangıç arşivi · Kasım 2026</span></footer>
       </div>
     </main>
     {editor&&<EditorDialog key={JSON.stringify(editor)} editor={editor} close={()=>setEditor(null)} save={save} workspace={workspace} canSave={sync==="ready"} addModel={fixture=>setEditor({kind:"match",cohort:"forward",fixture})}/>}
