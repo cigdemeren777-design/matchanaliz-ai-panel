@@ -1,0 +1,25 @@
+{
+  "checkedAt": "2026-11-15T20:40:52.067177+00:00",
+  "businessMbsRule": {
+    "status": "confirmed-from-official-help",
+    "rule": "Coupon must satisfy the highest minimum-game count among included selections.",
+    "source": "https://www.iddaa.com/yardim/detay/mbs-nedir-en-az-kac-tane-mac-isaretlemek-gerekir-226"
+  },
+  "channelDifferences": {
+    "status": "confirmed-from-official-help",
+    "source": "https://www.iddaa.com/yardim/detay/kral-taci-ikonu-ne-anlama-gelir-13328"
+  },
+  "wireMbcMapping": {
+    "status": "inferred-not-officially-verified",
+    "implementation": "Preserve event and market mbc separately; apply the maximum known positive safe integer as a precaution. Explicit invalid/unknown constraint abstains; no lowering by an inferred market override."
+  },
+  "wireMarketStatus": {
+    "status": "not-officially-verified",
+    "implementation": "Accept numeric s=1 as operational hypothesis; reject explicit other values and do not use absent/unverified status for automatic quotes."
+  },
+  "priceFields": {
+    "used": "odd",
+    "woddMeaning": "not verified; no automatic replacement"
+  },
+  "liveProviderAccess": "CONNECT 403 in execution environment; not validated by mocked browser/API tests."
+}

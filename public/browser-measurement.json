@@ -1,0 +1,578 @@
+{
+  "sourceHashes": {
+    "app/dashboard.tsx": "1494ed6f889e382024a7b312f6a6e68e3bcdcffcae9371ac1944d2fb735d62db",
+    "app/globals.css": "44320e7b6065f12f24d0dc8db9419f70d9ea2122e904a189f74a478eb0d60678",
+    "app/layout.tsx": "5199f07a7c7704f4138c7e316a448dd518532ae26548f996f294e43921c21d5f",
+    "app/theme-script.ts": "7b3a917ed975ebcca92d8dce8f73df2040afb5621b7efa1f9a1ca12bf1ee9832",
+    "app/theme-toggle.tsx": "34a1d9d273a4958189a4fffc8dd9b66edfe121d85d1fb7c5f789876a9a359bd4",
+    "app/analysis/match-insights-panel.tsx": "c493fe8c6b421843d64c1f44522b36eb966e95481c707a0af93c19d0839ce659",
+    "app/analysis/iddaa-odds-panel.tsx": "93a7276c8b29191232fe1d4f6229d78a6fcafcb95453fbe1852c9d19acfcf86b"
+  },
+  "clientBundleSha256": "7afe9bc22b806a914f2707e9bbd735ee4a59a67679af30d55b48ba127cc3e117",
+  "measuredAt": "2026-11-15T20:38:43.285Z",
+  "apiState": "Mocked guest/unavailable; no signed-in user or real provider data.",
+  "scope": "Actual source React client components and CSS in real sandboxed Chromium, routed local fixture; API responses mocked (guest or unavailable). Not deployed Worker/session/provider validation, not an actual physical mobile device.",
+  "browser": "156.0.8078.79",
+  "cases": [
+    {
+      "width": 360,
+      "theme": "light",
+      "page": "overview",
+      "viewport": 360,
+      "rootWidth": 360,
+      "bodyWidth": 360,
+      "heading": "Genel bakış",
+      "overflow": 0
+    },
+    {
+      "width": 360,
+      "theme": "light",
+      "page": "analysis",
+      "viewport": 360,
+      "rootWidth": 360,
+      "bodyWidth": 360,
+      "heading": "Maç ve kupon analizi",
+      "overflow": 0
+    },
+    {
+      "width": 360,
+      "theme": "light",
+      "page": "upcoming",
+      "viewport": 360,
+      "rootWidth": 360,
+      "bodyWidth": 360,
+      "heading": "Beklenen Maçlar",
+      "overflow": 0
+    },
+    {
+      "width": 360,
+      "theme": "light",
+      "page": "history",
+      "viewport": 360,
+      "rootWidth": 360,
+      "bodyWidth": 360,
+      "heading": "500 maçlık geçmiş test",
+      "overflow": 0
+    },
+    {
+      "width": 360,
+      "theme": "light",
+      "page": "forward",
+      "viewport": 360,
+      "rootWidth": 360,
+      "bodyWidth": 360,
+      "heading": "500 maçlık ileriye dönük test",
+      "overflow": 0
+    },
+    {
+      "width": 360,
+      "theme": "light",
+      "page": "rounds",
+      "viewport": 360,
+      "rootWidth": 360,
+      "bodyWidth": 360,
+      "heading": "15 tahmin turu",
+      "overflow": 0
+    },
+    {
+      "width": 360,
+      "theme": "light",
+      "page": "matches",
+      "viewport": 360,
+      "rootWidth": 360,
+      "bodyWidth": 360,
+      "heading": "Maç kayıtları",
+      "overflow": 0
+    },
+    {
+      "width": 360,
+      "theme": "light",
+      "page": "coupons",
+      "viewport": 360,
+      "rootWidth": 360,
+      "bodyWidth": 360,
+      "heading": "Sanal kuponlar",
+      "overflow": 0
+    },
+    {
+      "width": 360,
+      "theme": "light",
+      "page": "tasks",
+      "viewport": 360,
+      "rootWidth": 360,
+      "bodyWidth": 360,
+      "heading": "Sonraki görevler",
+      "overflow": 0
+    },
+    {
+      "width": 360,
+      "theme": "light",
+      "page": "change-requests",
+      "viewport": 360,
+      "rootWidth": 360,
+      "bodyWidth": 360,
+      "heading": "İstek kutusu",
+      "overflow": 0
+    },
+    {
+      "width": 360,
+      "theme": "light",
+      "page": "component-fixture",
+      "viewport": 360,
+      "rootWidth": 360,
+      "bodyWidth": 360,
+      "overflow": 0
+    },
+    {
+      "width": 360,
+      "theme": "dark",
+      "page": "overview",
+      "viewport": 360,
+      "rootWidth": 360,
+      "bodyWidth": 360,
+      "heading": "Genel bakış",
+      "overflow": 0
+    },
+    {
+      "width": 360,
+      "theme": "dark",
+      "page": "analysis",
+      "viewport": 360,
+      "rootWidth": 360,
+      "bodyWidth": 360,
+      "heading": "Maç ve kupon analizi",
+      "overflow": 0
+    },
+    {
+      "width": 360,
+      "theme": "dark",
+      "page": "upcoming",
+      "viewport": 360,
+      "rootWidth": 360,
+      "bodyWidth": 360,
+      "heading": "Beklenen Maçlar",
+      "overflow": 0
+    },
+    {
+      "width": 360,
+      "theme": "dark",
+      "page": "history",
+      "viewport": 360,
+      "rootWidth": 360,
+      "bodyWidth": 360,
+      "heading": "500 maçlık geçmiş test",
+      "overflow": 0
+    },
+    {
+      "width": 360,
+      "theme": "dark",
+      "page": "forward",
+      "viewport": 360,
+      "rootWidth": 360,
+      "bodyWidth": 360,
+      "heading": "500 maçlık ileriye dönük test",
+      "overflow": 0
+    },
+    {
+      "width": 360,
+      "theme": "dark",
+      "page": "rounds",
+      "viewport": 360,
+      "rootWidth": 360,
+      "bodyWidth": 360,
+      "heading": "15 tahmin turu",
+      "overflow": 0
+    },
+    {
+      "width": 360,
+      "theme": "dark",
+      "page": "matches",
+      "viewport": 360,
+      "rootWidth": 360,
+      "bodyWidth": 360,
+      "heading": "Maç kayıtları",
+      "overflow": 0
+    },
+    {
+      "width": 360,
+      "theme": "dark",
+      "page": "coupons",
+      "viewport": 360,
+      "rootWidth": 360,
+      "bodyWidth": 360,
+      "heading": "Sanal kuponlar",
+      "overflow": 0
+    },
+    {
+      "width": 360,
+      "theme": "dark",
+      "page": "tasks",
+      "viewport": 360,
+      "rootWidth": 360,
+      "bodyWidth": 360,
+      "heading": "Sonraki görevler",
+      "overflow": 0
+    },
+    {
+      "width": 360,
+      "theme": "dark",
+      "page": "change-requests",
+      "viewport": 360,
+      "rootWidth": 360,
+      "bodyWidth": 360,
+      "heading": "İstek kutusu",
+      "overflow": 0
+    },
+    {
+      "width": 360,
+      "theme": "dark",
+      "page": "component-fixture",
+      "viewport": 360,
+      "rootWidth": 360,
+      "bodyWidth": 360,
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "theme": "light",
+      "page": "overview",
+      "viewport": 1280,
+      "rootWidth": 1280,
+      "bodyWidth": 1280,
+      "heading": "Genel bakış",
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "theme": "light",
+      "page": "analysis",
+      "viewport": 1280,
+      "rootWidth": 1280,
+      "bodyWidth": 1280,
+      "heading": "Maç ve kupon analizi",
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "theme": "light",
+      "page": "upcoming",
+      "viewport": 1280,
+      "rootWidth": 1280,
+      "bodyWidth": 1280,
+      "heading": "Beklenen Maçlar",
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "theme": "light",
+      "page": "history",
+      "viewport": 1280,
+      "rootWidth": 1280,
+      "bodyWidth": 1280,
+      "heading": "500 maçlık geçmiş test",
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "theme": "light",
+      "page": "forward",
+      "viewport": 1280,
+      "rootWidth": 1280,
+      "bodyWidth": 1280,
+      "heading": "500 maçlık ileriye dönük test",
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "theme": "light",
+      "page": "rounds",
+      "viewport": 1280,
+      "rootWidth": 1280,
+      "bodyWidth": 1280,
+      "heading": "15 tahmin turu",
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "theme": "light",
+      "page": "matches",
+      "viewport": 1280,
+      "rootWidth": 1280,
+      "bodyWidth": 1280,
+      "heading": "Maç kayıtları",
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "theme": "light",
+      "page": "coupons",
+      "viewport": 1280,
+      "rootWidth": 1280,
+      "bodyWidth": 1280,
+      "heading": "Sanal kuponlar",
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "theme": "light",
+      "page": "tasks",
+      "viewport": 1280,
+      "rootWidth": 1280,
+      "bodyWidth": 1280,
+      "heading": "Sonraki görevler",
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "theme": "light",
+      "page": "change-requests",
+      "viewport": 1280,
+      "rootWidth": 1280,
+      "bodyWidth": 1280,
+      "heading": "İstek kutusu",
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "theme": "light",
+      "page": "component-fixture",
+      "viewport": 1280,
+      "rootWidth": 1280,
+      "bodyWidth": 1280,
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "theme": "dark",
+      "page": "overview",
+      "viewport": 1280,
+      "rootWidth": 1280,
+      "bodyWidth": 1280,
+      "heading": "Genel bakış",
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "theme": "dark",
+      "page": "analysis",
+      "viewport": 1280,
+      "rootWidth": 1280,
+      "bodyWidth": 1280,
+      "heading": "Maç ve kupon analizi",
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "theme": "dark",
+      "page": "upcoming",
+      "viewport": 1280,
+      "rootWidth": 1280,
+      "bodyWidth": 1280,
+      "heading": "Beklenen Maçlar",
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "theme": "dark",
+      "page": "history",
+      "viewport": 1280,
+      "rootWidth": 1280,
+      "bodyWidth": 1280,
+      "heading": "500 maçlık geçmiş test",
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "theme": "dark",
+      "page": "forward",
+      "viewport": 1280,
+      "rootWidth": 1280,
+      "bodyWidth": 1280,
+      "heading": "500 maçlık ileriye dönük test",
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "theme": "dark",
+      "page": "rounds",
+      "viewport": 1280,
+      "rootWidth": 1280,
+      "bodyWidth": 1280,
+      "heading": "15 tahmin turu",
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "theme": "dark",
+      "page": "matches",
+      "viewport": 1280,
+      "rootWidth": 1280,
+      "bodyWidth": 1280,
+      "heading": "Maç kayıtları",
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "theme": "dark",
+      "page": "coupons",
+      "viewport": 1280,
+      "rootWidth": 1280,
+      "bodyWidth": 1280,
+      "heading": "Sanal kuponlar",
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "theme": "dark",
+      "page": "tasks",
+      "viewport": 1280,
+      "rootWidth": 1280,
+      "bodyWidth": 1280,
+      "heading": "Sonraki görevler",
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "theme": "dark",
+      "page": "change-requests",
+      "viewport": 1280,
+      "rootWidth": 1280,
+      "bodyWidth": 1280,
+      "heading": "İstek kutusu",
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "theme": "dark",
+      "page": "component-fixture",
+      "viewport": 1280,
+      "rootWidth": 1280,
+      "bodyWidth": 1280,
+      "overflow": 0
+    }
+  ],
+  "themeChecks": [
+    {
+      "width": 360,
+      "initial": "light",
+      "paintSamples": [
+        {
+          "name": "first-paint",
+          "theme": "light",
+          "background": "rgb(245, 247, 251)"
+        },
+        {
+          "name": "first-contentful-paint",
+          "theme": "light",
+          "background": "rgb(245, 247, 251)"
+        }
+      ],
+      "toggled": "dark",
+      "persisted": true
+    },
+    {
+      "width": 360,
+      "initial": "dark",
+      "paintSamples": [
+        {
+          "name": "first-paint",
+          "theme": "dark",
+          "background": "rgb(16, 23, 38)"
+        },
+        {
+          "name": "first-contentful-paint",
+          "theme": "dark",
+          "background": "rgb(16, 23, 38)"
+        }
+      ],
+      "toggled": "light",
+      "persisted": true
+    },
+    {
+      "width": 1280,
+      "initial": "light",
+      "paintSamples": [
+        {
+          "name": "first-paint",
+          "theme": "light",
+          "background": "rgb(245, 247, 251)"
+        },
+        {
+          "name": "first-contentful-paint",
+          "theme": "light",
+          "background": "rgb(245, 247, 251)"
+        }
+      ],
+      "toggled": "dark",
+      "persisted": true
+    },
+    {
+      "width": 1280,
+      "initial": "dark",
+      "paintSamples": [
+        {
+          "name": "first-paint",
+          "theme": "dark",
+          "background": "rgb(16, 23, 38)"
+        },
+        {
+          "name": "first-contentful-paint",
+          "theme": "dark",
+          "background": "rgb(16, 23, 38)"
+        }
+      ],
+      "toggled": "light",
+      "persisted": true
+    }
+  ],
+  "fixtureChecks": [
+    {
+      "width": 360,
+      "theme": "light",
+      "confirmedSquadRows": [
+        11,
+        11
+      ],
+      "playerSections": 1,
+      "eventConstraint": 1,
+      "marketConstraint": 3,
+      "mockData": true
+    },
+    {
+      "width": 360,
+      "theme": "dark",
+      "confirmedSquadRows": [
+        11,
+        11
+      ],
+      "playerSections": 1,
+      "eventConstraint": 1,
+      "marketConstraint": 3,
+      "mockData": true
+    },
+    {
+      "width": 1280,
+      "theme": "light",
+      "confirmedSquadRows": [
+        11,
+        11
+      ],
+      "playerSections": 1,
+      "eventConstraint": 1,
+      "marketConstraint": 3,
+      "mockData": true
+    },
+    {
+      "width": 1280,
+      "theme": "dark",
+      "confirmedSquadRows": [
+        11,
+        11
+      ],
+      "playerSections": 1,
+      "eventConstraint": 1,
+      "marketConstraint": 3,
+      "mockData": true
+    }
+  ]
+}

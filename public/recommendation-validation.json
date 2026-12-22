@@ -1,0 +1,1331 @@
+{
+  "generatedAt": "2026-11-15T20:14:51.498Z",
+  "sourceRepository": "https://github.com/Char2mant/futbol-veri-aynasi",
+  "sourceCommit": "920eb5b49593d7c81e6975e19a5186d8c8686819",
+  "sources": [
+    {
+      "season": "2425",
+      "league": "E0",
+      "path": "data/fd/2425/E0.csv",
+      "sha256": "d0c8ce4a96d886cf60cf101f570f4a3893844226f91c7bd769eb568c49edbfa4"
+    },
+    {
+      "season": "2425",
+      "league": "D1",
+      "path": "data/fd/2425/D1.csv",
+      "sha256": "a295c58033cfe6393cbbc28f7db85671839b960c5f1153fd3678e20ad2adb92e"
+    },
+    {
+      "season": "2425",
+      "league": "I1",
+      "path": "data/fd/2425/I1.csv",
+      "sha256": "79d87a5b18771e066ac7419b7876bfd9771a68ca117a9712375d6bc9685abee3"
+    },
+    {
+      "season": "2425",
+      "league": "SP1",
+      "path": "data/fd/2425/SP1.csv",
+      "sha256": "c086e96d6a53f6e6c0fce4e35db0d1728c773b4362323da0161a34769e315a36"
+    },
+    {
+      "season": "2425",
+      "league": "F1",
+      "path": "data/fd/2425/F1.csv",
+      "sha256": "fe6ae6a0c30d05f0ac88e0fc4a31452c7203e2b444703dfa941e22f38f20ab63"
+    },
+    {
+      "season": "2425",
+      "league": "T1",
+      "path": "data/fd/2425/T1.csv",
+      "sha256": "fd91680cc815f356c94fdd733078431ca771707305994ec49c5f1270cf9c9f5c"
+    },
+    {
+      "season": "2526",
+      "league": "E0",
+      "path": "data/fd/2526/E0.csv",
+      "sha256": "3e3a8352f9ada6789c508d6ca184424421fed56a30400904a4a327c583407e62"
+    },
+    {
+      "season": "2526",
+      "league": "D1",
+      "path": "data/fd/2526/D1.csv",
+      "sha256": "618301a4b39918225a8ccc57f0f839d675e1abd92fa3a3ccd9a67acd7c79dd7f"
+    },
+    {
+      "season": "2526",
+      "league": "I1",
+      "path": "data/fd/2526/I1.csv",
+      "sha256": "709ae279617d16af226312bcceac941e71241745ddaf950bdac2b83afad4fcbb"
+    },
+    {
+      "season": "2526",
+      "league": "SP1",
+      "path": "data/fd/2526/SP1.csv",
+      "sha256": "4ca2e285f3ee0702f6bc55fcaa4f5a15cb3aef6220735a1d15398131e21d63f5"
+    },
+    {
+      "season": "2526",
+      "league": "F1",
+      "path": "data/fd/2526/F1.csv",
+      "sha256": "898b7ddcd373cfe955ae353b1a98cf7f1c8757ca10b69d53039f4e098e88f192"
+    },
+    {
+      "season": "2526",
+      "league": "T1",
+      "path": "data/fd/2526/T1.csv",
+      "sha256": "d35e97d42b53ca870b13683da3998aa2758eeb43280fbe71d5d935bae47cdd23"
+    }
+  ],
+  "baselineSiteVersion": 35,
+  "baselineCommit": "055a6d43cd463f87355e21c1d98f1362dccc5dcf",
+  "policy": {
+    "minimumLegProbability": 0.6,
+    "minimumCouponProbability": 0.4,
+    "minimumOdds": 2,
+    "maximumOdds": 3,
+    "minimumTeamMatches": 5,
+    "fullTimeGoalLines": [
+      1.5,
+      2.5,
+      3.5
+    ],
+    "firstHalfGoalLines": [
+      0.5,
+      1.5
+    ]
+  },
+  "priorAvailableFrom": "2026-06-01T00:00:00.000Z",
+  "diagnosticSeason": "2024/25",
+  "holdoutSeason": "2025/26",
+  "diagnostic": {
+    "sourceMatches": 2094,
+    "eligibleMatches": 1726,
+    "noModelMatches": 368,
+    "newNoAlternativeMatches": 0,
+    "byLeague": {
+      "E0": {
+        "sourceMatches": 380,
+        "eligibleMatches": 320
+      },
+      "D1": {
+        "sourceMatches": 306,
+        "eligibleMatches": 250
+      },
+      "I1": {
+        "sourceMatches": 380,
+        "eligibleMatches": 315
+      },
+      "SP1": {
+        "sourceMatches": 380,
+        "eligibleMatches": 314
+      },
+      "F1": {
+        "sourceMatches": 306,
+        "eligibleMatches": 247
+      },
+      "T1": {
+        "sourceMatches": 342,
+        "eligibleMatches": 280
+      }
+    },
+    "ratingPathCounts": {
+      "priorBacked": 0,
+      "seasonOnly": 1725,
+      "venuePoisson": 1
+    },
+    "legacyTopThree": {
+      "n": 5176,
+      "hits": 4793,
+      "hitRate": 0.9260046367851623,
+      "brier": 0.058212518803069525,
+      "meanProbability": 0.9185383934573061,
+      "calibrationGap": -0.00746624332785617,
+      "markets": {
+        "12": 802,
+        "under-8.5": 1693,
+        "iy-under-4.5": 1722,
+        "x2": 270,
+        "1x": 654,
+        "over-0.5": 33,
+        "iy-1x": 2
+      },
+      "under": {
+        "n": 1693,
+        "hits": 1688,
+        "hitRate": 0.9970466627288836,
+        "brier": 0.0029543778183136076,
+        "meanProbability": 0.9961569412287006,
+        "calibrationGap": -0.0008897215001830716
+      },
+      "over": {
+        "n": 33,
+        "hits": 33,
+        "hitRate": 1,
+        "brier": 0.00032405905476095556,
+        "meanProbability": 0.9824770001796524,
+        "calibrationGap": -0.01752299982034755
+      },
+      "firstHalfUnder": {
+        "n": 1722,
+        "hits": 1703,
+        "hitRate": 0.9889663182346109,
+        "brier": 0.010961063969981453,
+        "meanProbability": 0.9874303621834517,
+        "calibrationGap": -0.001535956051159193
+      },
+      "firstHalfOver": {
+        "n": 0,
+        "hits": 0,
+        "hitRate": null,
+        "brier": null,
+        "meanProbability": null,
+        "calibrationGap": null
+      }
+    },
+    "newTopThree": {
+      "n": 5176,
+      "hits": 4102,
+      "hitRate": 0.7925038639876353,
+      "brier": 0.16243160096820264,
+      "meanProbability": 0.7979646625916825,
+      "calibrationGap": 0.005460798604047246,
+      "markets": {
+        "12": 802,
+        "iy-x2": 152,
+        "x2": 270,
+        "over-1.5": 1231,
+        "1x": 654,
+        "iy-1x": 358,
+        "iy-over-0.5": 304,
+        "iy-no-btts": 910,
+        "under-3.5": 495
+      },
+      "under": {
+        "n": 495,
+        "hits": 381,
+        "hitRate": 0.7696969696969697,
+        "brier": 0.17444426860471826,
+        "meanProbability": 0.7891330238306519,
+        "calibrationGap": 0.019436054133682212
+      },
+      "over": {
+        "n": 1231,
+        "hits": 961,
+        "hitRate": 0.7806661251015434,
+        "brier": 0.1715639854717005,
+        "meanProbability": 0.8145720054423057,
+        "calibrationGap": 0.03390588034076225
+      },
+      "firstHalfUnder": {
+        "n": 0,
+        "hits": 0,
+        "hitRate": null,
+        "brier": null,
+        "meanProbability": null,
+        "calibrationGap": null
+      },
+      "firstHalfOver": {
+        "n": 304,
+        "hits": 230,
+        "hitRate": 0.756578947368421,
+        "brier": 0.18423789009192149,
+        "meanProbability": 0.7885157391721315,
+        "calibrationGap": 0.03193679180371045
+      }
+    },
+    "legacyDirectionLeaders": {
+      "under": {
+        "n": 1726,
+        "hits": 1721,
+        "hitRate": 0.9971031286210892,
+        "brier": 0.002922503811237189,
+        "meanProbability": 0.9955837240985836,
+        "calibrationGap": -0.0015194045225055408,
+        "markets": {
+          "under-8.5": 1726
+        },
+        "under": {
+          "n": 1726,
+          "hits": 1721,
+          "hitRate": 0.9971031286210892,
+          "brier": 0.002922503811237189,
+          "meanProbability": 0.9955837240985836,
+          "calibrationGap": -0.0015194045225055408
+        },
+        "over": {
+          "n": 0,
+          "hits": 0,
+          "hitRate": null,
+          "brier": null,
+          "meanProbability": null,
+          "calibrationGap": null
+        },
+        "firstHalfUnder": {
+          "n": 0,
+          "hits": 0,
+          "hitRate": null,
+          "brier": null,
+          "meanProbability": null,
+          "calibrationGap": null
+        },
+        "firstHalfOver": {
+          "n": 0,
+          "hits": 0,
+          "hitRate": null,
+          "brier": null,
+          "meanProbability": null,
+          "calibrationGap": null
+        }
+      },
+      "over": {
+        "n": 1726,
+        "hits": 1634,
+        "hitRate": 0.9466975666280417,
+        "brier": 0.05117355999168814,
+        "meanProbability": 0.9285489564241245,
+        "calibrationGap": -0.018148610203917226,
+        "markets": {
+          "over-0.5": 1726
+        },
+        "under": {
+          "n": 0,
+          "hits": 0,
+          "hitRate": null,
+          "brier": null,
+          "meanProbability": null,
+          "calibrationGap": null
+        },
+        "over": {
+          "n": 1726,
+          "hits": 1634,
+          "hitRate": 0.9466975666280417,
+          "brier": 0.05117355999168814,
+          "meanProbability": 0.9285489564241245,
+          "calibrationGap": -0.018148610203917226
+        },
+        "firstHalfUnder": {
+          "n": 0,
+          "hits": 0,
+          "hitRate": null,
+          "brier": null,
+          "meanProbability": null,
+          "calibrationGap": null
+        },
+        "firstHalfOver": {
+          "n": 0,
+          "hits": 0,
+          "hitRate": null,
+          "brier": null,
+          "meanProbability": null,
+          "calibrationGap": null
+        }
+      }
+    },
+    "newCentralLineShortlists": {
+      "under": {
+        "n": 155,
+        "hits": 83,
+        "hitRate": 0.535483870967742,
+        "brier": 0.25991330874209334,
+        "meanProbability": 0.6416979239211629,
+        "calibrationGap": 0.1062140529534209,
+        "markets": {
+          "under-2.5": 155
+        },
+        "under": {
+          "n": 155,
+          "hits": 83,
+          "hitRate": 0.535483870967742,
+          "brier": 0.25991330874209334,
+          "meanProbability": 0.6416979239211629,
+          "calibrationGap": 0.1062140529534209
+        },
+        "over": {
+          "n": 0,
+          "hits": 0,
+          "hitRate": null,
+          "brier": null,
+          "meanProbability": null,
+          "calibrationGap": null
+        },
+        "firstHalfUnder": {
+          "n": 0,
+          "hits": 0,
+          "hitRate": null,
+          "brier": null,
+          "meanProbability": null,
+          "calibrationGap": null
+        },
+        "firstHalfOver": {
+          "n": 0,
+          "hits": 0,
+          "hitRate": null,
+          "brier": null,
+          "meanProbability": null,
+          "calibrationGap": null
+        }
+      },
+      "over": {
+        "n": 502,
+        "hits": 311,
+        "hitRate": 0.6195219123505976,
+        "brier": 0.23464850784368885,
+        "meanProbability": 0.6679611696830267,
+        "calibrationGap": 0.04843925733242904,
+        "markets": {
+          "over-2.5": 502
+        },
+        "under": {
+          "n": 0,
+          "hits": 0,
+          "hitRate": null,
+          "brier": null,
+          "meanProbability": null,
+          "calibrationGap": null
+        },
+        "over": {
+          "n": 502,
+          "hits": 311,
+          "hitRate": 0.6195219123505976,
+          "brier": 0.23464850784368885,
+          "meanProbability": 0.6679611696830267,
+          "calibrationGap": 0.04843925733242904
+        },
+        "firstHalfUnder": {
+          "n": 0,
+          "hits": 0,
+          "hitRate": null,
+          "brier": null,
+          "meanProbability": null,
+          "calibrationGap": null
+        },
+        "firstHalfOver": {
+          "n": 0,
+          "hits": 0,
+          "hitRate": null,
+          "brier": null,
+          "meanProbability": null,
+          "calibrationGap": null
+        }
+      }
+    },
+    "fixedEventsUnchangedModel": {
+      "under2_5": {
+        "n": 1726,
+        "hits": 806,
+        "hitRate": 0.46697566628041715,
+        "brier": 0.24592329231012952,
+        "meanProbability": 0.46024967072047157,
+        "calibrationGap": -0.0067259955599455745,
+        "markets": {
+          "under-2.5": 1726
+        },
+        "under": {
+          "n": 1726,
+          "hits": 806,
+          "hitRate": 0.46697566628041715,
+          "brier": 0.24592329231012952,
+          "meanProbability": 0.46024967072047157,
+          "calibrationGap": -0.0067259955599455745
+        },
+        "over": {
+          "n": 0,
+          "hits": 0,
+          "hitRate": null,
+          "brier": null,
+          "meanProbability": null,
+          "calibrationGap": null
+        },
+        "firstHalfUnder": {
+          "n": 0,
+          "hits": 0,
+          "hitRate": null,
+          "brier": null,
+          "meanProbability": null,
+          "calibrationGap": null
+        },
+        "firstHalfOver": {
+          "n": 0,
+          "hits": 0,
+          "hitRate": null,
+          "brier": null,
+          "meanProbability": null,
+          "calibrationGap": null
+        }
+      },
+      "over2_5": {
+        "n": 1726,
+        "hits": 920,
+        "hitRate": 0.5330243337195828,
+        "brier": 0.24592329231012944,
+        "meanProbability": 0.539750329279529,
+        "calibrationGap": 0.006725995559946241,
+        "markets": {
+          "over-2.5": 1726
+        },
+        "under": {
+          "n": 0,
+          "hits": 0,
+          "hitRate": null,
+          "brier": null,
+          "meanProbability": null,
+          "calibrationGap": null
+        },
+        "over": {
+          "n": 1726,
+          "hits": 920,
+          "hitRate": 0.5330243337195828,
+          "brier": 0.24592329231012944,
+          "meanProbability": 0.539750329279529,
+          "calibrationGap": 0.006725995559946241
+        },
+        "firstHalfUnder": {
+          "n": 0,
+          "hits": 0,
+          "hitRate": null,
+          "brier": null,
+          "meanProbability": null,
+          "calibrationGap": null
+        },
+        "firstHalfOver": {
+          "n": 0,
+          "hits": 0,
+          "hitRate": null,
+          "brier": null,
+          "meanProbability": null,
+          "calibrationGap": null
+        }
+      }
+    },
+    "examples": [
+      {
+        "league": "E0",
+        "date": "2024-10-05",
+        "home": "Crystal Palace",
+        "away": "Liverpool",
+        "old": [
+          {
+            "market": "under-8.5",
+            "p": 0.9981500520210652
+          },
+          {
+            "market": "iy-under-4.5",
+            "p": 0.9883011513236637
+          },
+          {
+            "market": "x2",
+            "p": 0.8161254545276132
+          }
+        ],
+        "new": [
+          {
+            "market": "iy-x2",
+            "p": 0.8204280961418813
+          },
+          {
+            "market": "x2",
+            "p": 0.8161254545276132
+          },
+          {
+            "market": "over-1.5",
+            "p": 0.7576836147347045
+          }
+        ]
+      },
+      {
+        "league": "E0",
+        "date": "2024-10-05",
+        "home": "Arsenal",
+        "away": "Southampton",
+        "old": [
+          {
+            "market": "under-8.5",
+            "p": 0.9922500837402956
+          },
+          {
+            "market": "iy-under-4.5",
+            "p": 0.9725045027704594
+          },
+          {
+            "market": "1x",
+            "p": 0.8513315162628228
+          }
+        ],
+        "new": [
+          {
+            "market": "over-1.5",
+            "p": 0.855524922869516
+          },
+          {
+            "market": "1x",
+            "p": 0.8513315162628228
+          },
+          {
+            "market": "iy-1x",
+            "p": 0.8360374408377731
+          }
+        ]
+      },
+      {
+        "league": "E0",
+        "date": "2024-10-05",
+        "home": "Brentford",
+        "away": "Wolves",
+        "old": [
+          {
+            "market": "under-8.5",
+            "p": 0.9931506636744941
+          },
+          {
+            "market": "iy-under-4.5",
+            "p": 0.9744771182004766
+          },
+          {
+            "market": "12",
+            "p": 0.754598915634915
+          }
+        ],
+        "new": [
+          {
+            "market": "over-1.5",
+            "p": 0.8488291847399897
+          },
+          {
+            "market": "iy-over-0.5",
+            "p": 0.8026074316342702
+          },
+          {
+            "market": "12",
+            "p": 0.754598915634915
+          }
+        ]
+      },
+      {
+        "league": "E0",
+        "date": "2024-10-05",
+        "home": "Leicester",
+        "away": "Bournemouth",
+        "old": [
+          {
+            "market": "under-8.5",
+            "p": 0.9896130995653022
+          },
+          {
+            "market": "iy-under-4.5",
+            "p": 0.9671742162475556
+          },
+          {
+            "market": "12",
+            "p": 0.7750928664609121
+          }
+        ],
+        "new": [
+          {
+            "market": "over-1.5",
+            "p": 0.8742902118181162
+          },
+          {
+            "market": "iy-over-0.5",
+            "p": 0.8242995457213984
+          },
+          {
+            "market": "12",
+            "p": 0.7750928664609121
+          }
+        ]
+      },
+      {
+        "league": "E0",
+        "date": "2024-10-05",
+        "home": "Man City",
+        "away": "Fulham",
+        "old": [
+          {
+            "market": "under-8.5",
+            "p": 0.9973336998234531
+          },
+          {
+            "market": "iy-under-4.5",
+            "p": 0.985474715919957
+          },
+          {
+            "market": "12",
+            "p": 0.7360981277101257
+          }
+        ],
+        "new": [
+          {
+            "market": "over-1.5",
+            "p": 0.784810436041721
+          },
+          {
+            "market": "iy-over-0.5",
+            "p": 0.7528159008052335
+          },
+          {
+            "market": "12",
+            "p": 0.7360981277101257
+          }
+        ]
+      },
+      {
+        "league": "E0",
+        "date": "2024-10-05",
+        "home": "Everton",
+        "away": "Newcastle",
+        "old": [
+          {
+            "market": "under-8.5",
+            "p": 0.9969858510912777
+          },
+          {
+            "market": "iy-under-4.5",
+            "p": 0.9843774620103731
+          },
+          {
+            "market": "12",
+            "p": 0.7399717239566871
+          }
+        ],
+        "new": [
+          {
+            "market": "over-1.5",
+            "p": 0.7934526873462621
+          },
+          {
+            "market": "iy-over-0.5",
+            "p": 0.7593311826453762
+          },
+          {
+            "market": "12",
+            "p": 0.7399717239566871
+          }
+        ]
+      }
+    ]
+  },
+  "holdout": {
+    "sourceMatches": 2058,
+    "eligibleMatches": 1698,
+    "noModelMatches": 360,
+    "newNoAlternativeMatches": 0,
+    "byLeague": {
+      "E0": {
+        "sourceMatches": 380,
+        "eligibleMatches": 320
+      },
+      "D1": {
+        "sourceMatches": 306,
+        "eligibleMatches": 248
+      },
+      "I1": {
+        "sourceMatches": 380,
+        "eligibleMatches": 317
+      },
+      "SP1": {
+        "sourceMatches": 380,
+        "eligibleMatches": 314
+      },
+      "F1": {
+        "sourceMatches": 306,
+        "eligibleMatches": 251
+      },
+      "T1": {
+        "sourceMatches": 306,
+        "eligibleMatches": 248
+      }
+    },
+    "ratingPathCounts": {
+      "priorBacked": 0,
+      "seasonOnly": 1696,
+      "venuePoisson": 2
+    },
+    "legacyTopThree": {
+      "n": 5094,
+      "hits": 4702,
+      "hitRate": 0.923046721633294,
+      "brier": 0.05914233674086755,
+      "meanProbability": 0.9195037245679536,
+      "calibrationGap": -0.0035429970653404474,
+      "markets": {
+        "12": 656,
+        "under-8.5": 1680,
+        "iy-under-4.5": 1697,
+        "1x": 778,
+        "x2": 264,
+        "over-0.5": 18,
+        "iy-1x": 1
+      },
+      "under": {
+        "n": 1680,
+        "hits": 1677,
+        "hitRate": 0.9982142857142857,
+        "brier": 0.0017848129178599148,
+        "meanProbability": 0.9969684524712918,
+        "calibrationGap": -0.0012458332429938768
+      },
+      "over": {
+        "n": 18,
+        "hits": 18,
+        "hitRate": 1,
+        "brier": 0.0002689901501182958,
+        "meanProbability": 0.9840103913149767,
+        "calibrationGap": -0.015989608685023304
+      },
+      "firstHalfUnder": {
+        "n": 1697,
+        "hits": 1687,
+        "hitRate": 0.9941072480848556,
+        "brier": 0.005886350798136412,
+        "meanProbability": 0.9911843612333114,
+        "calibrationGap": -0.002922886851544182
+      },
+      "firstHalfOver": {
+        "n": 0,
+        "hits": 0,
+        "hitRate": null,
+        "brier": null,
+        "meanProbability": null,
+        "calibrationGap": null
+      }
+    },
+    "newTopThree": {
+      "n": 5094,
+      "hits": 4053,
+      "hitRate": 0.7956419316843345,
+      "brier": 0.16145387686703747,
+      "meanProbability": 0.7984282603973307,
+      "calibrationGap": 0.002786328712996222,
+      "markets": {
+        "12": 656,
+        "iy-no-btts": 1132,
+        "over-1.5": 1060,
+        "1x": 778,
+        "under-3.5": 638,
+        "iy-1x": 360,
+        "x2": 264,
+        "iy-over-0.5": 102,
+        "iy-x2": 104
+      },
+      "under": {
+        "n": 638,
+        "hits": 495,
+        "hitRate": 0.7758620689655172,
+        "brier": 0.17591840566410755,
+        "meanProbability": 0.7899854633483564,
+        "calibrationGap": 0.01412339438283916
+      },
+      "over": {
+        "n": 1060,
+        "hits": 857,
+        "hitRate": 0.8084905660377358,
+        "brier": 0.15476867079279058,
+        "meanProbability": 0.8049308390468431,
+        "calibrationGap": -0.0035597269908926865
+      },
+      "firstHalfUnder": {
+        "n": 0,
+        "hits": 0,
+        "hitRate": null,
+        "brier": null,
+        "meanProbability": null,
+        "calibrationGap": null
+      },
+      "firstHalfOver": {
+        "n": 102,
+        "hits": 77,
+        "hitRate": 0.7549019607843137,
+        "brier": 0.18682157715672953,
+        "meanProbability": 0.7778800324446199,
+        "calibrationGap": 0.022978071660306187
+      }
+    },
+    "legacyDirectionLeaders": {
+      "under": {
+        "n": 1698,
+        "hits": 1694,
+        "hitRate": 0.9976442873969376,
+        "brier": 0.0023268421205809155,
+        "meanProbability": 0.9966150912581057,
+        "calibrationGap": -0.0010291961388319004,
+        "markets": {
+          "under-8.5": 1698
+        },
+        "under": {
+          "n": 1698,
+          "hits": 1694,
+          "hitRate": 0.9976442873969376,
+          "brier": 0.0023268421205809155,
+          "meanProbability": 0.9966150912581057,
+          "calibrationGap": -0.0010291961388319004
+        },
+        "over": {
+          "n": 0,
+          "hits": 0,
+          "hitRate": null,
+          "brier": null,
+          "meanProbability": null,
+          "calibrationGap": null
+        },
+        "firstHalfUnder": {
+          "n": 0,
+          "hits": 0,
+          "hitRate": null,
+          "brier": null,
+          "meanProbability": null,
+          "calibrationGap": null
+        },
+        "firstHalfOver": {
+          "n": 0,
+          "hits": 0,
+          "hitRate": null,
+          "brier": null,
+          "meanProbability": null,
+          "calibrationGap": null
+        }
+      },
+      "over": {
+        "n": 1698,
+        "hits": 1578,
+        "hitRate": 0.9293286219081273,
+        "brier": 0.06534341976753041,
+        "meanProbability": 0.9218426181183107,
+        "calibrationGap": -0.007486003789816564,
+        "markets": {
+          "over-0.5": 1698
+        },
+        "under": {
+          "n": 0,
+          "hits": 0,
+          "hitRate": null,
+          "brier": null,
+          "meanProbability": null,
+          "calibrationGap": null
+        },
+        "over": {
+          "n": 1698,
+          "hits": 1578,
+          "hitRate": 0.9293286219081273,
+          "brier": 0.06534341976753041,
+          "meanProbability": 0.9218426181183107,
+          "calibrationGap": -0.007486003789816564
+        },
+        "firstHalfUnder": {
+          "n": 0,
+          "hits": 0,
+          "hitRate": null,
+          "brier": null,
+          "meanProbability": null,
+          "calibrationGap": null
+        },
+        "firstHalfOver": {
+          "n": 0,
+          "hits": 0,
+          "hitRate": null,
+          "brier": null,
+          "meanProbability": null,
+          "calibrationGap": null
+        }
+      }
+    },
+    "newCentralLineShortlists": {
+      "under": {
+        "n": 223,
+        "hits": 127,
+        "hitRate": 0.5695067264573991,
+        "brier": 0.2507736523485866,
+        "meanProbability": 0.6397916777305328,
+        "calibrationGap": 0.07028495127313372,
+        "markets": {
+          "under-2.5": 223
+        },
+        "under": {
+          "n": 223,
+          "hits": 127,
+          "hitRate": 0.5695067264573991,
+          "brier": 0.2507736523485866,
+          "meanProbability": 0.6397916777305328,
+          "calibrationGap": 0.07028495127313372
+        },
+        "over": {
+          "n": 0,
+          "hits": 0,
+          "hitRate": null,
+          "brier": null,
+          "meanProbability": null,
+          "calibrationGap": null
+        },
+        "firstHalfUnder": {
+          "n": 0,
+          "hits": 0,
+          "hitRate": null,
+          "brier": null,
+          "meanProbability": null,
+          "calibrationGap": null
+        },
+        "firstHalfOver": {
+          "n": 0,
+          "hits": 0,
+          "hitRate": null,
+          "brier": null,
+          "meanProbability": null,
+          "calibrationGap": null
+        }
+      },
+      "over": {
+        "n": 341,
+        "hits": 204,
+        "hitRate": 0.5982404692082112,
+        "brier": 0.24321849554140423,
+        "meanProbability": 0.6617561415276647,
+        "calibrationGap": 0.06351567231945354,
+        "markets": {
+          "over-2.5": 341
+        },
+        "under": {
+          "n": 0,
+          "hits": 0,
+          "hitRate": null,
+          "brier": null,
+          "meanProbability": null,
+          "calibrationGap": null
+        },
+        "over": {
+          "n": 341,
+          "hits": 204,
+          "hitRate": 0.5982404692082112,
+          "brier": 0.24321849554140423,
+          "meanProbability": 0.6617561415276647,
+          "calibrationGap": 0.06351567231945354
+        },
+        "firstHalfUnder": {
+          "n": 0,
+          "hits": 0,
+          "hitRate": null,
+          "brier": null,
+          "meanProbability": null,
+          "calibrationGap": null
+        },
+        "firstHalfOver": {
+          "n": 0,
+          "hits": 0,
+          "hitRate": null,
+          "brier": null,
+          "meanProbability": null,
+          "calibrationGap": null
+        }
+      }
+    },
+    "fixedEventsUnchangedModel": {
+      "under2_5": {
+        "n": 1698,
+        "hits": 785,
+        "hitRate": 0.4623085983510012,
+        "brier": 0.2467432905222577,
+        "meanProbability": 0.4857461319753852,
+        "calibrationGap": 0.023437533624384,
+        "markets": {
+          "under-2.5": 1698
+        },
+        "under": {
+          "n": 1698,
+          "hits": 785,
+          "hitRate": 0.4623085983510012,
+          "brier": 0.2467432905222577,
+          "meanProbability": 0.4857461319753852,
+          "calibrationGap": 0.023437533624384
+        },
+        "over": {
+          "n": 0,
+          "hits": 0,
+          "hitRate": null,
+          "brier": null,
+          "meanProbability": null,
+          "calibrationGap": null
+        },
+        "firstHalfUnder": {
+          "n": 0,
+          "hits": 0,
+          "hitRate": null,
+          "brier": null,
+          "meanProbability": null,
+          "calibrationGap": null
+        },
+        "firstHalfOver": {
+          "n": 0,
+          "hits": 0,
+          "hitRate": null,
+          "brier": null,
+          "meanProbability": null,
+          "calibrationGap": null
+        }
+      },
+      "over2_5": {
+        "n": 1698,
+        "hits": 913,
+        "hitRate": 0.5376914016489989,
+        "brier": 0.24674329052225774,
+        "meanProbability": 0.5142538680246153,
+        "calibrationGap": -0.02343753362438361,
+        "markets": {
+          "over-2.5": 1698
+        },
+        "under": {
+          "n": 0,
+          "hits": 0,
+          "hitRate": null,
+          "brier": null,
+          "meanProbability": null,
+          "calibrationGap": null
+        },
+        "over": {
+          "n": 1698,
+          "hits": 913,
+          "hitRate": 0.5376914016489989,
+          "brier": 0.24674329052225774,
+          "meanProbability": 0.5142538680246153,
+          "calibrationGap": -0.02343753362438361
+        },
+        "firstHalfUnder": {
+          "n": 0,
+          "hits": 0,
+          "hitRate": null,
+          "brier": null,
+          "meanProbability": null,
+          "calibrationGap": null
+        },
+        "firstHalfOver": {
+          "n": 0,
+          "hits": 0,
+          "hitRate": null,
+          "brier": null,
+          "meanProbability": null,
+          "calibrationGap": null
+        }
+      }
+    },
+    "examples": [
+      {
+        "league": "E0",
+        "date": "2025-10-03",
+        "home": "Bournemouth",
+        "away": "Fulham",
+        "old": [
+          {
+            "market": "under-8.5",
+            "p": 0.9981176375162691
+          },
+          {
+            "market": "iy-under-4.5",
+            "p": 0.9935959539998821
+          },
+          {
+            "market": "1x",
+            "p": 0.7551320969719727
+          }
+        ],
+        "new": [
+          {
+            "market": "iy-no-btts",
+            "p": 0.8155762540001823
+          },
+          {
+            "market": "over-1.5",
+            "p": 0.7595537490305335
+          },
+          {
+            "market": "1x",
+            "p": 0.7551320969719727
+          }
+        ]
+      },
+      {
+        "league": "E0",
+        "date": "2025-10-04",
+        "home": "Arsenal",
+        "away": "West Ham",
+        "old": [
+          {
+            "market": "under-8.5",
+            "p": 0.9953740150662895
+          },
+          {
+            "market": "iy-under-4.5",
+            "p": 0.989646064160576
+          },
+          {
+            "market": "1x",
+            "p": 0.8389287439507837
+          }
+        ],
+        "new": [
+          {
+            "market": "1x",
+            "p": 0.8389287439507837
+          },
+          {
+            "market": "iy-1x",
+            "p": 0.8354492552450168
+          },
+          {
+            "market": "over-1.5",
+            "p": 0.8220066376527644
+          }
+        ]
+      },
+      {
+        "league": "E0",
+        "date": "2025-10-04",
+        "home": "Man United",
+        "away": "Sunderland",
+        "old": [
+          {
+            "market": "under-8.5",
+            "p": 0.998292459451816
+          },
+          {
+            "market": "iy-under-4.5",
+            "p": 0.9944219045311197
+          },
+          {
+            "market": "1x",
+            "p": 0.7388261749246933
+          }
+        ],
+        "new": [
+          {
+            "market": "iy-no-btts",
+            "p": 0.8226172780141823
+          },
+          {
+            "market": "over-1.5",
+            "p": 0.752543220989563
+          },
+          {
+            "market": "1x",
+            "p": 0.7388261749246933
+          }
+        ]
+      },
+      {
+        "league": "E0",
+        "date": "2025-10-04",
+        "home": "Chelsea",
+        "away": "Liverpool",
+        "old": [
+          {
+            "market": "under-8.5",
+            "p": 0.9972678756932166
+          },
+          {
+            "market": "iy-under-4.5",
+            "p": 0.9925447359523514
+          },
+          {
+            "market": "12",
+            "p": 0.7310999455071763
+          }
+        ],
+        "new": [
+          {
+            "market": "iy-no-btts",
+            "p": 0.7976766003282929
+          },
+          {
+            "market": "over-1.5",
+            "p": 0.7867162014466782
+          },
+          {
+            "market": "12",
+            "p": 0.7310999455071763
+          }
+        ]
+      },
+      {
+        "league": "E0",
+        "date": "2025-10-05",
+        "home": "Wolves",
+        "away": "Brighton",
+        "old": [
+          {
+            "market": "under-8.5",
+            "p": 0.9984528976594083
+          },
+          {
+            "market": "iy-under-4.5",
+            "p": 0.9943081859161532
+          },
+          {
+            "market": "12",
+            "p": 0.7174247051544277
+          }
+        ],
+        "new": [
+          {
+            "market": "iy-no-btts",
+            "p": 0.8164582386147481
+          },
+          {
+            "market": "over-1.5",
+            "p": 0.7455631588879993
+          },
+          {
+            "market": "12",
+            "p": 0.7174247051544277
+          }
+        ]
+      },
+      {
+        "league": "E0",
+        "date": "2025-10-05",
+        "home": "Brentford",
+        "away": "Man City",
+        "old": [
+          {
+            "market": "under-8.5",
+            "p": 0.9956516282569982
+          },
+          {
+            "market": "iy-under-4.5",
+            "p": 0.9892337648590118
+          },
+          {
+            "market": "12",
+            "p": 0.7424081220006202
+          }
+        ],
+        "new": [
+          {
+            "market": "over-1.5",
+            "p": 0.8189537560940688
+          },
+          {
+            "market": "iy-no-btts",
+            "p": 0.7692186752525408
+          },
+          {
+            "market": "12",
+            "p": 0.7424081220006202
+          }
+        ]
+      }
+    ]
+  },
+  "replayedMarkets": "Score-market subset only: legacy and new lists exclude corner/card/player markets before ranking.",
+  "protocol": "Same-season expanding history, every match on the prediction day excluded. Target score/half-score/shots/counts removed from all inputs. V35 comparator reproduces legacy p-only family ranking. New score-market alternatives and 2.5 goal shortlists use exact production selectors with no prices. Policy is fixed as a product eligibility rule; it is not fitted to either season. Base model probabilities are unchanged.",
+  "limitations": [
+    "Historical Iddaa prices, market suspension and settlement availability are not supplied. Coupon profitability, 2.00 odds availability and current source connectivity are not evaluated.",
+    "Old and new selected events/coverage differ. Their hit rates and Brier scores cannot alone demonstrate improved calibration or predictive accuracy on the same event.",
+    "The fixed 2.5 event metrics document unchanged base probability quality. Central-line filtering changes the product selection, not the model's mathematical goal distribution.",
+    "Multiple selections from the same historical match are correlated and are not independent sample matches.",
+    "Only six domestic leagues are replayed. Missing early-season history yields abstentions; cup/international/player/card/corner markets are not validated by this goal replay.",
+    "Actual source kickoff time zones are unknown; synthetic noon UTC is used and all same-date results are excluded conservatively.",
+    "Model-path counts are explicit: forecasts before priorAvailableFrom cannot validate the prior-backed production path. Product coupon filters (source MBC, current odds, minimum verified history) are not validated by this price-free analysis replay."
+  ],
+  "excludedCouponFilters": [
+    "Current source minimum-selection constraint (MBC interpretation not officially confirmed)",
+    "Minimum five verified historical records per team",
+    "Complete-market model/reference disagreement threshold (20 percentage points)"
+  ],
+  "analysisOnly": true
+}

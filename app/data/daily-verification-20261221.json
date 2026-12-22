@@ -1,0 +1,240 @@
+{
+  "DAILY-0210": {
+    "checkedAt": "2026-12-21T18:53:29Z",
+    "score": "4-4",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401875833",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/NED_2_eerste-divisie/results_2627.csv",
+    "status": "verified"
+  },
+  "DAILY-0213": {
+    "checkedAt": "2026-12-21T18:53:29Z",
+    "score": "3-2",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401875830",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/NED_2_eerste-divisie/results_2627.csv",
+    "status": "verified"
+  },
+  "DAILY-0214": {
+    "checkedAt": "2026-12-21T18:53:29Z",
+    "score": "6-2",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401875829",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/NED_2_eerste-divisie/results_2627.csv",
+    "status": "verified"
+  },
+  "DAILY-0237": {
+    "checkedAt": "2026-12-21T18:54:05Z",
+    "score": "0-1",
+    "source1": "https://datencenter.dfb.de/datencenter/3-liga/2026-2027/15-spieltag/1-fc-saarbruecken-alemannia-aachen-2423992",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/GER_3_3-liga/results_2627.csv",
+    "status": "verified"
+  },
+  "DAILY-0238": {
+    "checkedAt": "2026-12-21T18:54:05Z",
+    "score": "0-0",
+    "source1": "https://datencenter.dfb.de/datencenter/3-liga/2026-2027/15-spieltag/preussen-muenster-sc-verl-2423978",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/GER_3_3-liga/results_2627.csv",
+    "status": "verified"
+  },
+  "DAILY-0239": {
+    "checkedAt": "2026-12-21T18:54:05Z",
+    "score": "2-0",
+    "source1": "https://datencenter.dfb.de/datencenter/3-liga/2026-2027/15-spieltag/rot-weiss-essen-tsg-hoffenheim-ii-2423980",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/GER_3_3-liga/results_2627.csv",
+    "status": "verified"
+  },
+  "DAILY-0240": {
+    "checkedAt": "2026-12-21T18:54:05Z",
+    "score": "1-1",
+    "source1": "https://datencenter.dfb.de/datencenter/3-liga/2026-2027/15-spieltag/sv-waldhof-mannheim-vfb-stuttgart-ii-2423986",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/GER_3_3-liga/results_2627.csv",
+    "status": "verified"
+  },
+  "DAILY-0241": {
+    "checkedAt": "2026-12-21T18:54:05Z",
+    "score": "3-2",
+    "source1": "https://datencenter.dfb.de/datencenter/3-liga/2026-2027/15-spieltag/fc-wuerzburger-kickers-fortuna-duesseldorf-2423977",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/GER_3_3-liga/results_2627.csv",
+    "status": "verified"
+  },
+  "DAILY-0267": {
+    "checkedAt": "2026-12-21T18:54:05Z",
+    "score": "1-2",
+    "source1": "https://datencenter.dfb.de/datencenter/3-liga/2026-2027/15-spieltag/sg-sonnenhof-grossaspach-msv-duisburg-2423994",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/GER_3_3-liga/results_2627.csv",
+    "status": "verified"
+  },
+  "DAILY-0278": {
+    "checkedAt": "2026-12-21T18:53:29Z",
+    "score": "2-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401933737",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/USA_1_mls/results_2627.csv",
+    "status": "verified"
+  },
+  "DAILY-0285": {
+    "checkedAt": "2026-12-21T18:53:29Z",
+    "score": "3-2",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401933724",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/USA_1_mls/results_2627.csv",
+    "status": "verified"
+  },
+  "DAILY-0294": {
+    "checkedAt": "2026-12-21T18:53:29Z",
+    "score": "1-0",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401933723",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/USA_1_mls/results_2627.csv",
+    "status": "verified"
+  },
+  "DAILY-0296": {
+    "checkedAt": "2026-12-21T18:53:29Z",
+    "score": "4-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401933726",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/USA_1_mls/results_2627.csv",
+    "status": "verified"
+  },
+  "DAILY-0309": {
+    "checkedAt": "2026-12-21T18:54:05Z",
+    "score": "4-1",
+    "source1": "https://datencenter.dfb.de/datencenter/3-liga/2026-2027/15-spieltag/fc-viktoria-koeln-fortuna-koeln-2423988",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/GER_3_3-liga/results_2627.csv",
+    "status": "verified"
+  },
+  "DAILY-0320": {
+    "checkedAt": "2026-12-21T18:54:05Z",
+    "score": "1-1",
+    "source1": "https://datencenter.dfb.de/datencenter/3-liga/2026-2027/15-spieltag/sv-wehen-wiesbaden-sv-meppen-2423983",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/GER_3_3-liga/results_2627.csv",
+    "status": "verified"
+  },
+  "DAILY-0322": {
+    "checkedAt": "2026-12-21T18:53:29Z",
+    "score": "1-2",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401876063",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/NED_2_eerste-divisie/results_2627.csv",
+    "status": "verified"
+  },
+  "DAILY-0382": {
+    "checkedAt": "2026-12-21T18:54:05Z",
+    "score": "3-1",
+    "source1": "https://datencenter.dfb.de/datencenter/3-liga/2026-2027/16-spieltag/msv-duisburg-sv-waldhof-mannheim-2423997",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/GER_3_3-liga/results_2627.csv",
+    "status": "verified"
+  },
+  "DAILY-0388": {
+    "checkedAt": "2026-12-21T18:53:30Z",
+    "score": "3-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401875826",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/NED_2_eerste-divisie/results_2627.csv",
+    "status": "verified"
+  },
+  "DAILY-0389": {
+    "checkedAt": "2026-12-21T18:53:30Z",
+    "score": "0-2",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401875824",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/NED_2_eerste-divisie/results_2627.csv",
+    "status": "verified"
+  },
+  "DAILY-0390": {
+    "checkedAt": "2026-12-21T18:53:30Z",
+    "score": "4-0",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401876064",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/NED_2_eerste-divisie/results_2627.csv",
+    "status": "verified"
+  },
+  "DAILY-0391": {
+    "checkedAt": "2026-12-21T18:53:30Z",
+    "score": "2-0",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401876065",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/NED_2_eerste-divisie/results_2627.csv",
+    "status": "verified"
+  },
+  "DAILY-0392": {
+    "checkedAt": "2026-12-21T18:53:30Z",
+    "score": "2-3",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401876066",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/NED_2_eerste-divisie/results_2627.csv",
+    "status": "verified"
+  },
+  "DAILY-0412": {
+    "checkedAt": "2026-12-21T18:54:05Z",
+    "score": "1-2",
+    "source1": "https://datencenter.dfb.de/datencenter/3-liga/2026-2027/16-spieltag/fortuna-koeln-hansa-rostock-2424009",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/GER_3_3-liga/results_2627.csv",
+    "status": "verified"
+  },
+  "DAILY-0413": {
+    "checkedAt": "2026-12-21T18:54:05Z",
+    "score": "2-1",
+    "source1": "https://datencenter.dfb.de/datencenter/3-liga/2026-2027/16-spieltag/sc-verl-fc-ingolstadt-2424001",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/GER_3_3-liga/results_2627.csv",
+    "status": "verified"
+  },
+  "DAILY-0414": {
+    "checkedAt": "2026-12-21T18:54:05Z",
+    "score": "0-1",
+    "source1": "https://datencenter.dfb.de/datencenter/3-liga/2026-2027/16-spieltag/sv-meppen-rot-weiss-essen-2424011",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/GER_3_3-liga/results_2627.csv",
+    "status": "verified"
+  },
+  "DAILY-0415": {
+    "checkedAt": "2026-12-21T18:54:05Z",
+    "score": "0-4",
+    "source1": "https://datencenter.dfb.de/datencenter/3-liga/2026-2027/16-spieltag/vfb-stuttgart-ii-sg-sonnenhof-grossaspach-2424004",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/GER_3_3-liga/results_2627.csv",
+    "status": "verified"
+  },
+  "DAILY-0416": {
+    "checkedAt": "2026-12-21T18:54:05Z",
+    "score": "1-4",
+    "source1": "https://datencenter.dfb.de/datencenter/3-liga/2026-2027/16-spieltag/fc-wuerzburger-kickers-fc-viktoria-koeln-2424014",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/GER_3_3-liga/results_2627.csv",
+    "status": "verified"
+  },
+  "DAILY-0439": {
+    "checkedAt": "2026-12-21T18:54:05Z",
+    "score": "0-0",
+    "source1": "https://datencenter.dfb.de/datencenter/3-liga/2026-2027/16-spieltag/fortuna-duesseldorf-sv-wehen-wiesbaden-2424015",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/GER_3_3-liga/results_2627.csv",
+    "status": "verified"
+  },
+  "DAILY-0464": {
+    "checkedAt": "2026-12-21T18:54:05Z",
+    "score": "1-1",
+    "source1": "https://datencenter.dfb.de/datencenter/3-liga/2026-2027/16-spieltag/jahn-regensburg-preussen-muenster-2424003",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/GER_3_3-liga/results_2627.csv",
+    "status": "verified"
+  },
+  "DAILY-0466": {
+    "checkedAt": "2026-12-21T18:53:30Z",
+    "score": "1-0",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401875823",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/NED_2_eerste-divisie/results_2627.csv",
+    "status": "verified"
+  },
+  "DAILY-0467": {
+    "checkedAt": "2026-12-21T18:53:30Z",
+    "score": "7-0",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401875825",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/NED_2_eerste-divisie/results_2627.csv",
+    "status": "verified"
+  },
+  "DAILY-0475": {
+    "checkedAt": "2026-12-21T18:54:05Z",
+    "score": "2-1",
+    "source1": "https://datencenter.dfb.de/datencenter/3-liga/2026-2027/16-spieltag/tsg-hoffenheim-ii-1-fc-saarbruecken-2424007",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/GER_3_3-liga/results_2627.csv",
+    "status": "verified"
+  },
+  "DAILY-0479": {
+    "checkedAt": "2026-12-21T18:53:30Z",
+    "score": "2-2",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401875827",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/NED_2_eerste-divisie/results_2627.csv",
+    "status": "verified"
+  },
+  "DAILY-0480": {
+    "checkedAt": "2026-12-21T18:53:30Z",
+    "score": "0-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401876067",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/NED_2_eerste-divisie/results_2627.csv",
+    "status": "verified"
+  }
+}

@@ -1,0 +1,1325 @@
+{
+  "provenance": {
+    "type": "independently captured ESPN response excerpt",
+    "repository": "https://github.com/godver3/mediastorm/blob/1b2d02f003cbc73e6e2482165470382795d97a2e/backend/services/sports/testdata/eng.1-captured.json",
+    "provider": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879286",
+    "sourceNote": "Named match columns retained from the summary captured for the September 11 data audit, matched by team and athlete ID.",
+    "retrievedVia": "GitHub connector on 2026-11-19",
+    "scope": "One historical match for parser verification only; not current-night data or a five-match history."
+  },
+  "summary": {
+    "header": {
+      "id": "401879286",
+      "competitions": [
+        {
+          "date": "2026-09-05T11:30Z",
+          "status": {
+            "type": {
+              "id": "28",
+              "name": "STATUS_FULL_TIME",
+              "state": "post",
+              "completed": true,
+              "description": "Full Time",
+              "detail": "FT",
+              "shortDetail": "FT"
+            }
+          },
+          "competitors": [
+            {
+              "homeAway": "home",
+              "team": {
+                "id": "361",
+                "displayName": "Newcastle United"
+              }
+            },
+            {
+              "homeAway": "away",
+              "team": {
+                "id": "349",
+                "displayName": "AFC Bournemouth"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "rosters": [
+      {
+        "team": {
+          "id": "361"
+        },
+        "roster": [
+          {
+            "starter": true,
+            "subbedIn": false,
+            "subbedOut": false,
+            "position": {
+              "name": "Goalkeeper",
+              "displayName": "Goalkeeper",
+              "abbreviation": "G"
+            },
+            "athlete": {
+              "id": "319267",
+              "displayName": "Lukás Hornícek"
+            },
+            "stats": [
+              {
+                "name": "redCards",
+                "displayValue": "0"
+              },
+              {
+                "name": "shotsOnTarget",
+                "displayValue": "0"
+              }
+            ]
+          },
+          {
+            "starter": true,
+            "subbedIn": false,
+            "subbedOut": false,
+            "position": {
+              "name": "Center Left Defender",
+              "displayName": "Center Left Defender",
+              "abbreviation": "CD-L"
+            },
+            "athlete": {
+              "id": "274633",
+              "displayName": "Sven Botman"
+            },
+            "stats": [
+              {
+                "name": "redCards",
+                "displayValue": "0"
+              },
+              {
+                "name": "shotsOnTarget",
+                "displayValue": "0"
+              }
+            ]
+          },
+          {
+            "starter": true,
+            "subbedIn": false,
+            "subbedOut": false,
+            "position": {
+              "name": "Center Right Defender",
+              "displayName": "Center Right Defender",
+              "abbreviation": "CD-R"
+            },
+            "athlete": {
+              "id": "303444",
+              "displayName": "Malick Thiaw"
+            },
+            "stats": [
+              {
+                "name": "redCards",
+                "displayValue": "0"
+              },
+              {
+                "name": "shotsOnTarget",
+                "displayValue": "0"
+              }
+            ]
+          },
+          {
+            "starter": true,
+            "subbedIn": false,
+            "subbedOut": true,
+            "position": {
+              "name": "Left Back",
+              "displayName": "Left Back",
+              "abbreviation": "LB"
+            },
+            "athlete": {
+              "id": "106139",
+              "displayName": "Lewis Hall"
+            },
+            "stats": [
+              {
+                "name": "redCards",
+                "displayValue": "0"
+              },
+              {
+                "name": "shotsOnTarget",
+                "displayValue": "0"
+              }
+            ]
+          },
+          {
+            "starter": true,
+            "subbedIn": false,
+            "subbedOut": false,
+            "position": {
+              "name": "Right Back",
+              "displayName": "Right Back",
+              "abbreviation": "RB"
+            },
+            "athlete": {
+              "id": "308979",
+              "displayName": "Amar Dedic"
+            },
+            "stats": [
+              {
+                "name": "redCards",
+                "displayValue": "0"
+              },
+              {
+                "name": "shotsOnTarget",
+                "displayValue": "0"
+              }
+            ]
+          },
+          {
+            "starter": true,
+            "subbedIn": false,
+            "subbedOut": true,
+            "position": {
+              "name": "Attacking Midfielder",
+              "displayName": "Attacking Midfielder",
+              "abbreviation": "AM"
+            },
+            "athlete": {
+              "id": "259517",
+              "displayName": "Joe Willock"
+            },
+            "stats": [
+              {
+                "name": "redCards",
+                "displayValue": "0"
+              },
+              {
+                "name": "shotsOnTarget",
+                "displayValue": "0"
+              }
+            ]
+          },
+          {
+            "starter": true,
+            "subbedIn": false,
+            "subbedOut": true,
+            "position": {
+              "name": "Left Midfielder",
+              "displayName": "Left Midfielder",
+              "abbreviation": "LM"
+            },
+            "athlete": {
+              "id": "349078",
+              "displayName": "Lewis Miley"
+            },
+            "stats": [
+              {
+                "name": "redCards",
+                "displayValue": "0"
+              },
+              {
+                "name": "shotsOnTarget",
+                "displayValue": "0"
+              }
+            ]
+          },
+          {
+            "starter": true,
+            "subbedIn": false,
+            "subbedOut": true,
+            "position": {
+              "name": "Right Midfielder",
+              "displayName": "Right Midfielder",
+              "abbreviation": "RM"
+            },
+            "athlete": {
+              "id": "323986",
+              "displayName": "Nico González"
+            },
+            "stats": [
+              {
+                "name": "redCards",
+                "displayValue": "0"
+              },
+              {
+                "name": "shotsOnTarget",
+                "displayValue": "0"
+              }
+            ]
+          },
+          {
+            "starter": true,
+            "subbedIn": false,
+            "subbedOut": false,
+            "position": {
+              "name": "Forward",
+              "displayName": "Forward",
+              "abbreviation": "F"
+            },
+            "athlete": {
+              "id": "224077",
+              "displayName": "Yoane Wissa"
+            },
+            "stats": [
+              {
+                "name": "redCards",
+                "displayValue": "0"
+              },
+              {
+                "name": "shotsOnTarget",
+                "displayValue": "0"
+              }
+            ]
+          },
+          {
+            "starter": true,
+            "subbedIn": false,
+            "subbedOut": false,
+            "position": {
+              "name": "Attacking Midfielder Left",
+              "displayName": "Attacking Midfielder Left",
+              "abbreviation": "AM-L"
+            },
+            "athlete": {
+              "id": "243386",
+              "displayName": "Harvey Barnes"
+            },
+            "stats": [
+              {
+                "name": "redCards",
+                "displayValue": "0"
+              },
+              {
+                "name": "shotsOnTarget",
+                "displayValue": "1"
+              }
+            ]
+          },
+          {
+            "starter": true,
+            "subbedIn": false,
+            "subbedOut": true,
+            "position": {
+              "name": "Attacking Midfielder Right",
+              "displayName": "Attacking Midfielder Right",
+              "abbreviation": "AM-R"
+            },
+            "athlete": {
+              "id": "296622",
+              "displayName": "Anthony Elanga"
+            },
+            "stats": [
+              {
+                "name": "redCards",
+                "displayValue": "0"
+              },
+              {
+                "name": "shotsOnTarget",
+                "displayValue": "0"
+              }
+            ]
+          },
+          {
+            "starter": false,
+            "subbedIn": true,
+            "subbedOut": false,
+            "position": {
+              "name": "Substitute",
+              "displayName": "Substitute",
+              "abbreviation": "SUB"
+            },
+            "athlete": {
+              "id": "299641",
+              "displayName": "Tino Livramento"
+            },
+            "stats": [
+              {
+                "name": "redCards",
+                "displayValue": "0"
+              },
+              {
+                "name": "shotsOnTarget",
+                "displayValue": "0"
+              }
+            ]
+          },
+          {
+            "starter": false,
+            "subbedIn": false,
+            "subbedOut": false,
+            "position": {
+              "name": "Substitute",
+              "displayName": "Substitute",
+              "abbreviation": "SUB"
+            },
+            "athlete": {
+              "id": "161715",
+              "displayName": "Nick Pope"
+            },
+            "stats": [
+              {
+                "name": "redCards",
+                "displayValue": "0"
+              },
+              {
+                "name": "shotsOnTarget",
+                "displayValue": "0"
+              }
+            ]
+          },
+          {
+            "starter": false,
+            "subbedIn": false,
+            "subbedOut": false,
+            "position": {
+              "name": "Substitute",
+              "displayName": "Substitute",
+              "abbreviation": "SUB"
+            },
+            "athlete": {
+              "id": "179233",
+              "displayName": "Fabian Schär"
+            },
+            "stats": [
+              {
+                "name": "redCards",
+                "displayValue": "0"
+              },
+              {
+                "name": "shotsOnTarget",
+                "displayValue": "0"
+              }
+            ]
+          },
+          {
+            "starter": false,
+            "subbedIn": true,
+            "subbedOut": false,
+            "position": {
+              "name": "Substitute",
+              "displayName": "Substitute",
+              "abbreviation": "SUB"
+            },
+            "athlete": {
+              "id": "359651",
+              "displayName": "Matias Fernandez-Pardo"
+            },
+            "stats": [
+              {
+                "name": "redCards",
+                "displayValue": "0"
+              },
+              {
+                "name": "shotsOnTarget",
+                "displayValue": "0"
+              }
+            ]
+          },
+          {
+            "starter": false,
+            "subbedIn": true,
+            "subbedOut": false,
+            "position": {
+              "name": "Substitute",
+              "displayName": "Substitute",
+              "abbreviation": "SUB"
+            },
+            "athlete": {
+              "id": "172836",
+              "displayName": "Jacob Murphy"
+            },
+            "stats": [
+              {
+                "name": "redCards",
+                "displayValue": "0"
+              },
+              {
+                "name": "shotsOnTarget",
+                "displayValue": "0"
+              }
+            ]
+          },
+          {
+            "starter": false,
+            "subbedIn": false,
+            "subbedOut": false,
+            "position": {
+              "name": "Substitute",
+              "displayName": "Substitute",
+              "abbreviation": "SUB"
+            },
+            "athlete": {
+              "id": "396630",
+              "displayName": "Aladji Bamba"
+            },
+            "stats": [
+              {
+                "name": "redCards",
+                "displayValue": "0"
+              },
+              {
+                "name": "shotsOnTarget",
+                "displayValue": "0"
+              }
+            ]
+          },
+          {
+            "starter": false,
+            "subbedIn": false,
+            "subbedOut": false,
+            "position": {
+              "name": "Substitute",
+              "displayName": "Substitute",
+              "abbreviation": "SUB"
+            },
+            "athlete": {
+              "id": "359108",
+              "displayName": "Bazoumana Touré"
+            },
+            "stats": [
+              {
+                "name": "redCards",
+                "displayValue": "0"
+              },
+              {
+                "name": "shotsOnTarget",
+                "displayValue": "0"
+              }
+            ]
+          },
+          {
+            "starter": false,
+            "subbedIn": true,
+            "subbedOut": false,
+            "position": {
+              "name": "Substitute",
+              "displayName": "Substitute",
+              "abbreviation": "SUB"
+            },
+            "athlete": {
+              "id": "384372",
+              "displayName": "Sean Steur"
+            },
+            "stats": [
+              {
+                "name": "redCards",
+                "displayValue": "0"
+              },
+              {
+                "name": "shotsOnTarget",
+                "displayValue": "0"
+              }
+            ]
+          },
+          {
+            "starter": false,
+            "subbedIn": true,
+            "subbedOut": false,
+            "position": {
+              "name": "Substitute",
+              "displayName": "Substitute",
+              "abbreviation": "SUB"
+            },
+            "athlete": {
+              "id": "286090",
+              "displayName": "Jacob Ramsey"
+            },
+            "stats": [
+              {
+                "name": "redCards",
+                "displayValue": "0"
+              },
+              {
+                "name": "shotsOnTarget",
+                "displayValue": "1"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "team": {
+          "id": "349"
+        },
+        "roster": [
+          {
+            "starter": true,
+            "subbedIn": false,
+            "subbedOut": false,
+            "position": {
+              "name": "Goalkeeper",
+              "displayName": "Goalkeeper",
+              "abbreviation": "G"
+            },
+            "athlete": {
+              "id": "289824",
+              "displayName": "Djordje Petrovic"
+            },
+            "stats": [
+              {
+                "name": "redCards",
+                "displayValue": "0"
+              },
+              {
+                "name": "shotsOnTarget",
+                "displayValue": "0"
+              }
+            ]
+          },
+          {
+            "starter": true,
+            "subbedIn": false,
+            "subbedOut": false,
+            "position": {
+              "name": "Center Left Defender",
+              "displayName": "Center Left Defender",
+              "abbreviation": "CD-L"
+            },
+            "athlete": {
+              "id": "346588",
+              "displayName": "António Silva"
+            },
+            "stats": [
+              {
+                "name": "redCards",
+                "displayValue": "0"
+              },
+              {
+                "name": "shotsOnTarget",
+                "displayValue": "1"
+              }
+            ]
+          },
+          {
+            "starter": true,
+            "subbedIn": false,
+            "subbedOut": false,
+            "position": {
+              "name": "Center Right Defender",
+              "displayName": "Center Right Defender",
+              "abbreviation": "CD-R"
+            },
+            "athlete": {
+              "id": "279155",
+              "displayName": "James Hill"
+            },
+            "stats": [
+              {
+                "name": "redCards",
+                "displayValue": "0"
+              },
+              {
+                "name": "shotsOnTarget",
+                "displayValue": "0"
+              }
+            ]
+          },
+          {
+            "starter": true,
+            "subbedIn": false,
+            "subbedOut": false,
+            "position": {
+              "name": "Left Back",
+              "displayName": "Left Back",
+              "abbreviation": "LB"
+            },
+            "athlete": {
+              "id": "305684",
+              "displayName": "Adrien Truffert"
+            },
+            "stats": [
+              {
+                "name": "redCards",
+                "displayValue": "0"
+              },
+              {
+                "name": "shotsOnTarget",
+                "displayValue": "0"
+              }
+            ]
+          },
+          {
+            "starter": true,
+            "subbedIn": false,
+            "subbedOut": false,
+            "position": {
+              "name": "Right Back",
+              "displayName": "Right Back",
+              "abbreviation": "RB"
+            },
+            "athlete": {
+              "id": "122268",
+              "displayName": "Adam Smith"
+            },
+            "stats": [
+              {
+                "name": "redCards",
+                "displayValue": "0"
+              },
+              {
+                "name": "shotsOnTarget",
+                "displayValue": "0"
+              }
+            ]
+          },
+          {
+            "starter": true,
+            "subbedIn": false,
+            "subbedOut": true,
+            "position": {
+              "name": "Attacking Midfielder",
+              "displayName": "Attacking Midfielder",
+              "abbreviation": "AM"
+            },
+            "athlete": {
+              "id": "245916",
+              "displayName": "Justin Kluivert"
+            },
+            "stats": [
+              {
+                "name": "redCards",
+                "displayValue": "0"
+              },
+              {
+                "name": "shotsOnTarget",
+                "displayValue": "0"
+              }
+            ]
+          },
+          {
+            "starter": true,
+            "subbedIn": false,
+            "subbedOut": true,
+            "position": {
+              "name": "Left Midfielder",
+              "displayName": "Left Midfielder",
+              "abbreviation": "LM"
+            },
+            "athlete": {
+              "id": "314790",
+              "displayName": "Alex Scott"
+            },
+            "stats": [
+              {
+                "name": "redCards",
+                "displayValue": "0"
+              },
+              {
+                "name": "shotsOnTarget",
+                "displayValue": "0"
+              }
+            ]
+          },
+          {
+            "starter": true,
+            "subbedIn": false,
+            "subbedOut": true,
+            "position": {
+              "name": "Right Midfielder",
+              "displayName": "Right Midfielder",
+              "abbreviation": "RM"
+            },
+            "athlete": {
+              "id": "222776",
+              "displayName": "Tyler Adams"
+            },
+            "stats": [
+              {
+                "name": "redCards",
+                "displayValue": "0"
+              },
+              {
+                "name": "shotsOnTarget",
+                "displayValue": "0"
+              }
+            ]
+          },
+          {
+            "starter": true,
+            "subbedIn": false,
+            "subbedOut": false,
+            "position": {
+              "name": "Forward",
+              "displayName": "Forward",
+              "abbreviation": "F"
+            },
+            "athlete": {
+              "id": "102368",
+              "displayName": "Evanilson"
+            },
+            "stats": [
+              {
+                "name": "redCards",
+                "displayValue": "0"
+              },
+              {
+                "name": "shotsOnTarget",
+                "displayValue": "0"
+              }
+            ]
+          },
+          {
+            "starter": true,
+            "subbedIn": false,
+            "subbedOut": true,
+            "position": {
+              "name": "Attacking Midfielder Left",
+              "displayName": "Attacking Midfielder Left",
+              "abbreviation": "AM-L"
+            },
+            "athlete": {
+              "id": "243364",
+              "displayName": "Marcus Tavernier"
+            },
+            "stats": [
+              {
+                "name": "redCards",
+                "displayValue": "0"
+              },
+              {
+                "name": "shotsOnTarget",
+                "displayValue": "4"
+              }
+            ]
+          },
+          {
+            "starter": true,
+            "subbedIn": false,
+            "subbedOut": true,
+            "position": {
+              "name": "Attacking Midfielder Right",
+              "displayName": "Attacking Midfielder Right",
+              "abbreviation": "AM-R"
+            },
+            "athlete": {
+              "id": "357719",
+              "displayName": "Rayan"
+            },
+            "stats": [
+              {
+                "name": "redCards",
+                "displayValue": "0"
+              },
+              {
+                "name": "shotsOnTarget",
+                "displayValue": "0"
+              }
+            ]
+          },
+          {
+            "starter": false,
+            "subbedIn": true,
+            "subbedOut": false,
+            "position": {
+              "name": "Substitute",
+              "displayName": "Substitute",
+              "abbreviation": "SUB"
+            },
+            "athlete": {
+              "id": "93435",
+              "displayName": "Ryan Christie"
+            },
+            "stats": [
+              {
+                "name": "redCards",
+                "displayValue": "0"
+              },
+              {
+                "name": "shotsOnTarget",
+                "displayValue": "0"
+              }
+            ]
+          },
+          {
+            "starter": false,
+            "subbedIn": true,
+            "subbedOut": false,
+            "position": {
+              "name": "Substitute",
+              "displayName": "Substitute",
+              "abbreviation": "SUB"
+            },
+            "athlete": {
+              "id": "72487",
+              "displayName": "David Brooks"
+            },
+            "stats": [
+              {
+                "name": "redCards",
+                "displayValue": "0"
+              },
+              {
+                "name": "shotsOnTarget",
+                "displayValue": "0"
+              }
+            ]
+          },
+          {
+            "starter": false,
+            "subbedIn": false,
+            "subbedOut": false,
+            "position": {
+              "name": "Substitute",
+              "displayName": "Substitute",
+              "abbreviation": "SUB"
+            },
+            "athlete": {
+              "id": "303804",
+              "displayName": "Juanlu Sanchez"
+            },
+            "stats": [
+              {
+                "name": "redCards",
+                "displayValue": "0"
+              },
+              {
+                "name": "shotsOnTarget",
+                "displayValue": "0"
+              }
+            ]
+          },
+          {
+            "starter": false,
+            "subbedIn": true,
+            "subbedOut": false,
+            "position": {
+              "name": "Substitute",
+              "displayName": "Substitute",
+              "abbreviation": "SUB"
+            },
+            "athlete": {
+              "id": "312182",
+              "displayName": "Daniel Jebbison"
+            },
+            "stats": [
+              {
+                "name": "redCards",
+                "displayValue": "0"
+              },
+              {
+                "name": "shotsOnTarget",
+                "displayValue": "0"
+              }
+            ]
+          },
+          {
+            "starter": false,
+            "subbedIn": false,
+            "subbedOut": false,
+            "position": {
+              "name": "Substitute",
+              "displayName": "Substitute",
+              "abbreviation": "SUB"
+            },
+            "athlete": {
+              "id": "240055",
+              "displayName": "Michele Di Gregorio"
+            },
+            "stats": [
+              {
+                "name": "redCards",
+                "displayValue": "0"
+              },
+              {
+                "name": "shotsOnTarget",
+                "displayValue": "0"
+              }
+            ]
+          },
+          {
+            "starter": false,
+            "subbedIn": false,
+            "subbedOut": false,
+            "position": {
+              "name": "Substitute",
+              "displayName": "Substitute",
+              "abbreviation": "SUB"
+            },
+            "athlete": {
+              "id": "339797",
+              "displayName": "Julio Soler"
+            },
+            "stats": [
+              {
+                "name": "redCards",
+                "displayValue": "0"
+              },
+              {
+                "name": "shotsOnTarget",
+                "displayValue": "0"
+              }
+            ]
+          },
+          {
+            "starter": false,
+            "subbedIn": true,
+            "subbedOut": false,
+            "position": {
+              "name": "Substitute",
+              "displayName": "Substitute",
+              "abbreviation": "SUB"
+            },
+            "athlete": {
+              "id": "223452",
+              "displayName": "Lewis Cook"
+            },
+            "stats": [
+              {
+                "name": "redCards",
+                "displayValue": "0"
+              },
+              {
+                "name": "shotsOnTarget",
+                "displayValue": "0"
+              }
+            ]
+          },
+          {
+            "starter": false,
+            "subbedIn": true,
+            "subbedOut": false,
+            "position": {
+              "name": "Substitute",
+              "displayName": "Substitute",
+              "abbreviation": "SUB"
+            },
+            "athlete": {
+              "id": "332948",
+              "displayName": "Ben Gannon-Doak"
+            },
+            "stats": [
+              {
+                "name": "redCards",
+                "displayValue": "0"
+              },
+              {
+                "name": "shotsOnTarget",
+                "displayValue": "0"
+              }
+            ]
+          },
+          {
+            "starter": false,
+            "subbedIn": false,
+            "subbedOut": false,
+            "position": {
+              "name": "Substitute",
+              "displayName": "Substitute",
+              "abbreviation": "SUB"
+            },
+            "athlete": {
+              "id": "282675",
+              "displayName": "Bafodé Diakité"
+            },
+            "stats": [
+              {
+                "name": "redCards",
+                "displayValue": "0"
+              },
+              {
+                "name": "shotsOnTarget",
+                "displayValue": "0"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "keyEvents": [
+      {
+        "id": "51880647",
+        "type": {
+          "id": "76",
+          "text": "Substitution",
+          "type": "substitution"
+        },
+        "period": {
+          "number": 2
+        },
+        "clock": {
+          "value": 3767,
+          "displayValue": "63'"
+        },
+        "team": {
+          "id": "361"
+        },
+        "participants": [
+          {
+            "athlete": {
+              "id": "359651"
+            }
+          },
+          {
+            "athlete": {
+              "id": "259517"
+            }
+          }
+        ]
+      },
+      {
+        "id": "51880648",
+        "type": {
+          "id": "76",
+          "text": "Substitution",
+          "type": "substitution"
+        },
+        "period": {
+          "number": 2
+        },
+        "clock": {
+          "value": 3775,
+          "displayValue": "63'"
+        },
+        "team": {
+          "id": "361"
+        },
+        "participants": [
+          {
+            "athlete": {
+              "id": "286090"
+            }
+          },
+          {
+            "athlete": {
+              "id": "349078"
+            }
+          }
+        ]
+      },
+      {
+        "id": "51881941",
+        "type": {
+          "id": "76",
+          "text": "Substitution",
+          "type": "substitution"
+        },
+        "period": {
+          "number": 2
+        },
+        "clock": {
+          "value": 4502,
+          "displayValue": "76'"
+        },
+        "team": {
+          "id": "349"
+        },
+        "participants": [
+          {
+            "athlete": {
+              "id": "223452"
+            }
+          },
+          {
+            "athlete": {
+              "id": "222776"
+            }
+          }
+        ]
+      },
+      {
+        "id": "51882064",
+        "type": {
+          "id": "76",
+          "text": "Substitution",
+          "type": "substitution"
+        },
+        "period": {
+          "number": 2
+        },
+        "clock": {
+          "value": 4503,
+          "displayValue": "76'"
+        },
+        "team": {
+          "id": "349"
+        },
+        "participants": [
+          {
+            "athlete": {
+              "id": "72487"
+            }
+          },
+          {
+            "athlete": {
+              "id": "245916"
+            }
+          }
+        ]
+      },
+      {
+        "id": "51882177",
+        "type": {
+          "id": "76",
+          "text": "Substitution",
+          "type": "substitution"
+        },
+        "period": {
+          "number": 2
+        },
+        "clock": {
+          "value": 4612,
+          "displayValue": "77'"
+        },
+        "team": {
+          "id": "361"
+        },
+        "participants": [
+          {
+            "athlete": {
+              "id": "384372"
+            }
+          },
+          {
+            "athlete": {
+              "id": "323986"
+            }
+          }
+        ]
+      },
+      {
+        "id": "51882178",
+        "type": {
+          "id": "76",
+          "text": "Substitution",
+          "type": "substitution"
+        },
+        "period": {
+          "number": 2
+        },
+        "clock": {
+          "value": 4621,
+          "displayValue": "78'"
+        },
+        "team": {
+          "id": "361"
+        },
+        "participants": [
+          {
+            "athlete": {
+              "id": "172836"
+            }
+          },
+          {
+            "athlete": {
+              "id": "296622"
+            }
+          }
+        ]
+      },
+      {
+        "id": "51883700",
+        "type": {
+          "id": "76",
+          "text": "Substitution",
+          "type": "substitution"
+        },
+        "period": {
+          "number": 2
+        },
+        "clock": {
+          "value": 5336,
+          "displayValue": "89'"
+        },
+        "team": {
+          "id": "349"
+        },
+        "participants": [
+          {
+            "athlete": {
+              "id": "312182"
+            }
+          },
+          {
+            "athlete": {
+              "id": "243364"
+            }
+          }
+        ]
+      },
+      {
+        "id": "51883701",
+        "type": {
+          "id": "76",
+          "text": "Substitution",
+          "type": "substitution"
+        },
+        "period": {
+          "number": 2
+        },
+        "clock": {
+          "value": 5340,
+          "displayValue": "89'"
+        },
+        "team": {
+          "id": "349"
+        },
+        "participants": [
+          {
+            "athlete": {
+              "id": "332948"
+            }
+          },
+          {
+            "athlete": {
+              "id": "357719"
+            }
+          }
+        ]
+      },
+      {
+        "id": "51883702",
+        "type": {
+          "id": "76",
+          "text": "Substitution",
+          "type": "substitution"
+        },
+        "period": {
+          "number": 2
+        },
+        "clock": {
+          "value": 5346,
+          "displayValue": "90'"
+        },
+        "team": {
+          "id": "361"
+        },
+        "participants": [
+          {
+            "athlete": {
+              "id": "299641"
+            }
+          },
+          {
+            "athlete": {
+              "id": "106139"
+            }
+          }
+        ]
+      },
+      {
+        "id": "51884496",
+        "type": {
+          "id": "76",
+          "text": "Substitution",
+          "type": "substitution"
+        },
+        "period": {
+          "number": 2
+        },
+        "clock": {
+          "value": 5400,
+          "displayValue": "90'+6'"
+        },
+        "team": {
+          "id": "349"
+        },
+        "participants": [
+          {
+            "athlete": {
+              "id": "93435"
+            }
+          },
+          {
+            "athlete": {
+              "id": "314790"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

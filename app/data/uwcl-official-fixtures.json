@@ -1,0 +1,155 @@
+{
+  "checkedOn": "2026-11-19",
+  "source": "https://www.uefa.com/womenschampionsleague/news/02a9-21848dfb62c3-1313bc23426c-1000--2026-27-women-s-champions-league-all-the-league-phase-fixtu/",
+  "competition": "UEFA Women's Champions League",
+  "season": "2026/27",
+  "providerCode": "uefa.wchampions",
+  "scope": {
+    "firstKickoff": "2026-11-19T17:45:00.000Z",
+    "lastKickoff": "2026-12-16T20:00:00.000Z",
+    "expiresAfterHours": 6
+  },
+  "note": "Dated official league-phase schedule. Not live. Article times are CET (UTC+1); all unstated times are 21:00 CET. Each fixture expires six hours after kickoff. Venue and neutral-site flags are unknown and omitted.",
+  "records": [
+    {
+      "id": "official-uwcl-202627-league-1",
+      "home": "Austria Wien",
+      "away": "Bayern München",
+      "kickoff": "2026-11-19T17:45:00.000Z",
+      "expiresAt": "2026-11-19T23:45:00.000Z",
+      "score": null,
+      "sourceUrl": "https://www.uefa.com/womenschampionsleague/news/02a9-21848dfb62c3-1313bc23426c-1000--2026-27-women-s-champions-league-all-the-league-phase-fixtu/",
+      "phase": "league"
+    },
+    {
+      "id": "official-uwcl-202627-league-2",
+      "home": "Paris FC",
+      "away": "HB Køge Women",
+      "kickoff": "2026-11-19T17:45:00.000Z",
+      "expiresAt": "2026-11-19T23:45:00.000Z",
+      "score": null,
+      "sourceUrl": "https://www.uefa.com/womenschampionsleague/news/02a9-21848dfb62c3-1313bc23426c-1000--2026-27-women-s-champions-league-all-the-league-phase-fixtu/",
+      "phase": "league"
+    },
+    {
+      "id": "official-uwcl-202627-league-3",
+      "home": "Arsenal",
+      "away": "OL Lyonnes",
+      "kickoff": "2026-11-19T20:00:00.000Z",
+      "expiresAt": "2026-11-20T02:00:00.000Z",
+      "score": null,
+      "sourceUrl": "https://www.uefa.com/womenschampionsleague/news/02a9-21848dfb62c3-1313bc23426c-1000--2026-27-women-s-champions-league-all-the-league-phase-fixtu/",
+      "phase": "league"
+    },
+    {
+      "id": "official-uwcl-202627-league-4",
+      "home": "Barcelona",
+      "away": "Servette",
+      "kickoff": "2026-11-19T20:00:00.000Z",
+      "expiresAt": "2026-11-20T02:00:00.000Z",
+      "score": null,
+      "sourceUrl": "https://www.uefa.com/womenschampionsleague/news/02a9-21848dfb62c3-1313bc23426c-1000--2026-27-women-s-champions-league-all-the-league-phase-fixtu/",
+      "phase": "league"
+    },
+    {
+      "id": "official-uwcl-202627-league-5",
+      "home": "Benfica",
+      "away": "Roma",
+      "kickoff": "2026-11-19T20:00:00.000Z",
+      "expiresAt": "2026-11-20T02:00:00.000Z",
+      "score": null,
+      "sourceUrl": "https://www.uefa.com/womenschampionsleague/news/02a9-21848dfb62c3-1313bc23426c-1000--2026-27-women-s-champions-league-all-the-league-phase-fixtu/",
+      "phase": "league"
+    },
+    {
+      "id": "official-uwcl-202627-league-6",
+      "home": "Roma",
+      "away": "Real Madrid",
+      "kickoff": "2026-12-16T20:00:00.000Z",
+      "expiresAt": "2026-12-17T02:00:00.000Z",
+      "score": null,
+      "sourceUrl": "https://www.uefa.com/womenschampionsleague/news/02a9-21848dfb62c3-1313bc23426c-1000--2026-27-women-s-champions-league-all-the-league-phase-fixtu/",
+      "phase": "league"
+    },
+    {
+      "id": "official-uwcl-202627-league-7",
+      "home": "Bayern München",
+      "away": "Barcelona",
+      "kickoff": "2026-12-16T20:00:00.000Z",
+      "expiresAt": "2026-12-17T02:00:00.000Z",
+      "score": null,
+      "sourceUrl": "https://www.uefa.com/womenschampionsleague/news/02a9-21848dfb62c3-1313bc23426c-1000--2026-27-women-s-champions-league-all-the-league-phase-fixtu/",
+      "phase": "league"
+    },
+    {
+      "id": "official-uwcl-202627-league-8",
+      "home": "Inter",
+      "away": "Arsenal",
+      "kickoff": "2026-12-16T20:00:00.000Z",
+      "expiresAt": "2026-12-17T02:00:00.000Z",
+      "score": null,
+      "sourceUrl": "https://www.uefa.com/womenschampionsleague/news/02a9-21848dfb62c3-1313bc23426c-1000--2026-27-women-s-champions-league-all-the-league-phase-fixtu/",
+      "phase": "league"
+    },
+    {
+      "id": "official-uwcl-202627-league-9",
+      "home": "HB Køge Women",
+      "away": "Benfica",
+      "kickoff": "2026-12-16T20:00:00.000Z",
+      "expiresAt": "2026-12-17T02:00:00.000Z",
+      "score": null,
+      "sourceUrl": "https://www.uefa.com/womenschampionsleague/news/02a9-21848dfb62c3-1313bc23426c-1000--2026-27-women-s-champions-league-all-the-league-phase-fixtu/",
+      "phase": "league"
+    },
+    {
+      "id": "official-uwcl-202627-league-10",
+      "home": "Manchester City",
+      "away": "Austria Wien",
+      "kickoff": "2026-12-16T20:00:00.000Z",
+      "expiresAt": "2026-12-17T02:00:00.000Z",
+      "score": null,
+      "sourceUrl": "https://www.uefa.com/womenschampionsleague/news/02a9-21848dfb62c3-1313bc23426c-1000--2026-27-women-s-champions-league-all-the-league-phase-fixtu/",
+      "phase": "league"
+    },
+    {
+      "id": "official-uwcl-202627-league-11",
+      "home": "OH Leuven",
+      "away": "Chelsea",
+      "kickoff": "2026-12-16T20:00:00.000Z",
+      "expiresAt": "2026-12-17T02:00:00.000Z",
+      "score": null,
+      "sourceUrl": "https://www.uefa.com/womenschampionsleague/news/02a9-21848dfb62c3-1313bc23426c-1000--2026-27-women-s-champions-league-all-the-league-phase-fixtu/",
+      "phase": "league"
+    },
+    {
+      "id": "official-uwcl-202627-league-12",
+      "home": "OL Lyonnes",
+      "away": "Häcken",
+      "kickoff": "2026-12-16T20:00:00.000Z",
+      "expiresAt": "2026-12-17T02:00:00.000Z",
+      "score": null,
+      "sourceUrl": "https://www.uefa.com/womenschampionsleague/news/02a9-21848dfb62c3-1313bc23426c-1000--2026-27-women-s-champions-league-all-the-league-phase-fixtu/",
+      "phase": "league"
+    },
+    {
+      "id": "official-uwcl-202627-league-13",
+      "home": "Paris Saint-Germain",
+      "away": "Juventus",
+      "kickoff": "2026-12-16T20:00:00.000Z",
+      "expiresAt": "2026-12-17T02:00:00.000Z",
+      "score": null,
+      "sourceUrl": "https://www.uefa.com/womenschampionsleague/news/02a9-21848dfb62c3-1313bc23426c-1000--2026-27-women-s-champions-league-all-the-league-phase-fixtu/",
+      "phase": "league"
+    },
+    {
+      "id": "official-uwcl-202627-league-14",
+      "home": "Servette",
+      "away": "Paris FC",
+      "kickoff": "2026-12-16T20:00:00.000Z",
+      "expiresAt": "2026-12-17T02:00:00.000Z",
+      "score": null,
+      "sourceUrl": "https://www.uefa.com/womenschampionsleague/news/02a9-21848dfb62c3-1313bc23426c-1000--2026-27-women-s-champions-league-all-the-league-phase-fixtu/",
+      "phase": "league"
+    }
+  ]
+}

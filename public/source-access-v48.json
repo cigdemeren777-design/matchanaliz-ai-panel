@@ -1,0 +1,38 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ENG_1_premier-league/results_2627.csv",
+    "status": 200,
+    "bytes": 10663,
+    "checkedAt": "2026-11-16T14:13:14.254363+00:00"
+  },
+  {
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261116",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "checkedAt": "2026-11-16T14:13:14.049620+00:00"
+  },
+  {
+    "url": "https://match.uefa.com/v5/matches?competitionId=2014&seasonYear=2027&limit=250&offset=0",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "checkedAt": "2026-11-16T14:13:14.046666+00:00"
+  },
+  {
+    "url": "https://api.openligadb.de/getmatchdata/bl1/2026",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "checkedAt": "2026-11-16T14:13:14.033550+00:00"
+  },
+  {
+    "url": "https://sportsbookv2.iddaa.com/sportsbook/events?st=1&type=0&version=0",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "checkedAt": "2026-11-16T14:13:14.039504+00:00"
+  },
+  {
+    "url": "https://www.iddaa.com/yardim/detay/mbs-nedir-en-az-kac-tane-mac-isaretlemek-gerekir-226",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "checkedAt": "2026-11-16T14:13:14.044202+00:00"
+  },
+  {
+    "url": "https://matchanaliz-ai-panel.finitefirefly.chatgpt.site",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "checkedAt": "2026-11-16T14:13:14.036065+00:00"
+  }
+]

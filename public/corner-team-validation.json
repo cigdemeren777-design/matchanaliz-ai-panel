@@ -1,0 +1,202 @@
+{
+  "model": "Takım korneri · gol gücü ve takım şut geçmişi",
+  "sourceCommit": "391b4be8801de9800460c6631cfb3437528b0abe",
+  "windowsUTC": [
+    [
+      "2026-11-23",
+      "2026-11-29"
+    ],
+    [
+      "2026-11-30",
+      "2026-12-08"
+    ]
+  ],
+  "coefficients": [
+    0.002992393186868324,
+    0.27769311491263865,
+    -0.2203912074335286,
+    0.0070773106346886695,
+    0.0040613446411872116,
+    -0.048357204172536174,
+    -0.06832654896421657,
+    -0.19489420415040803,
+    0.11788414960911761,
+    0.07467713739455788,
+    -0.06982517168163557,
+    -0.003030032012567315,
+    -0.024794332608102595,
+    0.03992372528316289
+  ],
+  "method": "Katsayılar değerlendirme tarihleri öncesinde sabitlendi. Her iki model aynı maçlarda karşılaştırıldı. Modele yalnız maçın UTC gününden önce tamamlanmış maçlar girdi. Takım pazarları 4+, 5+, 6+ ve 7+ korner. Hata farklarının %95 aralığı maç gününe göre eşleştirilmiş bootstrap ile hesaplandı. Brier ve log-loss için düşük değer daha iyidir.",
+  "limitation": "Bu test arşiv verisiyle geriye dönük tekrar hesaplamadır. Sonuçlar Open Matchday arşivine dayanır. Hangi takımın daha çok korner kullandığına ilişkin 130 maçlık log-loss farkının aralığı sıfırı içerir.",
+  "overall": {
+    "matches": 130,
+    "matchDays": 12,
+    "metrics": {
+      "sideBrier": {
+        "before": 0.21216850534432152,
+        "candidate": 0.2059573210263025,
+        "delta95": [
+          -0.009746834593634002,
+          -0.0015140899922784156
+        ]
+      },
+      "sideLogLoss": {
+        "before": 0.6122774183912828,
+        "candidate": 0.5975073343291887,
+        "delta95": [
+          -0.02380099310696119,
+          -0.002415788657839613
+        ]
+      },
+      "compareLoss": {
+        "before": 0.8675794772737228,
+        "candidate": 0.847280292891073,
+        "delta95": [
+          -0.05635414883703157,
+          0.015487616832019168
+        ]
+      },
+      "totalBrier": {
+        "before": 0.23267403597614092,
+        "candidate": 0.23267403597614092,
+        "delta95": [
+          0,
+          0
+        ]
+      },
+      "totalLogLoss": {
+        "before": 0.6577148352344927,
+        "candidate": 0.6577148352344927,
+        "delta95": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "leagueTeamBrier": {
+    "ENG_1_premier-league": {
+      "matches": 31,
+      "before": 0.21167853515143278,
+      "candidate": 0.20766458503386187,
+      "delta95": [
+        -0.01647226157169999,
+        0.00413111320817004
+      ]
+    },
+    "GER_1_bundesliga": {
+      "matches": 18,
+      "before": 0.18946404756313315,
+      "candidate": 0.18806661287575108,
+      "delta95": [
+        -0.013348925923956288,
+        0.004775463764900507
+      ]
+    },
+    "ITA_1_serie-a": {
+      "matches": 21,
+      "before": 0.22206089514086869,
+      "candidate": 0.2024343006012859,
+      "delta95": [
+        -0.04278485390863003,
+        0.0005548170411791317
+      ]
+    },
+    "ESP_1_la-liga": {
+      "matches": 23,
+      "before": 0.2111122080982205,
+      "candidate": 0.20936012678855132,
+      "delta95": [
+        -0.010692082327409282,
+        0.006886758997780079
+      ]
+    },
+    "FRA_1_ligue-1": {
+      "matches": 18,
+      "before": 0.2303386243939608,
+      "candidate": 0.2293507039563358,
+      "delta95": [
+        -0.03277185312131889,
+        0.026284524050800617
+      ]
+    },
+    "TUR_1_super-lig": {
+      "matches": 19,
+      "before": 0.20760860134854625,
+      "candidate": 0.19773340345412405,
+      "delta95": [
+        -0.01987441961938261,
+        0.0002589907183256532
+      ]
+    }
+  },
+  "recent": {
+    "matches": 74,
+    "matchDays": 8,
+    "teamCornerBrier": {
+      "base": 0.21070915373750546,
+      "candidate": 0.20380856396047475,
+      "diff95": [
+        -0.009813489882558112,
+        -0.0011031728891973485
+      ]
+    },
+    "mostCornersAccuracy": {
+      "base": 0.6486486486486487,
+      "candidate": 0.6756756756756757,
+      "diff95": [
+        -0.022222222222222223,
+        0.13953488372093023
+      ]
+    },
+    "mostCornersLogLoss": {
+      "base": 0.8014314981729046,
+      "candidate": 0.7634914741366038,
+      "diff95": [
+        -0.07404138393596986,
+        -0.006550013557606774
+      ]
+    },
+    "earlierSnapshotTeamCornerBrier": {
+      "base": 0.21070915373750546,
+      "candidate": 0.20326013030290765,
+      "diff95": [
+        -0.010589894507961117,
+        -0.001283818324882006
+      ]
+    }
+  },
+  "sourceSnapshots": [
+    {
+      "slug": "ENG_1_premier-league",
+      "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ENG_1_premier-league/results_2627.csv",
+      "sha256": "36831c39c3acfd429ea551ea4ce580d8f5a9a37ba9e99422ffdebfb08f65e78f"
+    },
+    {
+      "slug": "GER_1_bundesliga",
+      "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/GER_1_bundesliga/results_2627.csv",
+      "sha256": "a1efc54c46ab76d350c293f639aba62a3c593bf58dca9d6b49595859a8e9bcb9"
+    },
+    {
+      "slug": "ITA_1_serie-a",
+      "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ITA_1_serie-a/results_2627.csv",
+      "sha256": "79a396312aaf75b569851477b5d8d4588578d07365c3ea10edd99fefc30ab2d6"
+    },
+    {
+      "slug": "ESP_1_la-liga",
+      "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ESP_1_la-liga/results_2627.csv",
+      "sha256": "e2b6f52eff4b54d26a0b95404c60a5e51bb4cb78873658b800f454199b3c137c"
+    },
+    {
+      "slug": "FRA_1_ligue-1",
+      "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/FRA_1_ligue-1/results_2627.csv",
+      "sha256": "e7f628c54df0922569fa77709343d8aee4543a7e01bc6b4e4c2025c7e05f906c"
+    },
+    {
+      "slug": "TUR_1_super-lig",
+      "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/TUR_1_super-lig/results_2627.csv",
+      "sha256": "300a1fc152377164d81046c9b26bde2db272806dbbdf4ab28f7d9b3a29549cfd"
+    }
+  ]
+}

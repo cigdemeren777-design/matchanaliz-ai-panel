@@ -1,0 +1,38 @@
+{
+  "all": {
+    "n": 35000,
+    "start": "1995-02-01",
+    "end": "2026-12-21",
+    "hits": 30158,
+    "before": 30038,
+    "under": 29731,
+    "brier": 0.096976,
+    "baselineBrier": 0.098291,
+    "mae": 15.0267,
+    "baselineMae": 16.1051
+  },
+  "recent": {
+    "n": 4934,
+    "start": "2022-10-28",
+    "end": "2026-12-21",
+    "hits": 3074,
+    "before": 2953,
+    "under": 2689,
+    "brier": 0.230067,
+    "baselineBrier": 0.23275,
+    "mae": 14.9041,
+    "baselineMae": 15.0058
+  },
+  "current": {
+    "n": 345,
+    "start": "2026-10-30",
+    "end": "2026-12-21",
+    "hits": 226,
+    "before": 220,
+    "under": 224,
+    "brier": 0.226526,
+    "baselineBrier": 0.225905,
+    "mae": 14.5306,
+    "baselineMae": 14.5748
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "generatedAt": "2026-11-16T14:16:31.668Z",
+  "reportSha256": "db18b4d6a57a44852992213eb5e7d87dbba7d43f721cc8b0590bd6e5aaec413a",
+  "candidate": {
+    "intensity": 1,
+    "imbalance": 1
+  },
+  "deployCandidate": false,
+  "holdout": {
+    "n": 1698,
+    "dateRange": [
+      "2025-09-27",
+      "2026-05-24"
+    ],
+    "routes": {
+      "season": 1696,
+      "venuePoisson": 2
+    },
+    "baseline": {
+      "n": 1698,
+      "brier": 0.6009554180139008,
+      "logLoss": 1.0055217173267998,
+      "accuracy": 0.525323910482921
+    },
+    "current": {
+      "n": 1698,
+      "brier": 0.6009554180139008,
+      "logLoss": 1.0055217173267998,
+      "accuracy": 0.525323910482921
+    },
+    "leagueFrequency": {
+      "n": 1698,
+      "brier": 0.6538917397929371,
+      "logLoss": 1.0806144231296948,
+      "accuracy": 0.43521790341578326
+    },
+    "central": {
+      "under-2.5": {
+        "n": 223,
+        "observedRate": 0.5695067264573991,
+        "meanProbability": 0.6397916777305328,
+        "brier": 0.2507736523485866,
+        "observedRate95CI": [
+          0.5038842586293321,
+          0.632775063529691
+        ]
+      },
+      "over-2.5": {
+        "n": 341,
+        "observedRate": 0.5982404692082112,
+        "meanProbability": 0.6617561415276647,
+        "brier": 0.24321849554140423,
+        "observedRate95CI": [
+          0.5453905982057011,
+          0.6489015853070644
+        ]
+      }
+    }
+  },
+  "warm": {
+    "n": 240,
+    "dateRange": [
+      "2026-09-18",
+      "2026-11-08"
+    ],
+    "routes": {
+      "history": 239,
+      "venuePoisson": 1
+    },
+    "baseline": {
+      "n": 240,
+      "brier": 0.5460820926279765,
+      "logLoss": 0.929112994878078,
+      "accuracy": 0.5833333333333334
+    },
+    "current": {
+      "n": 240,
+      "brier": 0.5460820926279765,
+      "logLoss": 0.929112994878078,
+      "accuracy": 0.5833333333333334
+    },
+    "leagueFrequency": {
+      "n": 240,
+      "brier": 0.6338554527318035,
+      "logLoss": 1.0451236595987385,
+      "accuracy": 0.4625
+    },
+    "central": {
+      "under-2.5": {
+        "n": 11,
+        "observedRate": 0.45454545454545453,
+        "meanProbability": 0.6376485304069739,
+        "brier": 0.29472900640507915,
+        "observedRate95CI": [
+          0.21271271622460242,
+          0.7199084625906723
+        ]
+      },
+      "over-2.5": {
+        "n": 68,
+        "observedRate": 0.6617647058823529,
+        "meanProbability": 0.6717179614388963,
+        "brier": 0.21439759055463964,
+        "observedRate95CI": [
+          0.5433723938666524,
+          0.7628574678474433
+        ]
+      }
+    }
+  }
+}

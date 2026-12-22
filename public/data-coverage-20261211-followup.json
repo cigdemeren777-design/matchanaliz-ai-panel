@@ -1,0 +1,2561 @@
+{
+  "asOf": "2026-12-11T12:04:09Z",
+  "from": "2026-12-01",
+  "to": "2026-12-10",
+  "through": "2026-12-14",
+  "totals": {
+    "played": 523,
+    "half": 209,
+    "corners": 199,
+    "halfCorners": 0,
+    "cards": 199,
+    "halfCards": 0,
+    "shots": 199
+  },
+  "upcoming": {
+    "fixtures": 334,
+    "searchable": 334,
+    "dateOnly": 0,
+    "forecast": 317,
+    "half": 317,
+    "corners": 150,
+    "halfCorners": 0,
+    "cards": 150,
+    "shots": 150
+  },
+  "archived": {
+    "verified": 226,
+    "postponed": 1,
+    "conflict": 0,
+    "exactCandidate": 113,
+    "changedClock": 143,
+    "noCandidate": 17,
+    "notCovered": 0
+  },
+  "clockChecks": {
+    "corroborated": 12,
+    "deltaMinutes": {
+      "30": 1,
+      "180": 1,
+      "240": 1,
+      "330": 1,
+      "420": 2,
+      "1155": 1,
+      "1290": 1,
+      "-60": 123,
+      "-1260": 1,
+      "-1080": 1,
+      "-345": 1,
+      "-180": 1,
+      "-285": 1,
+      "-1725": 1,
+      "-150": 2,
+      "-1590": 1,
+      "-420": 1,
+      "-1860": 1,
+      "-1440": 1
+    }
+  },
+  "unavailableForecasts": [
+    {
+      "league": "Liga Profesional",
+      "home": "Rosario Central",
+      "away": "River Plate",
+      "kickoff": "2026-12-12T22:00:00.000Z",
+      "reason": "Bu karşılaşma lig elemesi. Ayrı bir eleme modeli için yeterli veri doğrulanmadı."
+    },
+    {
+      "league": "A-Leagues",
+      "home": "Central Coast Mariners FC",
+      "away": "Brisbane Roar FC",
+      "kickoff": "2026-12-12T06:00:00.000Z",
+      "reason": "İç veya dış saha örneklemi yetersiz. Yedek gol hesabı için her takımın ligde toplam en az beş tamamlanmış maçı gerekiyor."
+    },
+    {
+      "league": "A-Leagues",
+      "home": "Melbourne Victory",
+      "away": "Newcastle Jets",
+      "kickoff": "2026-12-12T08:40:00.000Z",
+      "reason": "İç veya dış saha örneklemi yetersiz. Yedek gol hesabı için her takımın ligde toplam en az beş tamamlanmış maçı gerekiyor."
+    },
+    {
+      "league": "Scottish League One",
+      "home": "Montrose",
+      "away": "Airdrieonians",
+      "kickoff": "2026-12-12T15:00:00.000Z",
+      "reason": "İç veya dış saha örneklemi yetersiz. Yedek gol hesabı için her takımın ligde toplam en az beş tamamlanmış maçı gerekiyor."
+    },
+    {
+      "league": "Scottish League Two",
+      "home": "Clyde",
+      "away": "Elgin City",
+      "kickoff": "2026-12-12T15:00:00.000Z",
+      "reason": "İç veya dış saha örneklemi yetersiz. Yedek gol hesabı için her takımın ligde toplam en az beş tamamlanmış maçı gerekiyor."
+    },
+    {
+      "league": "Scottish League Two",
+      "home": "Stranraer",
+      "away": "Forfar Athletic",
+      "kickoff": "2026-12-12T15:00:00.000Z",
+      "reason": "İç veya dış saha örneklemi yetersiz. Yedek gol hesabı için her takımın ligde toplam en az beş tamamlanmış maçı gerekiyor."
+    },
+    {
+      "league": "Scottish League Cup",
+      "home": "Hibernian",
+      "away": "Rangers",
+      "kickoff": "2026-12-13T15:00:00.000Z",
+      "reason": "Kupa fikstürü bulundu. Bu kaynak normal süre skorunu uzatma ve penaltılardan ayrı doğrulamadığı için kupon olasılığı hesaplanmıyor."
+    },
+    {
+      "league": "Trendyol 1. Lig",
+      "home": "Antalyaspor",
+      "away": "Manisa FK",
+      "kickoff": "2026-12-11T17:00:00.000Z",
+      "reason": "Trendyol 1. Lig için resmî fikstür var; tahmin modeli henüz doğrulanmadı."
+    },
+    {
+      "league": "Trendyol 1. Lig",
+      "home": "Keciorengucu",
+      "away": "Mardin 1969",
+      "kickoff": "2026-12-12T10:30:00.000Z",
+      "reason": "Trendyol 1. Lig için resmî fikstür var; tahmin modeli henüz doğrulanmadı."
+    },
+    {
+      "league": "Trendyol 1. Lig",
+      "home": "Sivasspor",
+      "away": "Karagumruk",
+      "kickoff": "2026-12-12T10:30:00.000Z",
+      "reason": "Trendyol 1. Lig için resmî fikstür var; tahmin modeli henüz doğrulanmadı."
+    },
+    {
+      "league": "Trendyol 1. Lig",
+      "home": "Pendikspor",
+      "away": "Muglaspor",
+      "kickoff": "2026-12-12T13:00:00.000Z",
+      "reason": "Trendyol 1. Lig için resmî fikstür var; tahmin modeli henüz doğrulanmadı."
+    },
+    {
+      "league": "Trendyol 1. Lig",
+      "home": "Bodrumspor",
+      "away": "Igdir FK",
+      "kickoff": "2026-12-12T16:00:00.000Z",
+      "reason": "Trendyol 1. Lig için resmî fikstür var; tahmin modeli henüz doğrulanmadı."
+    },
+    {
+      "league": "Trendyol 1. Lig",
+      "home": "Bandirmaspor",
+      "away": "Kayserispor",
+      "kickoff": "2026-12-13T10:30:00.000Z",
+      "reason": "Trendyol 1. Lig için resmî fikstür var; tahmin modeli henüz doğrulanmadı."
+    },
+    {
+      "league": "Trendyol 1. Lig",
+      "home": "Boluspor",
+      "away": "Istanbulspor AS",
+      "kickoff": "2026-12-13T10:30:00.000Z",
+      "reason": "Trendyol 1. Lig için resmî fikstür var; tahmin modeli henüz doğrulanmadı."
+    },
+    {
+      "league": "Trendyol 1. Lig",
+      "home": "Umraniyespor",
+      "away": "Batman Petrolspor",
+      "kickoff": "2026-12-13T13:00:00.000Z",
+      "reason": "Trendyol 1. Lig için resmî fikstür var; tahmin modeli henüz doğrulanmadı."
+    },
+    {
+      "league": "Trendyol 1. Lig",
+      "home": "Sariyer",
+      "away": "Bursaspor",
+      "kickoff": "2026-12-13T16:00:00.000Z",
+      "reason": "Trendyol 1. Lig için resmî fikstür var; tahmin modeli henüz doğrulanmadı."
+    },
+    {
+      "league": "Trendyol 1. Lig",
+      "home": "Vanspor FK",
+      "away": "Erokspor",
+      "kickoff": "2026-12-14T17:00:00.000Z",
+      "reason": "Trendyol 1. Lig için resmî fikstür var; tahmin modeli henüz doğrulanmadı."
+    }
+  ],
+  "unavailableSearch": [],
+  "rows": [
+    {
+      "league": "Liga Profesional",
+      "slug": "ARG_1_liga-profesional",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/ARG_1_liga-profesional/results_2627.csv",
+        "sha256": "1d7688cdbe7a8f7ae26d6327e1c661d01048634b7604953327da64c17543ccd3"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/ARG_1_liga-profesional/fixtures_2627.csv",
+        "sha256": "dde1b4891d7fdc16471842c915ea1c609db4f8e31726d58644d85687bba19649"
+      },
+      "fields": {
+        "played": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 1,
+        "searchable": 1,
+        "dateOnly": 0,
+        "forecast": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "Primera Nacional",
+      "slug": "ARG_2_primera-nacional",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/ARG_2_primera-nacional/results_2627.csv",
+        "sha256": "3ca5a8fcb4dc95e8f206f5d74b47d19fca128d31cdfb3754cad0d5fe9d746e00"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/ARG_2_primera-nacional/fixtures_2627.csv",
+        "sha256": "5dd1454df1b46b9e886b8b3f8cab7488631353b25a529c8e7b2a30d4302af347"
+      },
+      "fields": {
+        "played": 4,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 1,
+        "searchable": 1,
+        "dateOnly": 0,
+        "forecast": 1,
+        "half": 1,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "A-Leagues",
+      "slug": "AUS_1_a-league",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/AUS_1_a-league/results_2627.csv",
+        "sha256": "0cfbe04c9d0e1b1efb0ab1075013c25f672920312ebcc8b5ffa73f7220776533"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/AUS_1_a-league/fixtures_2627.csv",
+        "sha256": "28879efaa6398ab1ad85b52ef6a573ecf206995ad6f9f53f3568308483c2dc08"
+      },
+      "fields": {
+        "played": 3,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 4,
+        "searchable": 4,
+        "dateOnly": 0,
+        "forecast": 2,
+        "half": 2,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "Austrian Bundesliga",
+      "slug": "AUT_1_bundesliga",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/AUT_1_bundesliga/results_2627.csv",
+        "sha256": "12ef2631ec90d695cd5306d36bbc796a71902ad252cac2930a77d71961f61fa8"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/AUT_1_bundesliga/fixtures_2627.csv",
+        "sha256": "e53ea3fe07dfcc2b304d1965bdfce3423fcacc32a0bc014b1f78ba2e4e213dc2"
+      },
+      "fields": {
+        "played": 6,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 6,
+        "searchable": 6,
+        "dateOnly": 0,
+        "forecast": 6,
+        "half": 6,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "OFB Cup",
+      "slug": "AUT_CUP_ofb-cup",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/AUT_CUP_ofb-cup/results_2627.csv",
+        "sha256": "d764e691d3f62c18b05dfc7eec727b96ef184864e3dcd5cc800cdf13aa33ed48"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/AUT_CUP_ofb-cup/fixtures_2627.csv",
+        "sha256": "12141d09a2262c13a76bf2cc04780e53b28428d31fc177e97243e4eb1e32b118"
+      },
+      "fields": {
+        "played": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 0,
+        "searchable": 0,
+        "dateOnly": 0,
+        "forecast": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "Belgian Pro League",
+      "slug": "BEL_1_pro-league",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/BEL_1_pro-league/results_2627.csv",
+        "sha256": "ec4b701655c68003571049a178de172a55cd6e2ef057c887dbbfe92d2a1eac4e"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/BEL_1_pro-league/fixtures_2627.csv",
+        "sha256": "ab8c46afcaadbcfd3e05c6e9da8bc4c96294ee25b79d5d29ed6aa8e35cda8815"
+      },
+      "fields": {
+        "played": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 9,
+        "searchable": 9,
+        "dateOnly": 0,
+        "forecast": 9,
+        "half": 9,
+        "corners": 9,
+        "halfCorners": 0,
+        "cards": 9,
+        "shots": 9
+      }
+    },
+    {
+      "league": "Pro League U21",
+      "slug": "BEL_U21_pro-league",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/BEL_U21_pro-league/results_2627.csv",
+        "sha256": "2f6e140f6e28bcc14f61bc2c9eb2d3b3af911f4a533de1d5ae51a5c29928318f"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/BEL_U21_pro-league/fixtures_2627.csv",
+        "sha256": "5c66107d76ff389f25d567f63335ff0a648a4bc6bea3f050168a3c26b624c9e7"
+      },
+      "fields": {
+        "played": 1,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 0,
+        "searchable": 0,
+        "dateOnly": 0,
+        "forecast": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "Brasileirão Série A",
+      "slug": "BRA_1_serie-a",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/BRA_1_serie-a/results_2627.csv",
+        "sha256": "14ba43d7d69b4ba1b3b6f93fc9154350bb53cf3ba18f64f72f4aff95ddbb5891"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/BRA_1_serie-a/fixtures_2627.csv",
+        "sha256": "1279e374f7434a3f11cd0c99e48960896c5d5fb32fa5d5ca6da678e569d12df1"
+      },
+      "fields": {
+        "played": 10,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 0,
+        "searchable": 0,
+        "dateOnly": 0,
+        "forecast": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "Série B",
+      "slug": "BRA_2_serie-b",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/BRA_2_serie-b/results_2627.csv",
+        "sha256": "cf1cee254c44cd5e97ccc40fa5a06e3eec49a5b863201bf841da58f40c57a246"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/BRA_2_serie-b/fixtures_2627.csv",
+        "sha256": "1279e374f7434a3f11cd0c99e48960896c5d5fb32fa5d5ca6da678e569d12df1"
+      },
+      "fields": {
+        "played": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 0,
+        "searchable": 0,
+        "dateOnly": 0,
+        "forecast": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "Chinese Super League",
+      "slug": "CHN_1_super-league",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/CHN_1_super-league/results_2627.csv",
+        "sha256": "ed129fd420aa77320a74f8612b7f934438b6ab31d0cc199e13ef82aa67c125be"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/CHN_1_super-league/fixtures_2627.csv",
+        "sha256": "1279e374f7434a3f11cd0c99e48960896c5d5fb32fa5d5ca6da678e569d12df1"
+      },
+      "fields": {
+        "played": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 0,
+        "searchable": 0,
+        "dateOnly": 0,
+        "forecast": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "HNL",
+      "slug": "CRO_1_hnl",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/CRO_1_hnl/results_2627.csv",
+        "sha256": "4115bc3c4efdeeef3ad302edabd34ec0ef35efd8b7a9472c91c031f7b36470ca"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/CRO_1_hnl/fixtures_2627.csv",
+        "sha256": "a80a0171a703c27641056845890267dd1a3afcc3bec03e6ac7cedb29789fec5c"
+      },
+      "fields": {
+        "played": 4,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 5,
+        "searchable": 5,
+        "dateOnly": 0,
+        "forecast": 5,
+        "half": 5,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "Cyprus League",
+      "slug": "CYP_1_first-division",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/CYP_1_first-division/results_2627.csv",
+        "sha256": "bb89608443f07c0b96d388b66fcaff023620debdf4491193fc4f9fced0c9abc7"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/CYP_1_first-division/fixtures_2627.csv",
+        "sha256": "5fd24e4fbcb11e5f4f4fbd2b36760f45d773398ed7685edbdc3835fe9e3897bd"
+      },
+      "fields": {
+        "played": 14,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 6,
+        "searchable": 6,
+        "dateOnly": 0,
+        "forecast": 6,
+        "half": 6,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "Chance Liga",
+      "slug": "CZE_1_chance-liga",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/CZE_1_chance-liga/results_2627.csv",
+        "sha256": "90f4d46a4b6cc53537cde55f4c8a2331833404e3ab4820e099786cc0ae2dafb9"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/CZE_1_chance-liga/fixtures_2627.csv",
+        "sha256": "4778ebf796989e029070257d25111d656739f6bf468d59e388462376fccf18c5"
+      },
+      "fields": {
+        "played": 9,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 8,
+        "searchable": 8,
+        "dateOnly": 0,
+        "forecast": 8,
+        "half": 8,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "Danish Superliga",
+      "slug": "DEN_1_superliga",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/DEN_1_superliga/results_2627.csv",
+        "sha256": "f2df6caeff54eb3ffe87c88626832db3deabd7f4c148944d50a98dc90cb6bf64"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/DEN_1_superliga/fixtures_2627.csv",
+        "sha256": "d10c910fdad4f80981761c64e44e1ce3f93d31c46571415b23809a0e145400cd"
+      },
+      "fields": {
+        "played": 6,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 0,
+        "searchable": 0,
+        "dateOnly": 0,
+        "forecast": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "Premier League",
+      "slug": "ENG_1_premier-league",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/ENG_1_premier-league/results_2627.csv",
+        "sha256": "36831c39c3acfd429ea551ea4ce580d8f5a9a37ba9e99422ffdebfb08f65e78f"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/ENG_1_premier-league/fixtures_2627.csv",
+        "sha256": "87140a3718210333d2cd52890aa23cb2969d253b00a1d1537dbc102498fb6ea1"
+      },
+      "fields": {
+        "played": 20,
+        "half": 20,
+        "corners": 20,
+        "halfCorners": 0,
+        "cards": 20,
+        "halfCards": 0,
+        "shots": 20
+      },
+      "next": {
+        "fixtures": 10,
+        "searchable": 10,
+        "dateOnly": 0,
+        "forecast": 10,
+        "half": 10,
+        "corners": 10,
+        "halfCorners": 0,
+        "cards": 10,
+        "shots": 10
+      }
+    },
+    {
+      "league": "EFL Championship",
+      "slug": "ENG_2_championship",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/ENG_2_championship/results_2627.csv",
+        "sha256": "2f3f9ecc5c184a3a37df90780b4e752694544f679b79bd077adacd133f56998a"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/ENG_2_championship/fixtures_2627.csv",
+        "sha256": "753c4e5ac6a55c78720c1b6e2e6ee7362d143866144b2d89d41bb8374b13d098"
+      },
+      "fields": {
+        "played": 24,
+        "half": 24,
+        "corners": 24,
+        "halfCorners": 0,
+        "cards": 24,
+        "halfCards": 0,
+        "shots": 24
+      },
+      "next": {
+        "fixtures": 12,
+        "searchable": 12,
+        "dateOnly": 0,
+        "forecast": 12,
+        "half": 12,
+        "corners": 12,
+        "halfCorners": 0,
+        "cards": 12,
+        "shots": 12
+      }
+    },
+    {
+      "league": "EFL League One",
+      "slug": "ENG_3_league-one",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/ENG_3_league-one/results_2627.csv",
+        "sha256": "8a40d4713605b97b22c356dba5d99f50758ce7c9b3c8b7c35c5051ee20ffeb94"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/ENG_3_league-one/fixtures_2627.csv",
+        "sha256": "b3594085f0c6c9c7d55ce7f9895963c45f53d71267ad1e2d4b9d1b9beb7040b8"
+      },
+      "fields": {
+        "played": 13,
+        "half": 13,
+        "corners": 13,
+        "halfCorners": 0,
+        "cards": 13,
+        "halfCards": 0,
+        "shots": 13
+      },
+      "next": {
+        "fixtures": 11,
+        "searchable": 11,
+        "dateOnly": 0,
+        "forecast": 11,
+        "half": 11,
+        "corners": 11,
+        "halfCorners": 0,
+        "cards": 11,
+        "shots": 11
+      }
+    },
+    {
+      "league": "EFL League Two",
+      "slug": "ENG_4_league-two",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/ENG_4_league-two/results_2627.csv",
+        "sha256": "41d7e42935b917c8833560ae48a4fc134fe18789bd432f06dd3fd309cec1d44e"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/ENG_4_league-two/fixtures_2627.csv",
+        "sha256": "81c338e02812ac22609ed042b367626ec3af2984c1fe0761093a75a8a97d8c07"
+      },
+      "fields": {
+        "played": 13,
+        "half": 13,
+        "corners": 13,
+        "halfCorners": 0,
+        "cards": 13,
+        "halfCards": 0,
+        "shots": 13
+      },
+      "next": {
+        "fixtures": 12,
+        "searchable": 12,
+        "dateOnly": 0,
+        "forecast": 12,
+        "half": 12,
+        "corners": 12,
+        "halfCorners": 0,
+        "cards": 12,
+        "shots": 12
+      }
+    },
+    {
+      "league": "National League",
+      "slug": "ENG_5_national-league",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/ENG_5_national-league/results_2627.csv",
+        "sha256": "f1f2f19e9773fe63197fd1c0dfd8e3e206153875e74e01a42e42e68bc7807790"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/ENG_5_national-league/fixtures_2627.csv",
+        "sha256": "b115bc1ee22dd00df376bde5ce11b17973dbfdc5f52619e86580194512d3a7af"
+      },
+      "fields": {
+        "played": 20,
+        "half": 20,
+        "corners": 20,
+        "halfCorners": 0,
+        "cards": 20,
+        "halfCards": 0,
+        "shots": 20
+      },
+      "next": {
+        "fixtures": 0,
+        "searchable": 0,
+        "dateOnly": 0,
+        "forecast": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "National League North",
+      "slug": "ENG_6_national-league-north",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/ENG_6_national-league-north/results_2627.csv",
+        "sha256": "715ab7033abd52ab9fb7036d0c00b51d1e4e94ff452c6f6869f09776b39f6d29"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/ENG_6_national-league-north/fixtures_2627.csv",
+        "sha256": "ee255864c2488fd4ad205f222bc36771f0c403356e1444751316185530d61b13"
+      },
+      "fields": {
+        "played": 24,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 3,
+        "searchable": 3,
+        "dateOnly": 0,
+        "forecast": 3,
+        "half": 3,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "National League South",
+      "slug": "ENG_6_national-league-south",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/ENG_6_national-league-south/results_2627.csv",
+        "sha256": "b661ef0785ebac2f8d949bfaa65132de677a44f6c366f3e67c0755e59d4d366b"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/ENG_6_national-league-south/fixtures_2627.csv",
+        "sha256": "84cd69e5b6bf075011419d75c99b0ca63ac38e6c75d5b974faca1e47d3bc8716"
+      },
+      "fields": {
+        "played": 18,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 4,
+        "searchable": 4,
+        "dateOnly": 0,
+        "forecast": 4,
+        "half": 4,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "Northern Premier League",
+      "slug": "ENG_7_northern-premier-league",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/ENG_7_northern-premier-league/results_2627.csv",
+        "sha256": "ebb68deb2993d674e1c9e911bd925070bd2312ef3c580d3cb005c140acce9c55"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/ENG_7_northern-premier-league/fixtures_2627.csv",
+        "sha256": "008f5f381cbc7dd9224714012f08a81ac366d5fb9b2d635f008816867911db38"
+      },
+      "fields": {
+        "played": 12,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 9,
+        "searchable": 9,
+        "dateOnly": 0,
+        "forecast": 9,
+        "half": 9,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "EFL Cup (Carabao Cup)",
+      "slug": "ENG_CUP_efl-cup",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/ENG_CUP_efl-cup/results_2627.csv",
+        "sha256": "4e84d23565c12eb39ee9ca6e02cadd673fbb5a88e643c028ca5722de2995a100"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/ENG_CUP_efl-cup/fixtures_2627.csv",
+        "sha256": "0a2fc82d2b6334c7743fee5f6ac75f1d5a8066ee2310e3fa2ea25496f4412198"
+      },
+      "fields": {
+        "played": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 0,
+        "searchable": 0,
+        "dateOnly": 0,
+        "forecast": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "FA Cup",
+      "slug": "ENG_CUP_fa-cup",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/ENG_CUP_fa-cup/results_2627.csv",
+        "sha256": "8d93076fcac6143ef90f64496ed38d8a51157882d6a3188e3f552aeec4b30bd8"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/ENG_CUP_fa-cup/fixtures_2627.csv",
+        "sha256": "3c07a1d7f7497a914d1932d1da3c3ef45251a976cc3da5c8bad07a095bd60266"
+      },
+      "fields": {
+        "played": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 0,
+        "searchable": 0,
+        "dateOnly": 0,
+        "forecast": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "La Liga",
+      "slug": "ESP_1_la-liga",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/ESP_1_la-liga/results_2627.csv",
+        "sha256": "ea5754597a53893266553f55b6b19aa22af664b8504628350d0c0451537ba73e"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/ESP_1_la-liga/fixtures_2627.csv",
+        "sha256": "391c76357482f966467fa51eef365ebdc3366fc8d27b5dd2b004ceb559fc62bc"
+      },
+      "fields": {
+        "played": 13,
+        "half": 12,
+        "corners": 12,
+        "halfCorners": 0,
+        "cards": 12,
+        "halfCards": 0,
+        "shots": 12
+      },
+      "next": {
+        "fixtures": 10,
+        "searchable": 10,
+        "dateOnly": 0,
+        "forecast": 10,
+        "half": 10,
+        "corners": 10,
+        "halfCorners": 0,
+        "cards": 10,
+        "shots": 10
+      }
+    },
+    {
+      "league": "Segunda División",
+      "slug": "ESP_2_segunda-division",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/ESP_2_segunda-division/results_2627.csv",
+        "sha256": "4ec9c08d5a5fbb5818a78d70b908305c3e65add7ee1e7dd9e41d8bca1e8b5676"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/ESP_2_segunda-division/fixtures_2627.csv",
+        "sha256": "c337f43e16965697a9cc5e605f4ae147cb09225b3e97b4b3099825d32414ca3c"
+      },
+      "fields": {
+        "played": 14,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 11,
+        "searchable": 11,
+        "dateOnly": 0,
+        "forecast": 11,
+        "half": 11,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "Copa del Rey",
+      "slug": "ESP_CUP_copa-del-rey",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/ESP_CUP_copa-del-rey/results_2627.csv",
+        "sha256": "b3976874aa9769b4d37e953a8f2249f56063815ea9d3865a0cb7344cd393062f"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/ESP_CUP_copa-del-rey/fixtures_2627.csv",
+        "sha256": "5f33b9e938934f0f1c29cbdd7d0a8c2ef8bd43f137236ebdf955a0ccaabbabac"
+      },
+      "fields": {
+        "played": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 0,
+        "searchable": 0,
+        "dateOnly": 0,
+        "forecast": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "Veikkausliiga",
+      "slug": "FIN_1_veikkausliiga",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/FIN_1_veikkausliiga/results_2627.csv",
+        "sha256": "28deee6d77662681fcdcdba7262a155441ef065077e6ebd77655a757129df87c"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/FIN_1_veikkausliiga/fixtures_2627.csv",
+        "sha256": "1279e374f7434a3f11cd0c99e48960896c5d5fb32fa5d5ca6da678e569d12df1"
+      },
+      "fields": {
+        "played": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 0,
+        "searchable": 0,
+        "dateOnly": 0,
+        "forecast": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "Ligue 1",
+      "slug": "FRA_1_ligue-1",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/FRA_1_ligue-1/results_2627.csv",
+        "sha256": "e7f628c54df0922569fa77709343d8aee4543a7e01bc6b4e4c2025c7e05f906c"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/FRA_1_ligue-1/fixtures_2627.csv",
+        "sha256": "9af4aa7046b7f099ad3dcb994b09b01478df5f8d04b34dd7044e1aede4ad7326"
+      },
+      "fields": {
+        "played": 9,
+        "half": 9,
+        "corners": 9,
+        "halfCorners": 0,
+        "cards": 9,
+        "halfCards": 0,
+        "shots": 9
+      },
+      "next": {
+        "fixtures": 9,
+        "searchable": 9,
+        "dateOnly": 0,
+        "forecast": 9,
+        "half": 9,
+        "corners": 9,
+        "halfCorners": 0,
+        "cards": 9,
+        "shots": 9
+      }
+    },
+    {
+      "league": "Ligue 2",
+      "slug": "FRA_2_ligue-2",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/FRA_2_ligue-2/results_2627.csv",
+        "sha256": "2d82274e8a7f8097c56f93264eb080333b41c8cbb47251c1730b0c5aa93f42b9"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/FRA_2_ligue-2/fixtures_2627.csv",
+        "sha256": "7412f62a30d047ec29de188f0ff334eba252937462c8ea6d63b03a49f2adc228"
+      },
+      "fields": {
+        "played": 9,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 9,
+        "searchable": 9,
+        "dateOnly": 0,
+        "forecast": 9,
+        "half": 9,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "Bundesliga",
+      "slug": "GER_1_bundesliga",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/GER_1_bundesliga/results_2627.csv",
+        "sha256": "a1efc54c46ab76d350c293f639aba62a3c593bf58dca9d6b49595859a8e9bcb9"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/GER_1_bundesliga/fixtures_2627.csv",
+        "sha256": "e600693458e5732eed8fdade27c4bdf9507c5ff5ddd5871f8b1b992949d2264c"
+      },
+      "fields": {
+        "played": 9,
+        "half": 9,
+        "corners": 9,
+        "halfCorners": 0,
+        "cards": 9,
+        "halfCards": 0,
+        "shots": 9
+      },
+      "next": {
+        "fixtures": 9,
+        "searchable": 9,
+        "dateOnly": 0,
+        "forecast": 9,
+        "half": 9,
+        "corners": 9,
+        "halfCorners": 0,
+        "cards": 9,
+        "shots": 9
+      }
+    },
+    {
+      "league": "2. Bundesliga",
+      "slug": "GER_2_2-bundesliga",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/GER_2_2-bundesliga/results_2627.csv",
+        "sha256": "f500746844e5459cc125f83e57ca0947babec43db4f4e803766294c19c614edf"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/GER_2_2-bundesliga/fixtures_2627.csv",
+        "sha256": "f92680a2b68b21b14b6b57bd0a37748c9482d620d0cb15dd19d3dc35ee9f8e17"
+      },
+      "fields": {
+        "played": 9,
+        "half": 9,
+        "corners": 9,
+        "halfCorners": 0,
+        "cards": 9,
+        "halfCards": 0,
+        "shots": 9
+      },
+      "next": {
+        "fixtures": 9,
+        "searchable": 9,
+        "dateOnly": 0,
+        "forecast": 9,
+        "half": 9,
+        "corners": 9,
+        "halfCorners": 0,
+        "cards": 9,
+        "shots": 9
+      }
+    },
+    {
+      "league": "3. Liga",
+      "slug": "GER_3_3-liga",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/GER_3_3-liga/results_2627.csv",
+        "sha256": "71024d01ee9d82214f378680a0fc8a6dc30f7f732ae300757c50d8d19a365f49"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/GER_3_3-liga/fixtures_2627.csv",
+        "sha256": "c3763fde0dc384bfb368c6ef555979448fd650988ba43281f4ebd0269c0cf22f"
+      },
+      "fields": {
+        "played": 10,
+        "half": 10,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 10,
+        "searchable": 10,
+        "dateOnly": 0,
+        "forecast": 10,
+        "half": 10,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "DFB-Pokal",
+      "slug": "GER_CUP_dfb-pokal",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/GER_CUP_dfb-pokal/results_2627.csv",
+        "sha256": "1062d755377c9967434a1aba14cca2a0eb4f5c7e70a52429dc4c06d5818a3090"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/GER_CUP_dfb-pokal/fixtures_2627.csv",
+        "sha256": "1279e374f7434a3f11cd0c99e48960896c5d5fb32fa5d5ca6da678e569d12df1"
+      },
+      "fields": {
+        "played": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 0,
+        "searchable": 0,
+        "dateOnly": 0,
+        "forecast": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "Super League Greece",
+      "slug": "GRE_1_super-league",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/GRE_1_super-league/results_2627.csv",
+        "sha256": "633bd43570e4d80966986c979031949f723217b3273954bdc4aaa090a876eb10"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/GRE_1_super-league/fixtures_2627.csv",
+        "sha256": "264c7e34c9ea6b2305c0b74ff4e04a42eb081e6d61e6e9929122c7fb06982f4b"
+      },
+      "fields": {
+        "played": 6,
+        "half": 6,
+        "corners": 6,
+        "halfCorners": 0,
+        "cards": 6,
+        "halfCards": 0,
+        "shots": 6
+      },
+      "next": {
+        "fixtures": 7,
+        "searchable": 7,
+        "dateOnly": 0,
+        "forecast": 7,
+        "half": 7,
+        "corners": 7,
+        "halfCorners": 0,
+        "cards": 7,
+        "shots": 7
+      }
+    },
+    {
+      "league": "League of Ireland First Division",
+      "slug": "IRE_2_first-division",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/IRE_2_first-division/results_2627.csv",
+        "sha256": "1eb7746187b5ebed6eb27648244f2ed2732af9c1270a35b4fff9b42d143478ec"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/IRE_2_first-division/fixtures_2627.csv",
+        "sha256": "1279e374f7434a3f11cd0c99e48960896c5d5fb32fa5d5ca6da678e569d12df1"
+      },
+      "fields": {
+        "played": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 0,
+        "searchable": 0,
+        "dateOnly": 0,
+        "forecast": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "League of Ireland National League",
+      "slug": "IRE_3_national-league",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/IRE_3_national-league/results_2627.csv",
+        "sha256": "b0588275d1dfff79c1e2a0f024f4e1bfd7c2e3dd03aac373a37c8c53946364de"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/IRE_3_national-league/fixtures_2627.csv",
+        "sha256": "1279e374f7434a3f11cd0c99e48960896c5d5fb32fa5d5ca6da678e569d12df1"
+      },
+      "fields": {
+        "played": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 0,
+        "searchable": 0,
+        "dateOnly": 0,
+        "forecast": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "Serie A",
+      "slug": "ITA_1_serie-a",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/ITA_1_serie-a/results_2627.csv",
+        "sha256": "79a396312aaf75b569851477b5d8d4588578d07365c3ea10edd99fefc30ab2d6"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/ITA_1_serie-a/fixtures_2627.csv",
+        "sha256": "ac91f2d66df32cec594b2466384258d2a012aa9e3edb128c8b24a54cccb335e6"
+      },
+      "fields": {
+        "played": 10,
+        "half": 10,
+        "corners": 10,
+        "halfCorners": 0,
+        "cards": 10,
+        "halfCards": 0,
+        "shots": 10
+      },
+      "next": {
+        "fixtures": 10,
+        "searchable": 10,
+        "dateOnly": 0,
+        "forecast": 10,
+        "half": 10,
+        "corners": 10,
+        "halfCorners": 0,
+        "cards": 10,
+        "shots": 10
+      }
+    },
+    {
+      "league": "Serie B",
+      "slug": "ITA_2_serie-b",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/ITA_2_serie-b/results_2627.csv",
+        "sha256": "6e6a735612926a36dfbe191dac91575109ba628c80fa7e010fc0ffc887e1b82e"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/ITA_2_serie-b/fixtures_2627.csv",
+        "sha256": "434ab9746124b32ecf89c77fc3b42e68d960ef3f1520f1444c3bade44d66812f"
+      },
+      "fields": {
+        "played": 20,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 10,
+        "searchable": 10,
+        "dateOnly": 0,
+        "forecast": 10,
+        "half": 10,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "Coppa Italia",
+      "slug": "ITA_CUP_coppa-italia",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/ITA_CUP_coppa-italia/results_2627.csv",
+        "sha256": "399364e9e42da23aff1b35bd1f3f494b355343330c69fec1d817a92d9b594b30"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/ITA_CUP_coppa-italia/fixtures_2627.csv",
+        "sha256": "9f21cd368a4f9c857315c4c9bcab7ab1e3af2824a4a7e8fa98b54b78fd67cfa4"
+      },
+      "fields": {
+        "played": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 0,
+        "searchable": 0,
+        "dateOnly": 0,
+        "forecast": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "J1 League",
+      "slug": "JPN_1_j1-league",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/JPN_1_j1-league/results_2627.csv",
+        "sha256": "b24139f5fd9e7b1aed9ebbd69f3f299d6275e59948968a6487652e3480c0a577"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/JPN_1_j1-league/fixtures_2627.csv",
+        "sha256": "cb45834fe13f395e02fa13d0164056885091a0094ef186c7ad45dc6b79f56dc7"
+      },
+      "fields": {
+        "played": 10,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 10,
+        "searchable": 10,
+        "dateOnly": 0,
+        "forecast": 10,
+        "half": 10,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "Kazakhstan Premier League",
+      "slug": "KAZ_1_premier-league",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/KAZ_1_premier-league/results_2627.csv",
+        "sha256": "f68fe3f48f2c8d45b1df83452331110da00585e178134a87c79c790c82e624ce"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/KAZ_1_premier-league/fixtures_2627.csv",
+        "sha256": "1279e374f7434a3f11cd0c99e48960896c5d5fb32fa5d5ca6da678e569d12df1"
+      },
+      "fields": {
+        "played": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 0,
+        "searchable": 0,
+        "dateOnly": 0,
+        "forecast": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "Liga MX",
+      "slug": "MEX_1_liga-mx",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/MEX_1_liga-mx/results_2627.csv",
+        "sha256": "59ee4e37016a353b52964b78534a3ede755fc382ea13e1d1168597d42313aac8"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/MEX_1_liga-mx/fixtures_2627.csv",
+        "sha256": "5461693cd89378df77521b0ecb3c0acf39ffe67e645a3301f099648c04de8062"
+      },
+      "fields": {
+        "played": 4,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 1,
+        "searchable": 1,
+        "dateOnly": 0,
+        "forecast": 1,
+        "half": 1,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "Liga de Expansión MX",
+      "slug": "MEX_2_liga-expansion",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/MEX_2_liga-expansion/results_2627.csv",
+        "sha256": "c86ddb25ba71d95a7637b2c3d84253e09e98a4d94e31e3a08a08b5e7a3d7a087"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/MEX_2_liga-expansion/fixtures_2627.csv",
+        "sha256": "1279e374f7434a3f11cd0c99e48960896c5d5fb32fa5d5ca6da678e569d12df1"
+      },
+      "fields": {
+        "played": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 0,
+        "searchable": 0,
+        "dateOnly": 0,
+        "forecast": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "Eredivisie",
+      "slug": "NED_1_eredivisie",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/NED_1_eredivisie/results_2627.csv",
+        "sha256": "d97e00d8a0fa52b64f37a265087131a1547dd54d0df9eb355147cd554e4a4418"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/NED_1_eredivisie/fixtures_2627.csv",
+        "sha256": "3ef9629b8cfb0775c647d0cee84ee0a2c0906b5e264e53c8c0f2d3178ad1be18"
+      },
+      "fields": {
+        "played": 8,
+        "half": 8,
+        "corners": 8,
+        "halfCorners": 0,
+        "cards": 8,
+        "halfCards": 0,
+        "shots": 8
+      },
+      "next": {
+        "fixtures": 8,
+        "searchable": 8,
+        "dateOnly": 0,
+        "forecast": 8,
+        "half": 8,
+        "corners": 8,
+        "halfCorners": 0,
+        "cards": 8,
+        "shots": 8
+      }
+    },
+    {
+      "league": "Eerste Divisie",
+      "slug": "NED_2_eerste-divisie",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/NED_2_eerste-divisie/results_2627.csv",
+        "sha256": "11ff60b167c9fa0a96633aeca44e407f1ca170654fcc33ca24e5f8bc281d6fbd"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/NED_2_eerste-divisie/fixtures_2627.csv",
+        "sha256": "1ac955a1205bfdc64e5d7921736f2b43332b37de7b57e7a1d461f988d0a1777c"
+      },
+      "fields": {
+        "played": 14,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 12,
+        "searchable": 12,
+        "dateOnly": 0,
+        "forecast": 12,
+        "half": 12,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "KNVB Beker",
+      "slug": "NED_CUP_knvb-beker",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/NED_CUP_knvb-beker/results_2627.csv",
+        "sha256": "44069d9f9e070dd23cb90b38dc25d4eba581864481050701e6dea0717c433ea7"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/NED_CUP_knvb-beker/fixtures_2627.csv",
+        "sha256": "cb66a315f022bf8d33b9a1d5a5c041df7a08cff01d665b4395750b119cab6653"
+      },
+      "fields": {
+        "played": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 0,
+        "searchable": 0,
+        "dateOnly": 0,
+        "forecast": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "Eliteserien",
+      "slug": "NOR_1_eliteserien",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/NOR_1_eliteserien/results_2627.csv",
+        "sha256": "3a5e533ac586859bd15566135671aa0a66930f66561c9c70eb2aa92074f9caf9"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/NOR_1_eliteserien/fixtures_2627.csv",
+        "sha256": "372e68929d8b402e74bbb207500d684e00394c1ae52c53ba25510cfe852334c6"
+      },
+      "fields": {
+        "played": 8,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 8,
+        "searchable": 8,
+        "dateOnly": 0,
+        "forecast": 8,
+        "half": 8,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "Ekstraklasa",
+      "slug": "POL_1_ekstraklasa",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/POL_1_ekstraklasa/results_2627.csv",
+        "sha256": "7a4bea7ae7fd80b3f9c303d3c3970f48033648f12a906e19d4f01ec88fb73456"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/POL_1_ekstraklasa/fixtures_2627.csv",
+        "sha256": "71c551e758a66a87212b3ca51470cb0a553888268658ec8e4f0cd1653b679d30"
+      },
+      "fields": {
+        "played": 9,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 9,
+        "searchable": 9,
+        "dateOnly": 0,
+        "forecast": 9,
+        "half": 9,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "I Liga",
+      "slug": "POL_2_division-1",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/POL_2_division-1/results_2627.csv",
+        "sha256": "f1fe0d12f9fbc8471550e533d96bee1480d40d91cdbd886cb312fa0e1cab3145"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/POL_2_division-1/fixtures_2627.csv",
+        "sha256": "8403664593a74917e6908c1ffd2ff1ab60b876fc61193c508862754a5803577f"
+      },
+      "fields": {
+        "played": 9,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 9,
+        "searchable": 9,
+        "dateOnly": 0,
+        "forecast": 9,
+        "half": 9,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "II Liga",
+      "slug": "POL_3_division-2",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/POL_3_division-2/results_2627.csv",
+        "sha256": "856343d785af647aeebb4ce784135a5085b7d2cc2c3bcbfc243e98f48b28d4b0"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/POL_3_division-2/fixtures_2627.csv",
+        "sha256": "7399fe57848b93508ebf410f8863bae6ecb7538b07b94b55d1591eb17675aeb7"
+      },
+      "fields": {
+        "played": 6,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 0,
+        "searchable": 0,
+        "dateOnly": 0,
+        "forecast": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "Portekiz Ligi",
+      "slug": "POR_1_primeira-liga",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/POR_1_primeira-liga/results_2627.csv",
+        "sha256": "77ec7be313675df16ac04a8a7b7cb27e97e7c7723607ea7afa8f21e19a67eba1"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/POR_1_primeira-liga/fixtures_2627.csv",
+        "sha256": "60fee980a383e313f4931fdc799940ed4edaf15a4796251fc4f8539e49c704a3"
+      },
+      "fields": {
+        "played": 9,
+        "half": 9,
+        "corners": 9,
+        "halfCorners": 0,
+        "cards": 9,
+        "halfCards": 0,
+        "shots": 9
+      },
+      "next": {
+        "fixtures": 9,
+        "searchable": 9,
+        "dateOnly": 0,
+        "forecast": 9,
+        "half": 9,
+        "corners": 9,
+        "halfCorners": 0,
+        "cards": 9,
+        "shots": 9
+      }
+    },
+    {
+      "league": "Taça de Portugal",
+      "slug": "POR_CUP_taca-de-portugal",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/POR_CUP_taca-de-portugal/results_2627.csv",
+        "sha256": "2d0d27d48f4f35500ad3fa76eeb33a81e2dd842fe3334bbd9cc0a9b321478d87"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/POR_CUP_taca-de-portugal/fixtures_2627.csv",
+        "sha256": "47759b35126259c68af3266d66f624fa91f198d133d9a68f5e3873d782ea0a77"
+      },
+      "fields": {
+        "played": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 0,
+        "searchable": 0,
+        "dateOnly": 0,
+        "forecast": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "Liga I",
+      "slug": "ROU_1_liga-1",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/ROU_1_liga-1/results_2627.csv",
+        "sha256": "d48de1a58a9819a23368b317aff2655cb112656c2c2fd03e65f3c83c38b91410"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/ROU_1_liga-1/fixtures_2627.csv",
+        "sha256": "96ce6a0508cbc464eb709b633771266d66a98673e2850926d5f9cdfacd3937cc"
+      },
+      "fields": {
+        "played": 8,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 7,
+        "searchable": 7,
+        "dateOnly": 0,
+        "forecast": 7,
+        "half": 7,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "Russian Premier Liga",
+      "slug": "RUS_1_premier-liga",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/RUS_1_premier-liga/results_2627.csv",
+        "sha256": "cc0d0b5d4aa45977ee5345e4bb1daf45749b1c73a5256d6b8537dfcae63f4e16"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/RUS_1_premier-liga/fixtures_2627.csv",
+        "sha256": "e422430f7b88a0749a5d0eafd98005a1c9e4275b3fe525789f7d688cd55af387"
+      },
+      "fields": {
+        "played": 7,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 0,
+        "searchable": 0,
+        "dateOnly": 0,
+        "forecast": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "Saudi Pro League",
+      "slug": "SAU_1_pro-league",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/SAU_1_pro-league/results_2627.csv",
+        "sha256": "6301e1360f3d26cd7ce31fceeaf7f69383da2d1927d4d7f797d344070c94812c"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/SAU_1_pro-league/fixtures_2627.csv",
+        "sha256": "74633d947811c3947de3adb94dd6a21b4d6c9d09f2cc1251beaf549b6a7245dc"
+      },
+      "fields": {
+        "played": 10,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 5,
+        "searchable": 5,
+        "dateOnly": 0,
+        "forecast": 5,
+        "half": 5,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "Scottish Premiership",
+      "slug": "SCO_1_premiership",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/SCO_1_premiership/results_2627.csv",
+        "sha256": "7de24cfbffe5d5708ced2d01c11a91b7ec4798a6055f96a8c37ace21c198778c"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/SCO_1_premiership/fixtures_2627.csv",
+        "sha256": "e7eae4d53f8540728222fd0345125fbcdd72d5ca72817602aa3237da958e0b6c"
+      },
+      "fields": {
+        "played": 12,
+        "half": 12,
+        "corners": 12,
+        "halfCorners": 0,
+        "cards": 12,
+        "halfCards": 0,
+        "shots": 12
+      },
+      "next": {
+        "fixtures": 4,
+        "searchable": 4,
+        "dateOnly": 0,
+        "forecast": 4,
+        "half": 4,
+        "corners": 4,
+        "halfCorners": 0,
+        "cards": 4,
+        "shots": 4
+      }
+    },
+    {
+      "league": "Scottish Championship",
+      "slug": "SCO_2_championship",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/SCO_2_championship/results_2627.csv",
+        "sha256": "a90724c8c72c607cbce6536ddf5025274589d3e6c92d2f57f120cde973b128b9"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/SCO_2_championship/fixtures_2627.csv",
+        "sha256": "fe99f75c0b25609105422b1124b9cc00230d896389737517b97481d5d92d42b7"
+      },
+      "fields": {
+        "played": 6,
+        "half": 6,
+        "corners": 6,
+        "halfCorners": 0,
+        "cards": 6,
+        "halfCards": 0,
+        "shots": 6
+      },
+      "next": {
+        "fixtures": 5,
+        "searchable": 5,
+        "dateOnly": 0,
+        "forecast": 5,
+        "half": 5,
+        "corners": 5,
+        "halfCorners": 0,
+        "cards": 5,
+        "shots": 5
+      }
+    },
+    {
+      "league": "Scottish League One",
+      "slug": "SCO_3_league-one",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/SCO_3_league-one/results_2627.csv",
+        "sha256": "df7c47f44616ac8c49b22af193fa56b0937b47bfe9fcc3be0a5ab0413d325d53"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/SCO_3_league-one/fixtures_2627.csv",
+        "sha256": "6b23cc0835f1edbebf93f85a1fa61e7f9ac2633c659a32f9d3f464bfdd415cc7"
+      },
+      "fields": {
+        "played": 5,
+        "half": 5,
+        "corners": 5,
+        "halfCorners": 0,
+        "cards": 5,
+        "halfCards": 0,
+        "shots": 5
+      },
+      "next": {
+        "fixtures": 5,
+        "searchable": 5,
+        "dateOnly": 0,
+        "forecast": 4,
+        "half": 4,
+        "corners": 4,
+        "halfCorners": 0,
+        "cards": 4,
+        "shots": 4
+      }
+    },
+    {
+      "league": "Scottish League Two",
+      "slug": "SCO_4_league-two",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/SCO_4_league-two/results_2627.csv",
+        "sha256": "8fd53406aaf37b29a5c5943ca6cd155ba00e267f6fd4997606c17c93f0915f99"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/SCO_4_league-two/fixtures_2627.csv",
+        "sha256": "121e668f101ab8651c869a690de3e23d10f5c321fdcdc80dcc961ea9d8e84acd"
+      },
+      "fields": {
+        "played": 5,
+        "half": 5,
+        "corners": 5,
+        "halfCorners": 0,
+        "cards": 5,
+        "halfCards": 0,
+        "shots": 5
+      },
+      "next": {
+        "fixtures": 5,
+        "searchable": 5,
+        "dateOnly": 0,
+        "forecast": 3,
+        "half": 3,
+        "corners": 3,
+        "halfCorners": 0,
+        "cards": 3,
+        "shots": 3
+      }
+    },
+    {
+      "league": "Scottish League Cup",
+      "slug": "SCO_CUP_league-cup",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/SCO_CUP_league-cup/results_2627.csv",
+        "sha256": "02e145f8307eb95cd0bc7333d093f27d1eff74def12508408d1879b3d2cae5ff"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/SCO_CUP_league-cup/fixtures_2627.csv",
+        "sha256": "1e8cc3cffd4024fba2884f97c78757ed2a7ae4418c8671dbdabfad336f6b18aa"
+      },
+      "fields": {
+        "played": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 1,
+        "searchable": 1,
+        "dateOnly": 0,
+        "forecast": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "Scottish Cup",
+      "slug": "SCO_CUP_scottish-cup",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/SCO_CUP_scottish-cup/results_2627.csv",
+        "sha256": "b3d602585627089516ee4856079d067ede7e6ed0af30c151943c1d70dc501e50"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/SCO_CUP_scottish-cup/fixtures_2627.csv",
+        "sha256": "31123a1faf22f2c38f1e33d543ef59c088578b6df67de8cd7eeead47c3b81b60"
+      },
+      "fields": {
+        "played": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 0,
+        "searchable": 0,
+        "dateOnly": 0,
+        "forecast": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "Swiss Super League",
+      "slug": "SUI_1_super-league",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/SUI_1_super-league/results_2627.csv",
+        "sha256": "4d1d51a4bdc87cd1e55b08c8270330b5daf5133826f85088cc71ff6bc2367372"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/SUI_1_super-league/fixtures_2627.csv",
+        "sha256": "fa2f8b79c7f783e338afc48fe26368a49d487e5ff7b14ea5394d4d40493ae322"
+      },
+      "fields": {
+        "played": 6,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 6,
+        "searchable": 6,
+        "dateOnly": 0,
+        "forecast": 6,
+        "half": 6,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "Swiss Cup",
+      "slug": "SUI_CUP_swiss-cup",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/SUI_CUP_swiss-cup/results_2627.csv",
+        "sha256": "d76588971daf701a28b3f7a6926ab3cb1d2947209d8f67fd2a20ded5e3314e36"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/SUI_CUP_swiss-cup/fixtures_2627.csv",
+        "sha256": "12e53dab813036ffc3272139356bcffb5e458b0d0d28315658aa1674f1fccb13"
+      },
+      "fields": {
+        "played": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 0,
+        "searchable": 0,
+        "dateOnly": 0,
+        "forecast": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "Nike Liga",
+      "slug": "SVK_1_nike-liga",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/SVK_1_nike-liga/results_2627.csv",
+        "sha256": "e617e711fec091a997d63dc980426977a13d987b118240ef9436168c9bbf4085"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/SVK_1_nike-liga/fixtures_2627.csv",
+        "sha256": "5b6156d1738913a23d38e922d616502d49a7e96ac9d7fc2311c6a3772be184dd"
+      },
+      "fields": {
+        "played": 6,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 6,
+        "searchable": 6,
+        "dateOnly": 0,
+        "forecast": 6,
+        "half": 6,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "Prva Liga",
+      "slug": "SVN_1_prva-liga",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/SVN_1_prva-liga/results_2627.csv",
+        "sha256": "d82868aa6b9f1c7ba3e7fc433b38cf4accefcad13baa8353d2798ecb9a7feff9"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/SVN_1_prva-liga/fixtures_2627.csv",
+        "sha256": "7de4b582814b90d2cd8c3ec4b39d562f767a5e2f673344df185f77480ca9d67c"
+      },
+      "fields": {
+        "played": 6,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 0,
+        "searchable": 0,
+        "dateOnly": 0,
+        "forecast": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "Allsvenskan",
+      "slug": "SWE_1_allsvenskan",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/SWE_1_allsvenskan/results_2627.csv",
+        "sha256": "426014aab22fc05286007a219bdb133633679f9204fb919b89cb96b0d4f52253"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/SWE_1_allsvenskan/fixtures_2627.csv",
+        "sha256": "1279e374f7434a3f11cd0c99e48960896c5d5fb32fa5d5ca6da678e569d12df1"
+      },
+      "fields": {
+        "played": 2,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 0,
+        "searchable": 0,
+        "dateOnly": 0,
+        "forecast": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "Süper Lig",
+      "slug": "TUR_1_super-lig",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/TUR_1_super-lig/results_2627.csv",
+        "sha256": "300a1fc152377164d81046c9b26bde2db272806dbbdf4ab28f7d9b3a29549cfd"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/TUR_1_super-lig/fixtures_2627.csv",
+        "sha256": "d1c98210726ecafad22ff91a345ef0ef480572b53dc0468a9c3b50939a787f8c"
+      },
+      "fields": {
+        "played": 9,
+        "half": 9,
+        "corners": 9,
+        "halfCorners": 0,
+        "cards": 9,
+        "halfCards": 0,
+        "shots": 9
+      },
+      "next": {
+        "fixtures": 9,
+        "searchable": 9,
+        "dateOnly": 0,
+        "forecast": 9,
+        "half": 9,
+        "corners": 9,
+        "halfCorners": 0,
+        "cards": 9,
+        "shots": 9
+      }
+    },
+    {
+      "league": "Trendyol 1. Lig",
+      "slug": "TUR_2_1-lig",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/TUR_2_1-lig/results_2627.csv",
+        "sha256": "0809fbf56f0062645ce2123267d128f26021c02045a7be3a902e64d52769ffb9"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/TUR_2_1-lig/fixtures_2627.csv",
+        "sha256": "142710acbe1c8e03ba0077d3f94ca8bf3b856c480c3492fbee87a3ecca07eeb4"
+      },
+      "fields": {
+        "played": 10,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 10,
+        "searchable": 10,
+        "dateOnly": 0,
+        "forecast": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "Ukrainian Premier League",
+      "slug": "UKR_1_premier-league",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/UKR_1_premier-league/results_2627.csv",
+        "sha256": "cc7949a6e5f84f9aabe2d7a2da8aaaa1ed7f6f06764d2b9588bf66d514bd53df"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/UKR_1_premier-league/fixtures_2627.csv",
+        "sha256": "44a003db5d5263f09ef626986e961756ec0333790d3653bea73605085e3d8ba0"
+      },
+      "fields": {
+        "played": 11,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 6,
+        "searchable": 6,
+        "dateOnly": 0,
+        "forecast": 6,
+        "half": 6,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "Major League Soccer",
+      "slug": "USA_1_mls",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/USA_1_mls/results_2627.csv",
+        "sha256": "0bf44e140e388f575e2428bffc697420d6afca6ca2e6b60ae9fdc91d2b5791ef"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/USA_1_mls/fixtures_2627.csv",
+        "sha256": "68b706f9055a244b7661cd3f623f3ade8a7665fcdd7e972dc78482b7f4400371"
+      },
+      "fields": {
+        "played": 7,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 2,
+        "searchable": 2,
+        "dateOnly": 0,
+        "forecast": 2,
+        "half": 2,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "Cymru Premier",
+      "slug": "WAL_1_cymru-premier",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/WAL_1_cymru-premier/results_2627.csv",
+        "sha256": "7b405b94d328df73230a90821a14c5f1dfc3523927bd32a7a38ea2c12fe43963"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/WAL_1_cymru-premier/fixtures_2627.csv",
+        "sha256": "f6f94d7be2115d64141ae40def7ec495ef149858ef0285a8c5c943c25ff87c27"
+      },
+      "fields": {
+        "played": 9,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 0,
+        "searchable": 0,
+        "dateOnly": 0,
+        "forecast": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "Cymru North",
+      "slug": "WAL_2_cymru-north",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/WAL_2_cymru-north/results_2627.csv",
+        "sha256": "c0b0f762e9a279483d09236dbda1b225d272cb27d0d549dbd0aeed149bd3cb56"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/WAL_2_cymru-north/fixtures_2627.csv",
+        "sha256": "1a9a02217bc04a1f0302dc30b10e1cc90a2adb72c10f20fafc5a4043f43339b1"
+      },
+      "fields": {
+        "played": 9,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 0,
+        "searchable": 0,
+        "dateOnly": 0,
+        "forecast": 0,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    },
+    {
+      "league": "Cymru South",
+      "slug": "WAL_3_cymru-south",
+      "results": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/WAL_3_cymru-south/results_2627.csv",
+        "sha256": "379ea067297a202928b2266617964d0e9fd615981e2ab4852292d4a67cb0d44b"
+      },
+      "fixtures": {
+        "url": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/WAL_3_cymru-south/fixtures_2627.csv",
+        "sha256": "a37f55505f2b7c5680f667ed2bb56aa59d026e272e375b98bacfc614fe4354f3"
+      },
+      "fields": {
+        "played": 8,
+        "half": 0,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "halfCards": 0,
+        "shots": 0
+      },
+      "next": {
+        "fixtures": 2,
+        "searchable": 2,
+        "dateOnly": 0,
+        "forecast": 2,
+        "half": 2,
+        "corners": 0,
+        "halfCorners": 0,
+        "cards": 0,
+        "shots": 0
+      }
+    }
+  ],
+  "missing": [],
+  "productionSample": {
+    "played": 23,
+    "halfCards": 20,
+    "halfCorners": 3
+  },
+  "archiveScope": {
+    "sources": "Open Matchday CSV ve mevcut resmî skor kayıtları",
+    "periodStatisticSource": "ESPN · panelde kayıtlı doğrulanmış maç raporları"
+  }
+}

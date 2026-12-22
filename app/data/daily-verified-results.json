@@ -1,0 +1,2200 @@
+{
+  "DAILY-0001": {
+    "status": "verified",
+    "score": "0-1",
+    "source1": "https://ge.globo.com/pr/futebol/brasileirao-serie-a/jogo/18-11-2026/coritiba-santos.ghtml",
+    "source2": "https://sports.ncnews.com.br/2026/11/18/coritiba-x-santos-fc-resultado-gols-e-tabela-18-11-2026/",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "0-0",
+    "detailSource": "https://ge.globo.com/pr/futebol/brasileirao-serie-a/jogo/18-11-2026/coritiba-santos.ghtml",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0002": {
+    "status": "verified",
+    "score": "2-0",
+    "source1": "https://www.livescore.mobi/football/2026-11-19/?tz=3",
+    "source2": "https://www.espn.com.br/futebol/brasileirao/artigo/_/id/17532536/classificacao-brasileirao-como-ficou-tabela-apos-jogos-corinthians-gremio",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "2-0",
+    "detailSource": "https://veja.abril.com.br/brasileiro-serie-a-2026/18-11-2026/remo-e-chapecoense/",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0003": {
+    "status": "verified",
+    "score": "2-1",
+    "source1": "https://www.livescore.mobi/football/2026-11-19/?tz=3",
+    "source2": "https://www.espn.com.br/futebol/brasileirao/artigo/_/id/17532536/classificacao-brasileirao-como-ficou-tabela-apos-jogos-corinthians-gremio",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "0-0",
+    "detailSource": "https://www.terra.com.br/esportes/futebol/brasileiro-serie-a/ao-vivo/cruzeiro-x-palmeiras/98035/",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0004": {
+    "status": "verified",
+    "score": "2-1",
+    "source1": "https://www.livescore.mobi/football/2026-11-19/?tz=3",
+    "source2": "https://www.espn.com.br/futebol/brasileirao/artigo/_/id/17532536/classificacao-brasileirao-como-ficou-tabela-apos-jogos-corinthians-gremio",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "2-1",
+    "detailSource": "https://www.fferj.com.br/partidas/6522",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0005": {
+    "status": "verified",
+    "score": "4-0",
+    "source1": "https://www.livescore.mobi/football/2026-11-19/?tz=3",
+    "source2": "https://www.espn.com.br/futebol/brasileirao/artigo/_/id/17532536/classificacao-brasileirao-como-ficou-tabela-apos-jogos-corinthians-gremio",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "2-0",
+    "detailSource": "https://www.futanalises.com.br/partidas/corinthians-x-botafogo-2026-11-18-19621736",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0006": {
+    "status": "verified",
+    "score": "0-0",
+    "source1": "https://www.livescore.mobi/football/2026-11-19/?tz=3",
+    "source2": "https://www.espn.com.br/futebol/brasileirao/artigo/_/id/17532536/classificacao-brasileirao-como-ficou-tabela-apos-jogos-corinthians-gremio",
+    "checkedAt": "2026-11-22T02:55:49Z"
+  },
+  "DAILY-0007": {
+    "status": "verified",
+    "score": "2-1",
+    "source1": "https://vixesportes.com/brasileirao-serie-a/resultados-35-rodada-brasileirao-vasco-vitoria-fluminense/",
+    "source2": "https://edicao.correiobraziliense.com.br/correiobraziliense/2026/11/20/all.pdf",
+    "checkedAt": "2026-11-22T21:30:25Z",
+    "halfScore": "1-0",
+    "detailSource": "https://www.terra.com.br/esportes/futebol/brasileiro-serie-a/ao-vivo/vasco-da-gama-x-internacional/98045/",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0008": {
+    "status": "verified",
+    "score": "2-1",
+    "source1": "https://vixesportes.com/brasileirao-serie-a/resultados-35-rodada-brasileirao-vasco-vitoria-fluminense/",
+    "source2": "https://www.livescore.mobi/football/2026-11-20/?tz=3",
+    "checkedAt": "2026-11-22T21:30:25Z",
+    "halfScore": "2-0",
+    "detailSource": "https://www.terra.com.br/esportes/futebol/brasileiro-serie-a/ao-vivo/vitoria-x-bragantino/98046/",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0009": {
+    "status": "verified",
+    "score": "0-1",
+    "source1": "https://www.livescore.mobi/football/2026-11-20/?tz=3",
+    "source2": "https://www.soccerbase.com/matches/results.sd?date=2026-11-20",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "0-1",
+    "detailSource": "https://www.benchmarkfutestats.com.br/jogo/8409826/",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0010": {
+    "status": "verified",
+    "score": "1-3",
+    "source1": "https://www.livescore.mobi/football/2026-11-20/?tz=3",
+    "source2": "https://www.soccerbase.com/matches/results.sd?date=2026-11-20",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "1-1",
+    "detailSource": "https://oddsbook.com/football/usa/major-league-soccer/orlando-city-sc-vs-fc-cincinnati/1649491/",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0011": {
+    "status": "verified",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "score": "1-1",
+    "source1": "https://www.rsl.com/news/heroic-rafael-cabral-display-advances-rsl-through-to-vancouver-for-first-round-of-audi-2026-mls-cup-playoffs",
+    "source2": "https://www.sounderatheart.com/2026/11/eliminated-sounders-fall-in-shootout/",
+    "note": "Seri penaltıları 90 dakika skoruna eklenmedi.",
+    "halfScore": "1-0",
+    "detailSource": "https://oddsbook.com/football/usa/major-league-soccer/seattle-sounders-vs-real-salt-lake/1649492/",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0012": {
+    "status": "verified",
+    "score": "1-1",
+    "source1": "https://www.livescore.mobi/football/2026-11-20/?tz=3",
+    "source2": "https://www.soccerbase.com/matches/results.sd?date=2026-11-20",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "0-0",
+    "detailSource": "https://scoremondo.com/en/match/kashima-antlers-shimizu-s-pulse-31557071",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0013": {
+    "status": "verified",
+    "score": "0-1",
+    "source1": "https://www.livescore.mobi/football/2026-11-20/?tz=3",
+    "source2": "https://www.soccerbase.com/matches/results.sd?date=2026-11-20",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "0-0",
+    "detailSource": "https://www.soccernews.com/matches/kashiwa-reysol-vs-jef-united-ichihara-chiba-j-league-2026-27-574538/?tab=lineups",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0014": {
+    "status": "verified",
+    "score": "1-2",
+    "source1": "https://www.livescore.mobi/football/2026-11-20/?tz=3",
+    "source2": "https://www.soccerbase.com/matches/results.sd?date=2026-11-20",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "0-1",
+    "detailSource": "https://goalsignal.com/int/matches/vissel-kobe-vs-mito-hollyhock/5803667",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0015": {
+    "status": "verified",
+    "score": "1-2",
+    "source1": "https://www.livescore.mobi/football/2026-11-20/?tz=3",
+    "source2": "https://www.soccerbase.com/matches/results.sd?date=2026-11-20",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "0-2",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GER_2_2-bundesliga/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0016": {
+    "status": "verified",
+    "score": "3-1",
+    "source1": "https://www.livescore.mobi/football/2026-11-20/?tz=3",
+    "source2": "https://www.soccerbase.com/matches/results.sd?date=2026-11-20",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "2-1",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GER_2_2-bundesliga/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0017": {
+    "status": "verified",
+    "score": "1-6",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GER_3_3-liga/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-20/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "0-2",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GER_3_3-liga/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0018": {
+    "status": "verified",
+    "score": "1-0",
+    "source1": "https://www.livescore.mobi/football/2026-11-20/?tz=3",
+    "source2": "https://news.maxifoot.fr/ligue-2/les-resultats-de-la-soiree-foot-468028.htm",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "0-0",
+    "detailSource": "https://www.nrpyrenees.fr/sports/resultats-sportifs/football/ligue-2/rencontre/548041/nancy-dijon",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0019": {
+    "status": "verified",
+    "score": "1-3",
+    "source1": "https://www.livescore.mobi/football/2026-11-20/?tz=3",
+    "source2": "https://news.maxifoot.fr/ligue-2/les-resultats-de-la-soiree-foot-468028.htm",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "1-1",
+    "detailSource": "https://www.ladepeche.fr/sports/resultats-sportifs/football/ligue-2/rencontre/548038/guingamp-rodez",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0020": {
+    "status": "verified",
+    "score": "4-2",
+    "source1": "https://www.livescore.mobi/football/2026-11-20/?tz=3",
+    "source2": "https://news.maxifoot.fr/ligue-2/les-resultats-de-la-soiree-foot-468028.htm",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "2-0",
+    "detailSource": "https://www.footballcritic.com/ligue-2-fc-annecy-clermont-foot-63/match-stats/4320985",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0021": {
+    "status": "verified",
+    "score": "2-1",
+    "source1": "https://www.livescore.mobi/football/2026-11-20/?tz=3",
+    "source2": "https://news.maxifoot.fr/ligue-2/les-resultats-de-la-soiree-foot-468028.htm",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "1-1",
+    "detailSource": "https://www.footballcritic.com/ligue-2-fc-metz-us-boulogne-cote-dopale/match-stats/4320988",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0022": {
+    "status": "verified",
+    "score": "2-1",
+    "source1": "https://www.livescore.mobi/football/2026-11-20/?tz=3",
+    "source2": "https://news.footeo.com/2026/11/20/ligue-2-nancy-rejoint-saint-etienne-en-tete-le-red-star-simpose-apres-une-panne-delectricite-18163",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "1-0",
+    "detailSource": "https://www.nrpyrenees.fr/sports/resultats-sportifs/football/ligue-2/rencontre/548043/red-star-fc-pau",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0023": {
+    "status": "verified",
+    "score": "1-4",
+    "source1": "https://www.livescore.mobi/football/2026-11-20/?tz=3",
+    "source2": "https://www.knvb.nl/competities/keuken-kampioen-divisie/uitslagen",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "0-3",
+    "detailSource": "https://www.soccernews.com/matches/almere-city-fc-vs-nac-breda-eerste-divisie-2026-27-559129/?tab=lineups",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0024": {
+    "status": "verified",
+    "score": "3-0",
+    "source1": "https://www.livescore.mobi/football/2026-11-20/?tz=3",
+    "source2": "https://www.knvb.nl/competities/keuken-kampioen-divisie/uitslagen",
+    "checkedAt": "2026-11-22T02:55:49Z"
+  },
+  "DAILY-0025": {
+    "status": "verified",
+    "score": "1-0",
+    "source1": "https://www.livescore.mobi/football/2026-11-20/?tz=3",
+    "source2": "https://www.knvb.nl/competities/keuken-kampioen-divisie/uitslagen",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "1-0",
+    "detailSource": "https://www.vvv-venlo.nl/nieuws/vvv-venlo-komt-tekort-tegen-fc-den-bosch",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0026": {
+    "status": "verified",
+    "score": "1-2",
+    "source1": "https://www.livescore.mobi/football/2026-11-20/?tz=3",
+    "source2": "https://www.knvb.nl/competities/keuken-kampioen-divisie/uitslagen",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "1-0",
+    "detailSource": "https://www.ajax.nl/artikelen/jong-ajax-pakt-overwinning-in-slotfase-in-volendam",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0027": {
+    "status": "verified",
+    "score": "5-1",
+    "source1": "https://www.livescore.mobi/football/2026-11-20/?tz=3",
+    "source2": "https://www.knvb.nl/competities/keuken-kampioen-divisie/uitslagen",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "3-0",
+    "detailSource": "https://www.kovascore.com/football/match/eerste-divisie/helmond-fc-dordrecht-4734177",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0028": {
+    "status": "verified",
+    "score": "2-1",
+    "source1": "https://www.livescore.mobi/football/2026-11-20/?tz=3",
+    "source2": "https://www.knvb.nl/competities/keuken-kampioen-divisie/uitslagen",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "1-0",
+    "detailSource": "https://www.soccernews.com/matches/heracles-almelo-vs-jong-psv-eerste-divisie-2026-27-559128/",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0029": {
+    "status": "verified",
+    "score": "1-0",
+    "source1": "https://www.livescore.mobi/football/2026-11-20/?tz=3",
+    "source2": "https://www.knvb.nl/competities/keuken-kampioen-divisie/uitslagen",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "0-0",
+    "detailSource": "https://www.futbol24.com/match/2026/11/20/national/Netherlands/Eerste-Divisie/2026-2027/Jong-Utrecht/vs/Emmen",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0030": {
+    "status": "verified",
+    "score": "1-0",
+    "source1": "https://www.livescore.mobi/football/2026-11-20/?tz=3",
+    "source2": "https://www.knvb.nl/competities/keuken-kampioen-divisie/uitslagen",
+    "checkedAt": "2026-11-22T02:55:49Z"
+  },
+  "DAILY-0031": {
+    "status": "verified",
+    "score": "0-3",
+    "source1": "https://www.livescore.mobi/football/2026-11-20/?tz=3",
+    "source2": "https://www.knvb.nl/competities/keuken-kampioen-divisie/uitslagen",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "0-3",
+    "detailSource": "https://www.kovascore.com/football/match/eerste-divisie/vitesse-jong-az-alkmaar-4734173",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0032": {
+    "status": "verified",
+    "score": "1-1",
+    "source1": "https://www.livescore.mobi/football/2026-11-20/?tz=3",
+    "source2": "https://www.soccerbase.com/matches/results.sd?date=2026-11-20",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "1-1",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GER_1_bundesliga/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0033": {
+    "status": "verified",
+    "score": "1-3",
+    "source1": "https://www.livescore.mobi/football/2026-11-20/?tz=3",
+    "source2": "https://www.soccerbase.com/matches/results.sd?date=2026-11-20",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "1-2",
+    "detailSource": "https://www.soccernews.com/matches/andorra-cf-vs-cd-leganes-segunda-division-2026-27-565167/",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0034": {
+    "status": "verified",
+    "score": "0-2",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/ITA_2_serie-b/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-20/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "0-1",
+    "detailSource": "https://ezco.gg/football/match/hellas-verona-vs-cesena-2026-11-20/",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0035": {
+    "status": "verified",
+    "score": "0-0",
+    "source1": "https://www.livescore.mobi/football/2026-11-20/?tz=3",
+    "source2": "https://www.soccerbase.com/matches/results.sd?date=2026-11-20",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "0-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/SCO_2_championship/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0036": {
+    "status": "verified",
+    "score": "1-0",
+    "source1": "https://www.livescore.mobi/football/2026-11-20/?tz=3",
+    "source2": "https://www.soccerbase.com/matches/results.sd?date=2026-11-20",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "0-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/BEL_1_pro-league/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0037": {
+    "status": "verified",
+    "score": "2-3",
+    "source1": "https://www.livescore.mobi/football/2026-11-20/?tz=3",
+    "source2": "https://www.soccerbase.com/matches/results.sd?date=2026-11-20",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "0-3",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/ENG_5_national-league/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0038": {
+    "status": "verified",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "score": "1-1",
+    "halfScore": "0-1",
+    "extraTimeScore": "2-2",
+    "source1": "https://www.365scores.com/es/news/velez-vs-belgrano-tiempo-extra-vivo/",
+    "source2": "https://tntsports.com.ar/amp/ligaprofesional/velez-belgrano-clausura-playoffs-cuartos-20261120-0021.html",
+    "note": "90 dakika 1–1. Uzatma skoru 2–2 ve seri penaltıları değerlendirmeye alınmadı.",
+    "detailSource": "https://www.365scores.com/es/news/velez-vs-belgrano-tiempo-extra-vivo/",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0039": {
+    "status": "verified",
+    "score": "1-1",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/MEX_1_liga-mx/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-21/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "1-0",
+    "detailSource": "https://www.futbol24.com/match/2026/11/21/national/Mexico/Primera-Division/2026-2027/Apertura/Puebla/vs/Atl-San-Luis",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0040": {
+    "status": "verified",
+    "score": "3-3",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/MEX_1_liga-mx/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-21/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "1-1",
+    "detailSource": "https://www.soccernews.com/matches/fc-juarez-vs-atlas-fc-liga-mx-2026-568015/",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0041": {
+    "status": "verified",
+    "score": "1-0",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/MEX_1_liga-mx/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-21/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0042": {
+    "status": "verified",
+    "score": "2-1",
+    "source1": "https://www.livescore.mobi/football/2026-11-21/?tz=3",
+    "source2": "https://www.jleague.jp/match/j1/2026/112108/live-commentary/",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "0-1",
+    "detailSource": "https://www.jleague.jp/match/j1/2026/112108/live-commentary/",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0043": {
+    "status": "verified",
+    "score": "0-0",
+    "source1": "https://www.livescore.mobi/football/2026-11-21/?tz=3",
+    "source2": "https://www.nikkei.com/article/DGXZQODH211QU0R21C26A1000000/",
+    "checkedAt": "2026-11-22T02:55:49Z"
+  },
+  "DAILY-0044": {
+    "status": "verified",
+    "score": "2-2",
+    "source1": "https://www.livescore.mobi/football/2026-11-21/?tz=3",
+    "source2": "https://www.footballchannel.jp/2026/11/21/post1058588/",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "1-0",
+    "detailSource": "https://www.vjstats.com/matches/7030/sanfrecce-hiroshima-vs-yokohama-f-marinos",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0045": {
+    "status": "verified",
+    "score": "0-0",
+    "source1": "https://www.livescore.mobi/football/2026-11-21/?tz=3",
+    "source2": "https://news.mynavi.jp/article/20261121-5376210/",
+    "checkedAt": "2026-11-22T02:55:49Z"
+  },
+  "DAILY-0046": {
+    "status": "verified",
+    "score": "0-3",
+    "source1": "https://www.livescore.mobi/football/2026-11-21/?tz=3",
+    "source2": "https://news.mynavi.jp/article/20261121-5376210/",
+    "checkedAt": "2026-11-22T02:55:49Z"
+  },
+  "DAILY-0047": {
+    "status": "verified",
+    "score": "1-0",
+    "source1": "https://www.livescore.mobi/football/2026-11-21/?tz=3",
+    "source2": "https://www.daily.co.jp/soccer/2026/11/21/0021059170.shtml",
+    "checkedAt": "2026-11-22T02:55:49Z"
+  },
+  "DAILY-0048": {
+    "status": "verified",
+    "score": "0-1",
+    "source1": "https://www.jleague.jp/en/match/j1/2026/112106/",
+    "source2": "https://www.livescore.mobi/football/2026-11-21/?tz=3",
+    "checkedAt": "2026-11-22T21:30:25Z"
+  },
+  "DAILY-0049": {
+    "status": "verified",
+    "score": "1-0",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/TUR_1_super-lig/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-21/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "1-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/TUR_1_super-lig/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z",
+    "firstHalfCorners": [
+      0,
+      1
+    ]
+  },
+  "DAILY-0050": {
+    "status": "verified",
+    "score": "1-2",
+    "source1": "https://www.livescore.mobi/football/2026-11-21/?tz=3",
+    "source2": "https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-2bl100.html",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "1-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GER_2_2-bundesliga/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0051": {
+    "status": "verified",
+    "score": "2-1",
+    "source1": "https://www.livescore.mobi/football/2026-11-21/?tz=3",
+    "source2": "https://bundesliga.com/de/2bundesliga/news/hannover-96-spvgg-greuther-fuerth-spieltag-12-spielbericht-highlights-40068",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "0-1",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GER_2_2-bundesliga/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0052": {
+    "status": "verified",
+    "score": "3-0",
+    "source1": "https://www.livescore.mobi/football/2026-11-21/?tz=3",
+    "source2": "https://www.bundesliga.com/de/2bundesliga/news/vfl-wolfsburg-holstein-kiel-spieltag-12-spielbericht-highlights-40070",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "0-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GER_2_2-bundesliga/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0053": {
+    "status": "verified",
+    "score": "0-1",
+    "source1": "https://www.livescore.mobi/football/2026-11-21/?tz=3",
+    "source2": "https://www.soccerbase.com/matches/results.sd?date=2026-11-21",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "0-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/ENG_3_league-one/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0054": {
+    "status": "verified",
+    "score": "2-1",
+    "source1": "https://www.livescore.mobi/football/2026-11-21/?tz=3",
+    "source2": "https://www.soccerbase.com/matches/results.sd?date=2026-11-21",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "0-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/ENG_5_national-league/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0055": {
+    "status": "verified",
+    "score": "1-3",
+    "source1": "https://www.livescore.mobi/football/2026-11-21/?tz=3",
+    "source2": "https://www.soccerbase.com/matches/results.sd?date=2026-11-21",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "0-1",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/ENG_5_national-league/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0056": {
+    "status": "verified",
+    "score": "1-1",
+    "source1": "https://www.livescore.mobi/football/2026-11-21/?tz=3",
+    "source2": "https://www.laliga.com/en-GB/laliga-hypermotion",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "0-1",
+    "detailSource": "https://flashsportapp.com/es/futbol/partido/sabadell-granada-cf-2026-11-21-1570034/",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0057": {
+    "status": "verified",
+    "score": "1-0",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/FRA_2_ligue-2/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-23/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "note": "Sonuçlar, takım sırası iki kaynakta eşleşen güncellenmiş maç gününe (2026-11-23 UTC) ait.",
+    "playedOnUtc": "2026-11-23"
+  },
+  "DAILY-0058": {
+    "status": "verified",
+    "score": "1-0",
+    "source1": "https://www.livescore.mobi/football/2026-11-21/?tz=3",
+    "source2": "https://news.footeo.com/2026/11/21/ligue-2-saint-etienne-gagne-a-reims-et-repousse-nancy-a-trois-points-montpellier-chute-a-laval-18249",
+    "checkedAt": "2026-11-22T02:55:49Z"
+  },
+  "DAILY-0059": {
+    "status": "verified",
+    "score": "3-1",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GER_3_3-liga/results_2627.csv",
+    "source2": "https://www.alemannia-aachen.de/profis/spiele-tabelle/1000/14-Spieltag-14e/",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "3-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GER_3_3-liga/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0060": {
+    "status": "verified",
+    "score": "2-1",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GER_3_3-liga/results_2627.csv",
+    "source2": "https://www.alemannia-aachen.de/profis/spiele-tabelle/1000/14-Spieltag-14e/",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "1-1",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GER_3_3-liga/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0061": {
+    "status": "verified",
+    "score": "2-1",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GER_3_3-liga/results_2627.csv",
+    "source2": "https://www.alemannia-aachen.de/profis/spiele-tabelle/1000/14-Spieltag-14e/",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "1-1",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GER_3_3-liga/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0062": {
+    "status": "verified",
+    "score": "0-3",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GER_3_3-liga/results_2627.csv",
+    "source2": "https://www.alemannia-aachen.de/profis/spiele-tabelle/1000/14-Spieltag-14e/",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "0-1",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GER_3_3-liga/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0063": {
+    "status": "verified",
+    "score": "4-0",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GER_3_3-liga/results_2627.csv",
+    "source2": "https://www.alemannia-aachen.de/profis/spiele-tabelle/1000/14-Spieltag-14e/",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "1-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GER_3_3-liga/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0064": {
+    "status": "verified",
+    "score": "2-2",
+    "source1": "https://www.livescore.mobi/football/2026-11-21/?tz=3",
+    "source2": "https://www.calciovicentino.it/2026/11/21/i-risultati-di-sabato-21-novembre-vicenza-pareggia-ad-ascoli/",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "1-1",
+    "detailSource": "https://www.kovascore.com/football/match/serie-b/ascoli-vicenza-4784312",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0065": {
+    "status": "verified",
+    "score": "1-0",
+    "source1": "https://www.livescore.mobi/football/2026-11-21/?tz=3",
+    "source2": "https://www.calciovicentino.it/2026/11/21/i-risultati-di-sabato-21-novembre-vicenza-pareggia-ad-ascoli/",
+    "checkedAt": "2026-11-22T02:55:49Z"
+  },
+  "DAILY-0066": {
+    "status": "verified",
+    "score": "2-0",
+    "source1": "https://www.livescore.mobi/football/2026-11-21/?tz=3",
+    "source2": "https://www.gazzettadimodena.it/sport/2026/11/21/news/il-modena-batte-la-juve-stabia-e-va-a-piu-cinque-sull-ascoli-1.100945492",
+    "checkedAt": "2026-11-22T02:55:49Z"
+  },
+  "DAILY-0067": {
+    "status": "verified",
+    "score": "1-0",
+    "source1": "https://www.livescore.mobi/football/2026-11-21/?tz=3",
+    "source2": "https://www.calciovicentino.it/2026/11/21/i-risultati-di-sabato-21-novembre-vicenza-pareggia-ad-ascoli/",
+    "checkedAt": "2026-11-22T02:55:49Z"
+  },
+  "DAILY-0068": {
+    "status": "verified",
+    "score": "2-2",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/BEL_1_pro-league/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-21/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "1-1",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/BEL_1_pro-league/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0069": {
+    "status": "verified",
+    "score": "1-1",
+    "source1": "https://www.livescore.mobi/football/2026-11-21/?tz=3",
+    "source2": "https://www.soccerbase.com/matches/results.sd?date=2026-11-21",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "0-1",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/ENG_2_championship/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0070": {
+    "status": "verified",
+    "score": "0-1",
+    "source1": "https://www.livescore.mobi/football/2026-11-21/?tz=3",
+    "source2": "https://www.soccerbase.com/matches/results.sd?date=2026-11-21",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "0-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/ENG_3_league-one/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z",
+    "firstHalfCorners": [
+      2,
+      1
+    ]
+  },
+  "DAILY-0071": {
+    "status": "verified",
+    "score": "2-0",
+    "source1": "https://www.livescore.mobi/football/2026-11-21/?tz=3",
+    "source2": "https://gotifo.com/competitions/national-league-352",
+    "checkedAt": "2026-11-22T21:30:25Z",
+    "halfScore": "1-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/ENG_5_national-league/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0072": {
+    "status": "verified",
+    "score": "0-2",
+    "source1": "https://www.livescore.mobi/football/2026-11-21/?tz=3",
+    "source2": "https://gotifo.com/competitions/national-league-352",
+    "checkedAt": "2026-11-22T21:30:25Z",
+    "halfScore": "0-1",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/ENG_5_national-league/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0073": {
+    "status": "verified",
+    "score": "5-0",
+    "source1": "https://www.livescore.mobi/football/2026-11-21/?tz=3",
+    "source2": "https://gotifo.com/competitions/national-league-352",
+    "checkedAt": "2026-11-22T21:30:25Z",
+    "halfScore": "2-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/ENG_5_national-league/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0074": {
+    "status": "verified",
+    "score": "1-2",
+    "source1": "https://www.livescore.mobi/football/2026-11-21/?tz=3",
+    "source2": "https://gotifo.com/competitions/national-league-352",
+    "checkedAt": "2026-11-22T21:30:25Z",
+    "halfScore": "0-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/ENG_5_national-league/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0075": {
+    "status": "verified",
+    "score": "2-2",
+    "source1": "https://www.livescore.mobi/football/2026-11-21/?tz=3",
+    "source2": "https://gotifo.com/competitions/national-league-352",
+    "checkedAt": "2026-11-22T21:30:25Z",
+    "halfScore": "1-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/ENG_5_national-league/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0076": {
+    "status": "verified",
+    "score": "1-0",
+    "source1": "https://www.livescore.mobi/football/2026-11-21/?tz=3",
+    "source2": "https://gotifo.com/competitions/national-league-352",
+    "checkedAt": "2026-11-22T21:30:25Z",
+    "halfScore": "1-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/ENG_5_national-league/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0077": {
+    "status": "verified",
+    "score": "4-0",
+    "source1": "https://www.livescore.mobi/football/2026-11-21/?tz=3",
+    "source2": "https://gotifo.com/competitions/national-league-352",
+    "checkedAt": "2026-11-22T21:30:25Z",
+    "halfScore": "1-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/ENG_5_national-league/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0078": {
+    "status": "verified",
+    "score": "2-1",
+    "source1": "https://www.livescore.mobi/football/2026-11-21/?tz=3",
+    "source2": "https://gotifo.com/competitions/national-league-352",
+    "checkedAt": "2026-11-22T21:30:25Z",
+    "halfScore": "1-1",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/ENG_5_national-league/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0079": {
+    "status": "verified",
+    "score": "4-1",
+    "source1": "https://www.livescore.mobi/football/2026-11-21/?tz=3",
+    "source2": "https://www.skysports.com/football/live-blog/13611083/celtic-vs-st-mirren-live-scottish-premiership-score-updates-news-prediction-line-ups",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "3-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/SCO_1_premiership/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0080": {
+    "status": "verified",
+    "score": "2-1",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/SCO_1_premiership/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-21/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "1-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/SCO_1_premiership/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0081": {
+    "status": "verified",
+    "score": "2-4",
+    "source1": "https://www.livescore.mobi/football/2026-11-21/?tz=3",
+    "source2": "https://www.espn.in/football/match/_/gameId/401878334",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "1-3",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/SCO_1_premiership/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0082": {
+    "status": "verified",
+    "score": "2-1",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/SCO_2_championship/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-21/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "0-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/SCO_2_championship/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0083": {
+    "status": "postponed",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "source1": "https://gmfc.net/todays-match-postponed-dunfermline-athletic-a/",
+    "source2": "https://www.thescottishsun.co.uk/sport/17095766/spfl-pitch-inspections-postponements-icy-weather/",
+    "note": "Donmuş saha nedeniyle ertelendi."
+  },
+  "DAILY-0084": {
+    "status": "verified",
+    "score": "1-4",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/SCO_2_championship/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-21/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "1-1",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/SCO_2_championship/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0085": {
+    "status": "verified",
+    "score": "0-2",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/SCO_2_championship/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-21/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "0-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/SCO_2_championship/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0086": {
+    "status": "verified",
+    "score": "0-3",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/ESP_2_segunda-division/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-21/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0087": {
+    "status": "verified",
+    "score": "3-0",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GER_3_3-liga/results_2627.csv",
+    "source2": "https://www.alemannia-aachen.de/profis/spiele-tabelle/1000/14-Spieltag-14e/",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "0-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GER_3_3-liga/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0088": {
+    "status": "verified",
+    "score": "3-2",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/NED_2_eerste-divisie/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-21/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "1-1",
+    "detailSource": "https://www.scoreshark.io/football/matches/fc-eindhoven-netherlands-waalwijk-netherlands-2026-11-21",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0089": {
+    "status": "verified",
+    "score": "1-4",
+    "source1": "https://www.livescore.mobi/football/2026-11-21/?tz=3",
+    "source2": "https://nos.nl/liveblog/2640424-read-schiet-feyenoord-razendsnel-op-1-0-tegen-excelsior-ook-utrecht-cambuur",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "0-3",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/NED_1_eredivisie/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0090": {
+    "status": "verified",
+    "score": "1-5",
+    "source1": "https://www.parmacalcio1913.com/en/main-news/serie-a-enilive-parma-1-5-roma/",
+    "source2": "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-12/parma-roma",
+    "checkedAt": "2026-11-22T21:30:25Z",
+    "halfScore": "0-1",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/ITA_1_serie-a/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0091": {
+    "status": "verified",
+    "score": "3-0",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/BEL_1_pro-league/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-21/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "3-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/BEL_1_pro-league/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0092": {
+    "status": "verified",
+    "score": "3-2",
+    "source1": "https://www.livescore.mobi/football/2026-11-21/?tz=3",
+    "source2": "https://gotifo.com/competitions/national-league-352",
+    "checkedAt": "2026-11-22T21:30:25Z",
+    "halfScore": "0-1",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/ENG_5_national-league/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0093": {
+    "status": "verified",
+    "score": "2-0",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/ESP_2_segunda-division/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-21/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0094": {
+    "status": "verified",
+    "score": "2-3",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/NED_1_eredivisie/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-21/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "0-1",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/NED_1_eredivisie/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0095": {
+    "status": "verified",
+    "score": "2-3",
+    "source1": "https://www.livescore.mobi/football/2026-11-21/?tz=3",
+    "source2": "https://nos.nl/liveblog/2640424-read-schiet-feyenoord-razendsnel-op-1-0-tegen-excelsior-ook-utrecht-cambuur",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "1-2",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/NED_1_eredivisie/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0096": {
+    "status": "verified",
+    "score": "0-8",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/SCO_1_premiership/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-21/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "0-4",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/SCO_1_premiership/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0097": {
+    "status": "verified",
+    "score": "0-1",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/ARG_1_liga-profesional/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-21/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0098": {
+    "status": "verified",
+    "score": "0-1",
+    "source1": "https://www.livescore.mobi/football/2026-11-21/?tz=3",
+    "source2": "https://www.sportal.it/calcio/serie-b/pittarello-in-gol-al-pronti-via-il-pisa-batte-l-empoli-e-chiude-il-sabato-di-serie-b-la-classifica-aggiornata.html",
+    "checkedAt": "2026-11-22T02:55:49Z"
+  },
+  "DAILY-0099": {
+    "status": "verified",
+    "score": "0-1",
+    "source1": "https://www.livescore.mobi/football/2026-11-21/?tz=3",
+    "source2": "https://news.footeo.com/2026/11/21/ligue-2-saint-etienne-gagne-a-reims-et-repousse-nancy-a-trois-points-montpellier-chute-a-laval-18249",
+    "checkedAt": "2026-11-22T02:55:49Z"
+  },
+  "DAILY-0100": {
+    "status": "verified",
+    "score": "2-0",
+    "source1": "https://www.livescore.mobi/football/2026-11-21/?tz=3",
+    "source2": "https://www.revolutionsoccer.net/news/recap-revs-shut-out-union-2-0-game-one-round-one",
+    "checkedAt": "2026-11-22T02:55:49Z"
+  },
+  "DAILY-0101": {
+    "status": "verified",
+    "score": "1-1",
+    "source1": "https://www.livescore.mobi/football/2026-11-21/?tz=3",
+    "source2": "https://www.palmeiras.com.br/noticias/palmeiras-empata-com-flamengo-no-nubank-parque-pelo-campeonato-brasileiro/",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "1-0",
+    "detailSource": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/11/21/palmeiras-x-flamengo-brasileirao-rodada-36.ghtm",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0102": {
+    "status": "verified",
+    "score": "2-0",
+    "source1": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/12/fc-st-pauli-vfl-bochum-2419404",
+    "source2": "https://www.sportschau.de/live-und-ergebnisse/european-championships/deutschland-2-bundesliga/ma12194956/fc-st-pauli_vfl-bochum/liveticker",
+    "checkedAt": "2026-11-22T21:30:25Z",
+    "halfScore": "1-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GER_2_2-bundesliga/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0103": {
+    "status": "verified",
+    "score": "1-5",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/BEL_1_pro-league/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-21/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "0-2",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/BEL_1_pro-league/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0104": {
+    "status": "verified",
+    "score": "2-2",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/BEL_1_pro-league/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-21/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "0-2",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/BEL_1_pro-league/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0105": {
+    "status": "verified",
+    "score": "1-0",
+    "source1": "https://www.livescore.mobi/football/2026-11-21/?tz=3",
+    "source2": "https://sscnapoli.it/news/match-report-napoli-vs-torino",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "0-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/ITA_1_serie-a/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0106": {
+    "status": "verified",
+    "score": "1-2",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/ARG_1_liga-profesional/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-21/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "0-1",
+    "detailSource": "https://movil.ole.com.ar/futbol-primera/argentinos-juniors-vs-independiente-ver-hoy-vivo-torneo-clausura_0_9s1ekUFpLT.html",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0107": {
+    "status": "verified",
+    "score": "1-1",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/BRA_2_serie-b/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-22/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "note": "Sonuçlar, takım sırası iki kaynakta eşleşen güncellenmiş maç gününe (2026-11-22 UTC) ait.",
+    "playedOnUtc": "2026-11-22",
+    "halfScore": "1-0",
+    "detailSource": "https://www.terra.com.br/esportes/futebol/brasileiro-serie-b/ao-vivo/atletico-goianiense-x-vila-nova/98049/",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0108": {
+    "status": "verified",
+    "score": "1-0",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/BRA_2_serie-b/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-22/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "note": "Sonuçlar, takım sırası iki kaynakta eşleşen güncellenmiş maç gününe (2026-11-22 UTC) ait.",
+    "playedOnUtc": "2026-11-22"
+  },
+  "DAILY-0109": {
+    "status": "verified",
+    "score": "0-0",
+    "source1": "https://www.laliga.com/es-BR/partido/temporada-2026-2027-laliga-hypermotion-cd-tenerife-rcd-mallorca-15",
+    "source2": "https://www.livescore.mobi/football/2026-11-21/?tz=3",
+    "checkedAt": "2026-11-22T21:30:25Z"
+  },
+  "DAILY-0110": {
+    "status": "verified",
+    "score": "4-1",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/MEX_2_liga-expansion/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-22/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "note": "Sonuçlar, takım sırası iki kaynakta eşleşen güncellenmiş maç gününe (2026-11-22 UTC) ait.",
+    "playedOnUtc": "2026-11-22",
+    "halfScore": "3-1",
+    "detailSource": "https://www.sofascore.com/football/match/club-atletico-la-paz-club-atletico-morelia/EFosDYrd",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0111": {
+    "status": "verified",
+    "score": "1-3",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/NED_1_eredivisie/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-21/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "0-1",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/NED_1_eredivisie/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0112": {
+    "status": "verified",
+    "score": "1-3",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/NED_1_eredivisie/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-21/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "1-2",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/NED_1_eredivisie/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0113": {
+    "status": "verified",
+    "score": "1-2",
+    "source1": "https://www.livescore.mobi/football/2026-11-21/?tz=3",
+    "source2": "https://www.motherwellfc.co.uk/2026/11/21/motherwell-1-2-rangers-5/",
+    "checkedAt": "2026-11-22T02:55:49Z",
+    "halfScore": "1-1",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/SCO_1_premiership/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0114": {
+    "status": "verified",
+    "score": "0-1",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/BRA_1_serie-a/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-21/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "0-0",
+    "detailSource": "https://www.soccernews.com/matches/ec-bahia-vs-coritiba-fbc-campeonato-brasileiro-serie-a-2026-555092/",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0115": {
+    "status": "verified",
+    "score": "3-0",
+    "source1": "https://theprecedentmedia.com/the-precedent-daily-2026-11-22/",
+    "source2": "https://www.fcdallas.com/news/fc-dallas-opens-audi-2026-mls-cup-playoffs-with-commanding-3-0-home-win-over-the-portland-timbers",
+    "checkedAt": "2026-11-22T21:30:25Z",
+    "halfScore": "0-0",
+    "detailSource": "https://www.scorestv.com/en/match/fc-dallas-portland-timbers-2773500",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0116": {
+    "status": "verified",
+    "score": "2-0",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/MEX_1_liga-mx/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-21/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "0-0",
+    "detailSource": "https://www.footballcritic.com/liga-mx-cf-pachuca-deportivo-toluca-fc/match-stats/4321456",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0117": {
+    "status": "verified",
+    "score": "1-2",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/MEX_1_liga-mx/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-21/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "0-1",
+    "detailSource": "https://www.soccernews.com/matches/club-santos-laguna-vs-club-leon-fc-liga-mx-2026-568017/",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0118": {
+    "status": "verified",
+    "score": "0-3",
+    "source1": "https://www.intermiamicf.com/news/match-recap-inter-miami-cf-falls-against-columbus-crew-in-game-one-of-round-one-of-the-audi-2026-mls-cup-playoffs",
+    "source2": "https://abcnews.com/amp/Sports/wireStory/tapia-scores-columbus-beats-messi-inter-miami-3-138351998",
+    "checkedAt": "2026-11-22T21:30:25Z",
+    "halfScore": "0-1",
+    "detailSource": "https://ezco.gg/football/match/inter-miami-vs-columbus-crew-2026-11-21/",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0119": {
+    "status": "verified",
+    "score": "1-2",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/BRA_1_serie-a/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-22/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "0-0",
+    "detailSource": "https://www.terra.com.br/esportes/futebol/brasileiro-serie-a/ao-vivo/chapecoense-x-cruzeiro/98059/",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0120": {
+    "status": "verified",
+    "score": "0-2",
+    "source1": "https://www.livescore.mobi/football/2026-11-22/",
+    "source2": "https://www.365scores.com/es/football/team/pumas-unam-1249",
+    "checkedAt": "2026-11-22T21:30:25Z",
+    "halfScore": "0-0",
+    "detailSource": "https://mis.marcadores.org/pronosticos-deportivos/monterrey-vs-pumas/",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0121": {
+    "status": "verified",
+    "score": "1-0",
+    "source1": "https://www.livescore.mobi/football/2026-11-22/",
+    "source2": "https://gidstats.com/es/futbol/liga-mx/resultados/",
+    "checkedAt": "2026-11-22T21:30:25Z",
+    "halfScore": "0-0",
+    "detailSource": "https://www.footballcritic.com/liga-mx-tigres-de-la-uanl-cf-america/match-stats/4321458",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0122": {
+    "status": "verified",
+    "score": "2-1",
+    "source1": "https://www.livescore.mobi/football/2026-11-22/",
+    "source2": "https://www.footballwebpages.co.uk/dutch-eredivisie/fixtures-results",
+    "checkedAt": "2026-11-22T21:30:25Z",
+    "halfScore": "0-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/NED_1_eredivisie/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0123": {
+    "status": "verified",
+    "score": "1-0",
+    "source1": "https://www.livescore.mobi/football/2026-11-22/",
+    "source2": "https://www.sofascore.com/football/match/sk-beveren-kaa-gent/dibsjXb",
+    "checkedAt": "2026-11-22T21:30:25Z",
+    "halfScore": "0-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/BEL_1_pro-league/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0124": {
+    "status": "verified",
+    "score": "2-2",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GER_2_2-bundesliga/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-22/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "1-2",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GER_2_2-bundesliga/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0125": {
+    "status": "verified",
+    "score": "0-4",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GER_2_2-bundesliga/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-22/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "0-1",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GER_2_2-bundesliga/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0126": {
+    "status": "verified",
+    "score": "0-0",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GER_2_2-bundesliga/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-22/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "0-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GER_2_2-bundesliga/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0127": {
+    "status": "verified",
+    "score": "5-0",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GER_3_3-liga/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-22/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "1-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GER_3_3-liga/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0128": {
+    "status": "verified",
+    "score": "3-0",
+    "source1": "https://www.laliga.com/en-GB/clubs/real-oviedo/results",
+    "source2": "https://as.com/resultados/ficha/equipo/cordoba/342/calendario/",
+    "checkedAt": "2026-11-22T21:30:25Z",
+    "halfScore": "1-0",
+    "detailSource": "https://www.soccernews.com/matches/cordoba-cf-vs-real-oviedo-segunda-division-2026-27-565170/",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0129": {
+    "status": "verified",
+    "score": "3-0",
+    "source1": "https://www.ajax.nl/wedstrijden",
+    "source2": "https://www.footballwebpages.co.uk/dutch-eredivisie/fixtures-results",
+    "checkedAt": "2026-11-22T21:30:25Z",
+    "halfScore": "3-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/NED_1_eredivisie/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0130": {
+    "status": "verified",
+    "score": "1-5",
+    "source1": "https://www.livescore.mobi/football/2026-11-22/",
+    "source2": "https://www.footballwebpages.co.uk/dutch-eredivisie/fixtures-results",
+    "checkedAt": "2026-11-22T21:30:25Z",
+    "halfScore": "1-1",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/NED_1_eredivisie/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0131": {
+    "status": "verified",
+    "score": "1-1",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GRE_1_super-league/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-22/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "1-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GRE_1_super-league/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0132": {
+    "status": "verified",
+    "score": "4-1",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/ITA_2_serie-b/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-22/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "2-1",
+    "detailSource": "https://www.footballcritic.com/serie-b-us-avellino-1912-mantova-1911/match-stats/4421656",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0133": {
+    "status": "verified",
+    "score": "0-1",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/BEL_1_pro-league/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-22/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "0-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/BEL_1_pro-league/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0134": {
+    "status": "verified",
+    "score": "1-0",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GRE_1_super-league/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-22/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "0-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GRE_1_super-league/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0135": {
+    "status": "verified",
+    "score": "0-2",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/ESP_2_segunda-division/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-22/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0136": {
+    "status": "verified",
+    "score": "2-1",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GER_3_3-liga/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-22/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "1-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GER_3_3-liga/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0137": {
+    "status": "verified",
+    "score": "2-0",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GRE_1_super-league/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-22/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "0-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GRE_1_super-league/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0138": {
+    "status": "verified",
+    "score": "0-1",
+    "source1": "https://www.ga-eagles.nl/fortuna-sittard-brengt-go-ahead-eagles-eerste-thuisnederlaag-toe/",
+    "source2": "https://www.sittardsdagblad.nl/sport/fortuna-sittard-wint-ook-bij-go-ahead-eagles-en-blijft-voor-achtste-keer-ongeslagen",
+    "checkedAt": "2026-11-22T21:30:25Z",
+    "halfScore": "0-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/NED_1_eredivisie/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0139": {
+    "status": "verified",
+    "score": "1-1",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/ITA_2_serie-b/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-22/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "1-0",
+    "detailSource": "https://www.footballcritic.com/serie-b-ss-arezzo-calcio-padova/match-stats/4421654",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0140": {
+    "status": "verified",
+    "score": "6-2",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GRE_1_super-league/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-22/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "2-2",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GRE_1_super-league/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0141": {
+    "status": "verified",
+    "score": "1-0",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/BEL_1_pro-league/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-22/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "0-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/BEL_1_pro-league/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0142": {
+    "status": "verified",
+    "score": "2-1",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/ESP_2_segunda-division/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-22/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "1-1",
+    "detailSource": "https://www.laliga.com/es-GB/partido/temporada-2026-2027-laliga-hypermotion-girona-fc-sd-eibar-15",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0143": {
+    "status": "verified",
+    "score": "1-1",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/ESP_2_segunda-division/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-22/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "0-0",
+    "detailSource": "https://www.laliga.com/es-GB/partido/temporada-2026-2027-laliga-hypermotion-rc-celta-fortuna-real-valladolid-cf-15",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0144": {
+    "status": "verified",
+    "score": "4-0",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GRE_1_super-league/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-22/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "1-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GRE_1_super-league/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0145": {
+    "status": "verified",
+    "score": "1-2",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/BEL_1_pro-league/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-22/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "0-1",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/BEL_1_pro-league/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z",
+    "firstHalfCorners": [
+      3,
+      1
+    ]
+  },
+  "DAILY-0146": {
+    "status": "verified",
+    "score": "2-0",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GER_3_3-liga/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-22/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "0-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GER_3_3-liga/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0147": {
+    "status": "verified",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "score": "3-1",
+    "halfScore": "3-0",
+    "source1": "https://www.365scores.com/es/football/match/liga-profesional-72/gimnasia-mendoza-rosario-central-875-11915-72",
+    "source2": "https://pelotita.com.ar/partidos/401933759",
+    "detailSource": "https://www.365scores.com/es/football/match/liga-profesional-72/gimnasia-mendoza-rosario-central-875-11915-72",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0148": {
+    "status": "verified",
+    "score": "4-2",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/BRA_1_serie-a/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-22/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "2-0",
+    "detailSource": "https://scoremondo.com/pt/partida/athletico-paranaense-remo-pa-31495869",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0149": {
+    "status": "verified",
+    "score": "1-0",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/ESP_2_segunda-division/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-22/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0150": {
+    "status": "verified",
+    "score": "1-0",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/BRA_1_serie-a/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-22/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0151": {
+    "status": "verified",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "score": "3-1",
+    "source1": "https://informadora.com/argentina/deportes/2026/11/22/river-plate-vs-lanus-en-vivo-minuto-a-minuto/",
+    "source2": "https://estadisticas.clublanus.com/partidos/lanus-vs-river-plate-2026-11-22",
+    "halfScore": "1-1",
+    "detailSource": "https://www.footballcritic.com/liga-profesional-de-futbol-ca-river-plate-ca-lanus/match-stats/4585909",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0152": {
+    "status": "verified",
+    "score": "1-0",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/BRA_1_serie-a/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-22/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0153": {
+    "status": "verified",
+    "score": "1-0",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/MEX_1_liga-mx/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-22/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "1-0",
+    "detailSource": "https://www.soccernews.com/matches/cd-guadalajara-vs-cruz-azul-fc-liga-mx-2026-568021/",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0154": {
+    "status": "verified",
+    "score": "1-2",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/USA_1_mls/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-22/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "0-0",
+    "detailSource": "https://statshub.sportradar.com/sportradar/en/match/76609138/report",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0155": {
+    "status": "verified",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "score": "2-1",
+    "source1": "https://tn.com.ar/deportes/futbol/2026/11/22/instituto-vs-huracan-en-vivo-por-los-octavos-de-final-de-la-liga-profesional-hora-donde-ver-y-formaciones/",
+    "source2": "https://canchallena.lanacion.com.ar/futbol/torneo-clausura-2026/",
+    "halfScore": "2-0",
+    "detailSource": "https://www.kovascore.com/football/match/liga-profesional/instituto-ac-cordoba-huracan-4891702",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0156": {
+    "status": "verified",
+    "score": "2-2",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/MEX_1_liga-mx/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-23/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "1-1",
+    "detailSource": "https://www.kovascore.com/football/match/liga-mx/queretaro-necaxa-4735614",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0157": {
+    "status": "verified",
+    "score": "0-1",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GRE_1_super-league/results_2627.csv",
+    "source2": "https://www.zerozero.com.ar/noticias/aris-se-impuso-al-asteras-tripolis/1268206",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "0-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/GRE_1_super-league/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z",
+    "firstHalfCorners": [
+      2,
+      0
+    ]
+  },
+  "DAILY-0158": {
+    "status": "verified",
+    "score": "3-0",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/NED_2_eerste-divisie/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-23/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "0-0",
+    "detailSource": "https://www.soccernews.com/matches/jong-ajax-vs-jong-az-eerste-divisie-2026-27-559121/?tab=lineups",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0159": {
+    "status": "verified",
+    "score": "3-2",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/NED_2_eerste-divisie/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-23/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "1-2",
+    "detailSource": "https://www.footballcritic.com/keuken-kampioen-divisie-jong-psv-jong-fc-utrecht/match-stats/4319908",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0160": {
+    "status": "verified",
+    "score": "0-1",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/NED_2_eerste-divisie/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-23/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0161": {
+    "status": "verified",
+    "score": "2-3",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/ESP_2_segunda-division/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-23/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "2-2",
+    "detailSource": "https://www.footballcritic.com/la-liga-2-ad-ceuta-fc-ud-almeria/match-stats/4357354",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0162": {
+    "status": "verified",
+    "score": "2-3",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/FRA_2_ligue-2/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-23/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "1-1",
+    "detailSource": "https://ezco.gg/football/match/sochaux-vs-dunkerque-2026-11-23/",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0163": {
+    "status": "verified",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "score": "2-2",
+    "halfScore": "1-0",
+    "extraTimeScore": "4-2",
+    "source1": "https://as.com/resultados/futbol/argentina/2026/directo/octavos_a_1_6af1a18123d5842/",
+    "source2": "https://www.lacapital.com.ar/ovacion/newells-y-gimnasia-hicieron-goles-calcados-los-90-minutos-n10293796.html/amp",
+    "note": "90 dakika 2–2. Uzatmada gelen iki gol değerlendirmeye alınmadı.",
+    "detailSource": "https://as.com/resultados/futbol/argentina/2026/directo/octavos_a_1_6af1a18123d5842/",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0164": {
+    "status": "verified",
+    "score": "1-1",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/ESP_1_la-liga/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-23/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "0-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/ESP_1_la-liga/results_2627.csv",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0165": {
+    "status": "verified",
+    "score": "2-5",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/BRA_1_serie-a/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-23/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "1-2",
+    "detailSource": "https://www.terra.com.br/esportes/futebol/brasileiro-serie-a/ao-vivo/internacional-x-vitoria/98109/",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0166": {
+    "status": "verified",
+    "score": "1-1",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/BRA_1_serie-a/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-23/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "0-1",
+    "detailSource": "https://ge.globo.com/rj/futebol/brasileirao-serie-a/jogo/23-11-2026/botafogo-sao-paulo.ghtml",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0167": {
+    "status": "verified",
+    "score": "0-2",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/96677da89111985ef0b445ba45012b00d60d0490/data/BRA_1_serie-a/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-24/?tz=0",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "halfScore": "0-1",
+    "detailSource": "https://www.sofascore.com/football/match/gremio-santos/tOsBtc",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0168": {
+    "status": "verified",
+    "checkedAt": "2026-11-24T19:25:00Z",
+    "score": "3-2",
+    "halfScore": "1-0",
+    "source1": "https://www.stlcitysc.com/news/match-report-st-louis-city-sc-earns-first-ever-playoff-win-with-3-2-victory-over-lafc-at-energizer-park",
+    "source2": "https://www.firstalert4.com/2026/11/24/st-louis-city-sc-earns-first-playoff-win-holds-off-lafc-3-2/",
+    "detailSource": "https://www.stlcitysc.com/news/match-report-st-louis-city-sc-earns-first-ever-playoff-win-with-3-2-victory-over-lafc-at-energizer-park",
+    "detailCheckedAt": "2026-11-24T19:25:00Z"
+  },
+  "DAILY-0169": {
+    "status": "verified",
+    "score": "1-3",
+    "halfScore": "0-2",
+    "checkedAt": "2026-11-24T20:23:00Z",
+    "source1": "https://www.livescore.mobi/football/2026-11-24/?tz=3",
+    "source2": "https://magazinepragma.com/calcio/juvestabia/il-catanzaro-passeggia-la-romeo-menti-contro-la-juve-stabia/",
+    "detailSource": "https://www.uscatanzarocalcionews.it/catanzaro-show-al-menti-antonini-e-pecorino-firmano-il-doppio-vantaggio-aquile-avanti-2-0-allintervallo-sulla-juve-stabia/",
+    "detailCheckedAt": "2026-11-24T20:23:00Z"
+  },
+  "DAILY-0170": {
+    "status": "verified",
+    "score": "5-0",
+    "source1": "https://www.tuttomercatoweb.com/serie-b/serie-b-finali-benevento-cesena-5-poker-palermo-venete-2297221",
+    "source2": "https://www.direttagoal.it/italia/serie-b/risultati/",
+    "checkedAt": "2026-11-25T12:20:15Z",
+    "halfScore": "2-0",
+    "detailSource": "https://www.direttagoal.it/italia/serie-b/risultati/",
+    "detailCheckedAt": "2026-11-25T12:20:15Z"
+  },
+  "DAILY-0171": {
+    "status": "verified",
+    "score": "5-1",
+    "source1": "https://www.tuttomercatoweb.com/serie-b/serie-b-finali-benevento-cesena-5-poker-palermo-venete-2297221",
+    "source2": "https://www.direttagoal.it/italia/serie-b/risultati/",
+    "checkedAt": "2026-11-25T12:20:15Z",
+    "halfScore": "1-0",
+    "detailSource": "https://www.direttagoal.it/italia/serie-b/risultati/",
+    "detailCheckedAt": "2026-11-25T12:20:15Z"
+  },
+  "DAILY-0172": {
+    "status": "verified",
+    "score": "4-1",
+    "source1": "https://www.tuttomercatoweb.com/serie-b/serie-b-finali-benevento-cesena-5-poker-palermo-venete-2297221",
+    "source2": "https://www.direttagoal.it/italia/serie-b/risultati/",
+    "checkedAt": "2026-11-25T12:20:15Z",
+    "halfScore": "3-0",
+    "detailSource": "https://www.direttagoal.it/italia/serie-b/risultati/",
+    "detailCheckedAt": "2026-11-25T12:20:15Z"
+  },
+  "DAILY-0173": {
+    "status": "verified",
+    "score": "0-1",
+    "source1": "https://www.tuttomercatoweb.com/serie-b/serie-b-finali-benevento-cesena-5-poker-palermo-venete-2297221",
+    "source2": "https://scoremondo.com/it/partita/lr-vicenza-virtus-carrarese-31516658",
+    "checkedAt": "2026-11-25T12:20:15Z",
+    "halfScore": "0-1",
+    "detailSource": "https://scoremondo.com/it/partita/lr-vicenza-virtus-carrarese-31516658",
+    "detailCheckedAt": "2026-11-25T12:20:15Z"
+  },
+  "DAILY-0174": {
+    "status": "verified",
+    "score": "2-1",
+    "source1": "https://www.tuttomercatoweb.com/serie-b/serie-b-finali-benevento-cesena-5-poker-palermo-venete-2297221",
+    "source2": "https://www.direttagoal.it/partita/virtus-entella-hellas-verona/2026-11-24/",
+    "checkedAt": "2026-11-25T12:20:15Z",
+    "halfScore": "1-1",
+    "detailSource": "https://www.direttagoal.it/partita/virtus-entella-hellas-verona/2026-11-24/",
+    "detailCheckedAt": "2026-11-25T12:20:15Z"
+  },
+  "DAILY-0175": {
+    "status": "verified",
+    "score": "1-1",
+    "source1": "https://saintsfc.com/match-reports/2026-11-24-sheffield-united-vs-southampton/",
+    "source2": "https://www.skysports.com/football/sheff-utd-vs-southampton/report/560696",
+    "checkedAt": "2026-11-25T12:20:15Z",
+    "halfScore": "0-1",
+    "detailSource": "https://www.footballwebpages.co.uk/match/2026-2027/championship/sheffield-united/southampton/568072",
+    "detailCheckedAt": "2026-11-25T12:20:15Z"
+  },
+  "DAILY-0176": {
+    "status": "verified",
+    "score": "0-2",
+    "source1": "https://www.footballwebpages.co.uk/national-league/fixtures-results",
+    "source2": "https://gotifo.com/competitions/national-league-352",
+    "checkedAt": "2026-11-25T12:20:15Z",
+    "halfScore": "0-0",
+    "detailSource": "https://www.rotascore.com/en/match/fylde-halifax-town/k82rekhgp06xrep",
+    "detailCheckedAt": "2026-11-25T12:20:15Z"
+  },
+  "DAILY-0177": {
+    "status": "verified",
+    "score": "0-0",
+    "source1": "https://www.footballwebpages.co.uk/national-league/fixtures-results",
+    "source2": "https://gotifo.com/competitions/national-league-352",
+    "checkedAt": "2026-11-25T12:20:15Z"
+  },
+  "DAILY-0178": {
+    "status": "verified",
+    "score": "3-0",
+    "source1": "https://www.footballwebpages.co.uk/national-league/fixtures-results",
+    "source2": "https://gotifo.com/competitions/national-league-352",
+    "checkedAt": "2026-11-25T12:20:15Z"
+  },
+  "DAILY-0179": {
+    "status": "verified",
+    "score": "0-1",
+    "source1": "https://www.footballwebpages.co.uk/national-league/fixtures-results",
+    "source2": "https://gotifo.com/competitions/national-league-352",
+    "checkedAt": "2026-11-25T12:20:15Z"
+  },
+  "DAILY-0180": {
+    "status": "verified",
+    "score": "1-2",
+    "source1": "https://www.footballwebpages.co.uk/national-league/fixtures-results",
+    "source2": "https://gotifo.com/competitions/national-league-352",
+    "checkedAt": "2026-11-25T12:20:15Z",
+    "halfScore": "0-0",
+    "detailSource": "https://badiscore.com/en/match/carlisle-tamworth-708932",
+    "detailCheckedAt": "2026-11-25T12:20:15Z"
+  },
+  "DAILY-0181": {
+    "status": "verified",
+    "score": "1-3",
+    "source1": "https://www.footballwebpages.co.uk/national-league/fixtures-results",
+    "source2": "https://gotifo.com/competitions/national-league-352",
+    "checkedAt": "2026-11-25T12:20:15Z",
+    "halfScore": "0-1",
+    "detailSource": "https://www.footballwebpages.co.uk/match/2026-2027/national-league/eastleigh/yeovil-town/572646",
+    "detailCheckedAt": "2026-11-25T12:20:15Z"
+  },
+  "DAILY-0182": {
+    "status": "verified",
+    "score": "0-2",
+    "source1": "https://www.footballwebpages.co.uk/national-league/fixtures-results",
+    "source2": "https://gotifo.com/competitions/national-league-352",
+    "checkedAt": "2026-11-25T12:20:15Z",
+    "halfScore": "0-0",
+    "detailSource": "https://www.footballwebpages.co.uk/match/2026-2027/national-league/forest-green-rovers/southend-united/572647",
+    "detailCheckedAt": "2026-11-25T12:20:15Z"
+  },
+  "DAILY-0183": {
+    "status": "verified",
+    "score": "1-2",
+    "source1": "https://www.footballwebpages.co.uk/national-league/fixtures-results",
+    "source2": "https://gotifo.com/competitions/national-league-352",
+    "checkedAt": "2026-11-25T12:20:15Z",
+    "halfScore": "1-1",
+    "detailSource": "https://footyprofit.co.uk/all_results.php?comp=&done=0&from=2026-11-18&stat=cards&team=&to=2026-11-25",
+    "detailCheckedAt": "2026-11-25T12:20:15Z"
+  },
+  "DAILY-0184": {
+    "status": "verified",
+    "score": "4-3",
+    "source1": "https://www.footballwebpages.co.uk/national-league/fixtures-results",
+    "source2": "https://gotifo.com/competitions/national-league-352",
+    "checkedAt": "2026-11-25T12:20:15Z",
+    "halfScore": "1-1",
+    "detailSource": "https://www.footballwebpages.co.uk/match/2026-2027/national-league/woking/worthing/572651",
+    "detailCheckedAt": "2026-11-25T12:20:15Z"
+  },
+  "DAILY-0185": {
+    "status": "verified",
+    "score": "2-1",
+    "source1": "https://www.myfootballfacts.com/live-scores/2026-11-24/",
+    "source2": "https://www.skysports.com/football/hibernian-vs-dundee/558401",
+    "checkedAt": "2026-11-25T12:20:15Z",
+    "halfScore": "2-0",
+    "detailSource": "https://www.footballcritic.com/premiership-hibernian-fc-dundee-fc/match-stats/4333025",
+    "detailCheckedAt": "2026-11-25T12:20:15Z"
+  },
+  "DAILY-0186": {
+    "status": "verified",
+    "score": "3-2",
+    "source1": "https://www.skysports.com/football/rangers-vs-aberdeen/578619",
+    "source2": "https://www.footballwebpages.co.uk/match/2026-2027/scottish-premiership/rangers/aberdeen/593848",
+    "checkedAt": "2026-11-25T12:20:15Z",
+    "halfScore": "0-1",
+    "detailSource": "https://www.footballwebpages.co.uk/match/2026-2027/scottish-premiership/rangers/aberdeen/593848",
+    "detailCheckedAt": "2026-11-25T12:20:15Z"
+  },
+  "DAILY-0187": {
+    "status": "verified",
+    "score": "3-0",
+    "source1": "https://ezco.gg/pt-br/futebol/jogo/chapecoense-vs-palmeiras-2026-11-24/",
+    "source2": "https://www.rotascore.com/pt-PT/match/chapecoense-palmeiras-sp/l7oqdehg8ne8r51",
+    "checkedAt": "2026-11-25T12:20:15Z",
+    "halfScore": "2-0",
+    "detailSource": "https://classificacaogeral.com.br/jogo/1492472/brasileirao/2026/chapecoense-sc-x-palmeiras",
+    "detailCheckedAt": "2026-11-25T12:20:15Z"
+  },
+  "DAILY-0188": {
+    "status": "verified",
+    "score": "2-1",
+    "source1": "https://www.livescore.mobi/football/2026-11-25/?tz=3",
+    "source2": "https://www.oursportscentral.com/services/releases/earthquakes-2-houston-dynamo-fc-1/n-6427052",
+    "checkedAt": "2026-11-25T12:20:15Z",
+    "halfScore": "2-0",
+    "detailSource": "https://houston-stories.com/dynamo-vs-earthquakes-paypal-park-november-24-2026-recap/",
+    "detailCheckedAt": "2026-11-25T12:20:15Z"
+  },
+  "DAILY-0189": {
+    "status": "verified",
+    "score": "1-2",
+    "checkedAt": "2026-11-26T12:19:07Z",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/381875f14c1e8073d866aacb29a868e31840e37b/data/JPN_1_j1-league/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-25/?tz=3"
+  },
+  "DAILY-0190": {
+    "status": "verified",
+    "score": "2-0",
+    "checkedAt": "2026-11-26T12:19:07Z",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/381875f14c1e8073d866aacb29a868e31840e37b/data/JPN_1_j1-league/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-25/?tz=3"
+  },
+  "DAILY-0191": {
+    "status": "verified",
+    "score": "2-2",
+    "checkedAt": "2026-11-26T12:19:07Z",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/381875f14c1e8073d866aacb29a868e31840e37b/data/JPN_1_j1-league/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-25/?tz=3"
+  },
+  "DAILY-0192": {
+    "status": "verified",
+    "score": "1-2",
+    "checkedAt": "2026-11-26T12:19:07Z",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/381875f14c1e8073d866aacb29a868e31840e37b/data/JPN_1_j1-league/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-25/?tz=3"
+  },
+  "DAILY-0193": {
+    "status": "verified",
+    "score": "1-0",
+    "checkedAt": "2026-11-26T12:19:07Z",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/381875f14c1e8073d866aacb29a868e31840e37b/data/JPN_1_j1-league/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-25/?tz=3"
+  },
+  "DAILY-0194": {
+    "status": "verified",
+    "score": "1-2",
+    "checkedAt": "2026-11-26T12:19:07Z",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/381875f14c1e8073d866aacb29a868e31840e37b/data/JPN_1_j1-league/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-25/?tz=3"
+  },
+  "DAILY-0195": {
+    "status": "verified",
+    "score": "2-2",
+    "checkedAt": "2026-11-26T12:19:07Z",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/381875f14c1e8073d866aacb29a868e31840e37b/data/JPN_1_j1-league/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-25/?tz=3"
+  },
+  "DAILY-0196": {
+    "status": "verified",
+    "score": "0-1",
+    "checkedAt": "2026-11-26T12:19:07Z",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/381875f14c1e8073d866aacb29a868e31840e37b/data/ITA_2_serie-b/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-25/?tz=3"
+  },
+  "DAILY-0197": {
+    "status": "verified",
+    "score": "4-1",
+    "checkedAt": "2026-11-26T12:19:07Z",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/381875f14c1e8073d866aacb29a868e31840e37b/data/ENG_5_national-league/results_2627.csv",
+    "source2": "https://www.footballwebpages.co.uk/20261125"
+  },
+  "DAILY-0198": {
+    "status": "verified",
+    "score": "3-0",
+    "checkedAt": "2026-11-26T12:19:07Z",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/381875f14c1e8073d866aacb29a868e31840e37b/data/ITA_2_serie-b/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-25/?tz=3"
+  },
+  "DAILY-0199": {
+    "status": "verified",
+    "score": "1-2",
+    "checkedAt": "2026-11-26T12:19:07Z",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/381875f14c1e8073d866aacb29a868e31840e37b/data/ITA_2_serie-b/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-25/?tz=3"
+  },
+  "DAILY-0200": {
+    "status": "verified",
+    "score": "1-1",
+    "checkedAt": "2026-11-26T12:19:07Z",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/381875f14c1e8073d866aacb29a868e31840e37b/data/ITA_2_serie-b/results_2627.csv",
+    "source2": "https://www.livescores.com/football/2026-11-25/?tz=3"
+  },
+  "DAILY-0201": {
+    "status": "verified",
+    "score": "3-1",
+    "checkedAt": "2026-11-26T12:19:07Z",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/381875f14c1e8073d866aacb29a868e31840e37b/data/ENG_5_national-league/results_2627.csv",
+    "source2": "https://www.footballwebpages.co.uk/20261125"
+  },
+  "DAILY-0202": {
+    "status": "verified",
+    "score": "2-0",
+    "checkedAt": "2026-11-26T12:19:07Z",
+    "source1": "https://raw.githubusercontent.com/oladeeayo/open-matchday/381875f14c1e8073d866aacb29a868e31840e37b/data/ENG_5_national-league/results_2627.csv",
+    "source2": "https://www.footballwebpages.co.uk/20261125"
+  },
+  "DAILY-0203": {
+    "status": "verified",
+    "score": "1-1",
+    "checkedAt": "2026-11-26T12:19:07Z",
+    "source1": "https://www.livescores.com/football/2026-11-26/?tz=3",
+    "source2": "https://atletico.com.br/galo-empata-com-o-corinthians-pelo-brasileirao/",
+    "halfScore": "0-0",
+    "detailSource": "https://atletico.com.br/galo-empata-com-o-corinthians-pelo-brasileirao/",
+    "detailCheckedAt": "2026-11-26T12:19:07Z"
+  },
+  "DAILY-0204": {
+    "status": "verified",
+    "score": "2-0",
+    "checkedAt": "2026-11-26T12:19:07Z",
+    "source1": "https://www.livescores.com/football/2026-11-26/?tz=3",
+    "source2": "https://www.bocajuniors.com.ar/noticias/siga-el-baile",
+    "halfScore": "1-0",
+    "detailSource": "https://www.clarin.com/deportes/boca-juniors-vs-independiente-rivadavia-octavos-final-torneo-clausura-2026-vivo-hora-juegan-formaciones-ver-partido_0_hKRQwkrR3n.html",
+    "detailCheckedAt": "2026-11-26T12:19:07Z"
+  },
+  "DAILY-0205": {
+    "status": "verified",
+    "checkedAt": "2026-11-29T23:29:09Z",
+    "score": "3-1",
+    "source1": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/sao-paulo-x-remo/832253",
+    "source2": "https://ge.globo.com/sp/futebol/brasileirao-serie-a/jogo/26-11-2026/sao-paulo-remo.ghtml",
+    "halfScore": "1-0",
+    "detailSource": "https://placar.uol.com.br/esporte/futebol/brasileirao/2026/11/26/sao-paulo-x-remo.htm",
+    "detailCheckedAt": "2026-11-29T23:29:09Z",
+    "note": "CBF başlangıç saati 26 Kasım 20:00 Brasília, İstanbul tarihi 27 Kasım."
+  },
+  "DAILY-0206": {
+    "status": "verified",
+    "checkedAt": "2026-11-29T23:29:09Z",
+    "score": "3-1",
+    "source1": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/13-spieltag/1-fc-heidenheim-1-fc-nuernberg-2419421",
+    "source2": "https://www.ndr.de/sport/ergebnisse/Alle-Ergebnisse-2-Bundesliga-Fussball-2026-2027,fussballmaenner-482.html",
+    "halfScore": "1-1",
+    "detailSource": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/13-spieltag/1-fc-heidenheim-1-fc-nuernberg-2419421",
+    "detailCheckedAt": "2026-11-29T23:29:09Z"
+  },
+  "DAILY-0207": {
+    "status": "verified",
+    "checkedAt": "2026-11-29T23:29:09Z",
+    "score": "2-0",
+    "source1": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/13-spieltag/vfl-bochum-sv-darmstadt-98-2419423",
+    "source2": "https://www.ndr.de/sport/ergebnisse/Alle-Ergebnisse-2-Bundesliga-Fussball-2026-2027,fussballmaenner-482.html",
+    "halfScore": "0-0",
+    "detailSource": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/13-spieltag/vfl-bochum-sv-darmstadt-98-2419423",
+    "detailCheckedAt": "2026-11-29T23:29:09Z"
+  },
+  "DAILY-0208": {
+    "status": "verified",
+    "checkedAt": "2026-11-29T23:29:09Z",
+    "score": "2-0",
+    "source1": "https://datencenter.dfb.de/datencenter/3-liga/2026-2027/15/hansa-rostock-tsv-havelse-2423982",
+    "source2": "https://www.sportschau.de/live-und-ergebnisse/die-finals/deutschland-3-liga/ma12242635/fc-hansa-rostock_tsv-havelse/liveticker",
+    "halfScore": "1-0",
+    "detailCheckedAt": "2026-11-29T23:29:09Z",
+    "detailSource": "https://www.sportschau.de/live-und-ergebnisse/die-finals/deutschland-3-liga/ma12242635/fc-hansa-rostock_tsv-havelse/liveticker",
+    "note": "Sportschau devre skorunu 1-0 olarak verir. Açık maç arşivi 23. dakikada gol olmasına rağmen devreyi 0-0 gösterir."
+  },
+  "DAILY-0216": {
+    "status": "verified",
+    "checkedAt": "2026-11-29T23:29:09Z",
+    "score": "1-1",
+    "source1": "https://datencenter.dfb.de/en/data-center/eredivisie/2026-2027/14-matchday/2422519",
+    "source2": "https://www.footballwebpages.co.uk/match/2026-2027/dutch-eredivisie/fc-groningen/willem-ii/593024"
+  },
+  "DAILY-0220": {
+    "status": "verified",
+    "checkedAt": "2026-11-29T23:29:09Z",
+    "score": "3-2",
+    "source1": "https://www.premierleague.com/en/news/4772242/match-report-nottingham-forest-3-2-chelsea",
+    "source2": "https://www.nottinghamforest.co.uk/tickets/2026-27-ticketing/nottingham-forest-v-chelsea-27-november-2026-nottingham-forest-fc",
+    "halfScore": "1-0",
+    "detailSource": "https://www.nottinghamforest.co.uk/tickets/2026-27-ticketing/nottingham-forest-v-chelsea-27-november-2026-nottingham-forest-fc",
+    "detailCheckedAt": "2026-11-29T23:29:09Z"
+  },
+  "DAILY-0221": {
+    "status": "verified",
+    "checkedAt": "2026-11-29T23:29:09Z",
+    "score": "1-3",
+    "source1": "https://www.laliga.com/es-CO/partido/temporada-2026-2027-laliga-ea-sports-levante-ud-r-racing-club-14",
+    "source2": "https://as.com/futbol/primera/levante-racing-en-directo-laliga-ea-sports-hoy-en-vivo-f202611-d/",
+    "halfScore": "1-0",
+    "detailSource": "https://www.laliga.com/es-CO/partido/temporada-2026-2027-laliga-ea-sports-levante-ud-r-racing-club-14",
+    "detailCheckedAt": "2026-11-29T23:29:09Z"
+  },
+  "DAILY-0230": {
+    "status": "verified",
+    "checkedAt": "2026-11-29T23:29:09Z",
+    "score": "2-1",
+    "source1": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/13-spieltag/dynamo-dresden-fc-st-pauli-2419424",
+    "source2": "https://www.ndr.de/sport/ergebnisse/Alle-Ergebnisse-2-Bundesliga-Fussball-2026-2027,fussballmaenner-482.html",
+    "halfScore": "0-0",
+    "detailSource": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/13-spieltag/dynamo-dresden-fc-st-pauli-2419424",
+    "detailCheckedAt": "2026-11-29T23:29:09Z"
+  },
+  "DAILY-0231": {
+    "status": "verified",
+    "checkedAt": "2026-11-29T23:29:09Z",
+    "score": "4-0",
+    "source1": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/13-spieltag/hertha-bsc-karlsruher-sc-2419422",
+    "source2": "https://www.ndr.de/sport/ergebnisse/Alle-Ergebnisse-2-Bundesliga-Fussball-2026-2027,fussballmaenner-482.html",
+    "halfScore": "1-0",
+    "detailSource": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/13-spieltag/hertha-bsc-karlsruher-sc-2419422",
+    "detailCheckedAt": "2026-11-29T23:29:09Z"
+  },
+  "DAILY-0232": {
+    "status": "verified",
+    "checkedAt": "2026-11-29T23:29:09Z",
+    "score": "3-0",
+    "source1": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/13-spieltag/holstein-kiel-1-fc-kaiserslautern-2419426",
+    "source2": "https://www.ndr.de/sport/ergebnisse/Alle-Ergebnisse-2-Bundesliga-Fussball-2026-2027,fussballmaenner-482.html",
+    "halfScore": "0-0",
+    "detailSource": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/13-spieltag/holstein-kiel-1-fc-kaiserslautern-2419426",
+    "detailCheckedAt": "2026-11-29T23:29:09Z"
+  },
+  "DAILY-0284": {
+    "status": "verified",
+    "checkedAt": "2026-11-29T23:29:09Z",
+    "score": "0-1",
+    "source1": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/13-spieltag/vfl-osnabrueck-hannover-96-2419432",
+    "source2": "https://www.ndr.de/sport/ergebnisse/Alle-Ergebnisse-2-Bundesliga-Fussball-2026-2027,fussballmaenner-482.html",
+    "halfScore": "0-0",
+    "detailSource": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/13-spieltag/vfl-osnabrueck-hannover-96-2419432",
+    "detailCheckedAt": "2026-11-29T23:29:09Z"
+  },
+  "DAILY-0295": {
+    "status": "verified",
+    "checkedAt": "2026-11-29T23:29:09Z",
+    "score": "1-2",
+    "source1": "https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-a/2026/botafogo-x-bahia/832252?view=escalacao",
+    "source2": "https://ge.globo.com/rj/futebol/brasileirao-serie-a/jogo/28-11-2026/botafogo-bahia.ghtml",
+    "note": "CBF başlangıç saati 28 Kasım 21:00 Brasília, İstanbul tarihi 29 Kasım."
+  },
+  "DAILY-0306": {
+    "status": "verified",
+    "checkedAt": "2026-11-29T23:29:09Z",
+    "score": "2-1",
+    "source1": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/13",
+    "source2": "https://www.ndr.de/sport/ergebnisse/Alle-Ergebnisse-2-Bundesliga-Fussball-2026-2027,fussballmaenner-482.html",
+    "halfScore": "1-0",
+    "detailSource": "https://www.ndr.de/sport/ergebnisse/Alle-Ergebnisse-2-Bundesliga-Fussball-2026-2027,fussballmaenner-482.html",
+    "detailCheckedAt": "2026-11-29T23:29:09Z"
+  },
+  "DAILY-0307": {
+    "status": "verified",
+    "checkedAt": "2026-11-29T23:29:09Z",
+    "score": "1-1",
+    "source1": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/13",
+    "source2": "https://www.ndr.de/sport/ergebnisse/Alle-Ergebnisse-2-Bundesliga-Fussball-2026-2027,fussballmaenner-482.html",
+    "halfScore": "0-0",
+    "detailSource": "https://www.ndr.de/sport/ergebnisse/Alle-Ergebnisse-2-Bundesliga-Fussball-2026-2027,fussballmaenner-482.html",
+    "detailCheckedAt": "2026-11-29T23:29:09Z"
+  },
+  "DAILY-0308": {
+    "status": "verified",
+    "checkedAt": "2026-11-29T23:29:09Z",
+    "score": "0-0",
+    "source1": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/13",
+    "source2": "https://www.ndr.de/sport/ergebnisse/Alle-Ergebnisse-2-Bundesliga-Fussball-2026-2027,fussballmaenner-482.html",
+    "halfScore": "0-0",
+    "detailSource": "https://www.ndr.de/sport/ergebnisse/Alle-Ergebnisse-2-Bundesliga-Fussball-2026-2027,fussballmaenner-482.html",
+    "detailCheckedAt": "2026-11-29T23:29:09Z"
+  },
+  "DAILY-0270": {
+    "status": "verified",
+    "checkedAt": "2026-12-11T11:48:20.000Z",
+    "score": "0-0",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401885392",
+    "source2": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/POR_1_primeira-liga/results_2627.csv",
+    "halfScore": "0-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/POR_1_primeira-liga/results_2627.csv",
+    "detailCheckedAt": "2026-12-11T11:48:20.000Z",
+    "note": "Üretimde kaydedilen ESPN normal süre finali ve FixtureDownload kaynaklı arşiv satırında skor eşleşti. Arşiv saati bir saat farklı. Kilitli maçın saati ESPN ile ve tarih, tur, takım yönü ile fikstür kimliği arşiv satırıyla eşleşti.",
+    "firstHalfCards": 3,
+    "firstHalfCorners": [
+      1,
+      2
+    ],
+    "periodSource": "https://www.espn.com/soccer/match/_/gameId/401885392",
+    "periodCheckedAt": "2026-12-11T11:59:40.376Z"
+  },
+  "DAILY-0272": {
+    "status": "verified",
+    "checkedAt": "2026-12-11T11:48:20.000Z",
+    "score": "1-2",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401888368",
+    "source2": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/TUR_1_super-lig/results_2627.csv",
+    "halfScore": "0-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/TUR_1_super-lig/results_2627.csv",
+    "detailCheckedAt": "2026-12-11T11:48:20.000Z",
+    "note": "Üretimde kaydedilen ESPN normal süre finali ve FixtureDownload kaynaklı arşiv satırında skor eşleşti. Arşiv saati bir saat farklı. Kilitli maçın saati ESPN ile ve tarih, tur, takım yönü ile fikstür kimliği arşiv satırıyla eşleşti.",
+    "firstHalfCards": 0,
+    "periodSource": "https://www.espn.com/soccer/match/_/gameId/401888368",
+    "periodCheckedAt": "2026-12-11T11:59:40.376Z"
+  },
+  "DAILY-0330": {
+    "status": "verified",
+    "checkedAt": "2026-12-11T11:48:20.000Z",
+    "score": "1-2",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401884727",
+    "source2": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/GER_1_bundesliga/results_2627.csv",
+    "halfScore": "1-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/GER_1_bundesliga/results_2627.csv",
+    "detailCheckedAt": "2026-12-11T11:48:20.000Z",
+    "note": "Üretimde kaydedilen ESPN normal süre finali ve OpenLigaDB kaynaklı arşiv satırında skor eşleşti. Arşiv saati bir saat farklı. Kilitli maçın saati ESPN ile ve tarih, tur, takım yönü ile fikstür kimliği arşiv satırıyla eşleşti.",
+    "firstHalfCards": 3,
+    "periodSource": "https://www.espn.com/soccer/match/_/gameId/401884727",
+    "periodCheckedAt": "2026-12-11T11:59:40.376Z"
+  },
+  "DAILY-0350": {
+    "status": "verified",
+    "checkedAt": "2026-12-11T11:48:20.000Z",
+    "score": "3-0",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401880714",
+    "source2": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/ENG_3_league-one/results_2627.csv",
+    "halfScore": "2-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/ENG_3_league-one/results_2627.csv",
+    "detailCheckedAt": "2026-12-11T11:48:20.000Z",
+    "note": "Üretimde kaydedilen ESPN normal süre finali ve FixtureDownload kaynaklı arşiv satırında skor eşleşti. Arşiv saati bir saat farklı. Kilitli maçın saati ESPN ile ve tarih, tur, takım yönü ile fikstür kimliği arşiv satırıyla eşleşti.",
+    "firstHalfCards": 1,
+    "periodSource": "https://www.espn.com/soccer/match/_/gameId/401880714",
+    "periodCheckedAt": "2026-12-11T11:59:40.376Z"
+  },
+  "DAILY-0380": {
+    "status": "verified",
+    "checkedAt": "2026-12-11T11:48:20.000Z",
+    "score": "0-0",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401885031",
+    "source2": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/GER_2_2-bundesliga/results_2627.csv",
+    "halfScore": "0-0",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/GER_2_2-bundesliga/results_2627.csv",
+    "detailCheckedAt": "2026-12-11T11:48:20.000Z",
+    "note": "Üretimde kaydedilen ESPN normal süre finali ve OpenLigaDB kaynaklı arşiv satırında skor eşleşti. Arşiv saati bir saat farklı. Kilitli maçın saati ESPN ile ve tarih, tur, takım yönü ile fikstür kimliği arşiv satırıyla eşleşti.",
+    "firstHalfCards": 1,
+    "periodSource": "https://www.espn.com/soccer/match/_/gameId/401885031",
+    "periodCheckedAt": "2026-12-11T11:59:40.376Z"
+  },
+  "DAILY-0404": {
+    "status": "verified",
+    "checkedAt": "2026-12-11T11:48:20.000Z",
+    "score": "3-2",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401885034",
+    "source2": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/GER_2_2-bundesliga/results_2627.csv",
+    "halfScore": "1-1",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/GER_2_2-bundesliga/results_2627.csv",
+    "detailCheckedAt": "2026-12-11T11:48:20.000Z",
+    "note": "Üretimde kaydedilen ESPN normal süre finali ve OpenLigaDB kaynaklı arşiv satırında skor eşleşti. Arşiv saati bir saat farklı. Kilitli maçın saati ESPN ile ve tarih, tur, takım yönü ile fikstür kimliği arşiv satırıyla eşleşti."
+  },
+  "DAILY-0442": {
+    "status": "verified",
+    "checkedAt": "2026-12-11T11:48:20.000Z",
+    "score": "1-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401876384",
+    "source2": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/FRA_1_ligue-1/results_2627.csv",
+    "halfScore": "0-1",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/FRA_1_ligue-1/results_2627.csv",
+    "detailCheckedAt": "2026-12-11T11:48:20.000Z",
+    "note": "Üretimde kaydedilen ESPN normal süre finali ve FixtureDownload kaynaklı arşiv satırında skor eşleşti. Arşiv saati bir saat farklı. Kilitli maçın saati ESPN ile ve tarih, tur, takım yönü ile fikstür kimliği arşiv satırıyla eşleşti.",
+    "firstHalfCards": 3,
+    "firstHalfCorners": [
+      3,
+      1
+    ],
+    "periodSource": "https://www.espn.com/soccer/match/_/gameId/401876384",
+    "periodCheckedAt": "2026-12-11T11:59:40.376Z"
+  },
+  "DAILY-0455": {
+    "status": "verified",
+    "checkedAt": "2026-12-11T11:48:20.000Z",
+    "score": "3-2",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401885382",
+    "source2": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/POR_1_primeira-liga/results_2627.csv",
+    "halfScore": "2-1",
+    "detailSource": "https://raw.githubusercontent.com/oladeeayo/open-matchday/eb2675386415839a7de604bc3ce8c02e10e6218d/data/POR_1_primeira-liga/results_2627.csv",
+    "detailCheckedAt": "2026-12-11T11:48:20.000Z",
+    "note": "Üretimde kaydedilen ESPN normal süre finali ve FixtureDownload kaynaklı arşiv satırında skor eşleşti. Arşiv saati bir saat farklı. Kilitli maçın saati ESPN ile ve tarih, tur, takım yönü ile fikstür kimliği arşiv satırıyla eşleşti.",
+    "firstHalfCards": 1,
+    "periodSource": "https://www.espn.com/soccer/match/_/gameId/401885382",
+    "periodCheckedAt": "2026-12-11T11:59:40.376Z"
+  }
+}

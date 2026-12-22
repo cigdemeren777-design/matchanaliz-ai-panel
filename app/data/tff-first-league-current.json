@@ -1,0 +1,30 @@
+{
+  "season": 2026,
+  "checkedAt": "2026-12-20T06:12:00.000Z",
+  "fixtures": [
+    {
+      "id": "tff-318274",
+      "home": "İstanbulspor",
+      "away": "Sivasspor",
+      "kickoff": "2026-12-20T10:30:00.000Z",
+      "score": null,
+      "sourceUrl": "https://www.tff.org/Default.aspx?pageID=29&macID=318274"
+    },
+    {
+      "id": "tff-318270",
+      "home": "Iğdır FK",
+      "away": "Van Spor FK",
+      "kickoff": "2026-12-20T13:00:00.000Z",
+      "score": null,
+      "sourceUrl": "https://www.tff.org/Default.aspx?pageID=29&macID=318270"
+    },
+    {
+      "id": "tff-318279",
+      "home": "Muğlaspor",
+      "away": "Ankara Keçiörengücü",
+      "kickoff": "2026-12-20T16:00:00.000Z",
+      "score": null,
+      "sourceUrl": "https://www.tff.org/Default.aspx?pageID=29&macID=318279"
+    }
+  ]
+}

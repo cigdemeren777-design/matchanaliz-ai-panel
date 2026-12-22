@@ -1,0 +1,98 @@
+{
+  "generatedAt": "2026-11-16T23:51:21.047Z",
+  "sourceSha256": "519a313efcfe4f3364ae074643afb88df70226f4af617844ed2ad26dc9d7318c",
+  "sourceMatches": 4308,
+  "trainingEligible": 2646,
+  "method": "Chronological 2024-2026 diagnostic using fixed experimental national Poisson parameters, verified90min normalizations, 4year training window, date-only records delayed48hours. Compared with expanding goal-rate baseline using matching venue pool. No parameter tuning on these evaluation periods.",
+  "overall": {
+    "n": 482,
+    "model": {
+      "brier": 0.5953636787771119,
+      "logLoss": 0.9958994417760956,
+      "accuracy": 0.516597510373444
+    },
+    "baseline": {
+      "brier": 0.6623892763668378,
+      "logLoss": 1.0938826107060904,
+      "accuracy": 0.4190871369294606
+    }
+  },
+  "byYear": {
+    "2024": {
+      "n": 302,
+      "model": {
+        "brier": 0.5934023416098149,
+        "logLoss": 0.9951220422574744,
+        "accuracy": 0.5132450331125827
+      },
+      "baseline": {
+        "brier": 0.6646034934163283,
+        "logLoss": 1.0973876366567568,
+        "accuracy": 0.4205298013245033
+      }
+    },
+    "2025": {
+      "n": 66,
+      "model": {
+        "brier": 0.6216931662746706,
+        "logLoss": 1.0240907859603745,
+        "accuracy": 0.4696969696969697
+      },
+      "baseline": {
+        "brier": 0.6568011291522468,
+        "logLoss": 1.085021170238469,
+        "accuracy": 0.42424242424242425
+      }
+    },
+    "2026": {
+      "n": 114,
+      "model": {
+        "brier": 0.5853161143006624,
+        "logLoss": 0.9816375640433008,
+        "accuracy": 0.5526315789473685
+      },
+      "baseline": {
+        "brier": 0.659758786605583,
+        "logLoss": 1.0897276741601423,
+        "accuracy": 0.41228070175438597
+      }
+    }
+  },
+  "canadaGuatemala": {
+    "cutoff": "2026-11-16T12:00:00.000Z",
+    "expectedGoals": [
+      1.406561477631064,
+      1.052788894516816
+    ],
+    "probabilities": [
+      0.4507338333399037,
+      0.2674206056412676,
+      0.28184556101882924
+    ],
+    "trainingMatches": 970,
+    "teamSamples": [
+      22,
+      13
+    ],
+    "homeEvidence": [
+      "canada-soccer-6753",
+      "national-2116ea9999e879c0d1ed",
+      "national-b9e0176ae1868ba26420",
+      "national-953228571b349b0fc0e3",
+      "national-79e091bf7027de8c0b31"
+    ],
+    "awayEvidence": [
+      "canada-soccer-6753",
+      "national-583e992c64bc444c2810",
+      "national-225eb51164edc769b239",
+      "national-9de6b0dbdeb6d7f5ba9c",
+      "national-79c7d842db0a9412316a"
+    ]
+  },
+  "limitations": [
+    "Experimental diagnostic, not a calibrated guarantee or independent prospective test.",
+    "Historical eligible competition coverage was determined retrospectively; missing or incomplete scopes remain excluded.",
+    "Actual Iddaa prices and executable betting opportunities were not evaluated.",
+    "Different national opponents and rare fixtures increase model uncertainty; no club prior or book price determines the probabilities."
+  ]
+}

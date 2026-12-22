@@ -1,0 +1,1090 @@
+{
+  "TEST-0286": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "3-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401879210",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/E0.csv",
+    "status": "verified"
+  },
+  "TEST-0350": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-0",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401880099",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/E1.csv",
+    "status": "verified"
+  },
+  "TEST-0351": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401876375",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/F1.csv",
+    "status": "verified"
+  },
+  "TEST-0352": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "2-3",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401874775",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/I1.csv",
+    "status": "verified"
+  },
+  "TEST-0353": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "0-4",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401888364",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/T1.csv",
+    "status": "verified"
+  },
+  "TEST-0354": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "0-2",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401879206",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/E0.csv",
+    "status": "verified"
+  },
+  "TEST-0355": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "0-3",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401878744",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/E0.csv",
+    "status": "verified"
+  },
+  "TEST-0356": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "0-0",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401878743",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/E0.csv",
+    "status": "verified"
+  },
+  "TEST-0357": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "3-3",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401878742",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/E0.csv",
+    "status": "verified"
+  },
+  "TEST-0358": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "0-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401880100",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/E1.csv",
+    "status": "verified"
+  },
+  "TEST-0359": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "4-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401880098",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/E1.csv",
+    "status": "verified"
+  },
+  "TEST-0360": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401880097",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/E1.csv",
+    "status": "verified"
+  },
+  "TEST-0361": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "0-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401880095",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/E1.csv",
+    "status": "verified"
+  },
+  "TEST-0362": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-3",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401880094",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/E1.csv",
+    "status": "verified"
+  },
+  "TEST-0363": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "3-2",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401880093",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/E1.csv",
+    "status": "verified"
+  },
+  "TEST-0364": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-0",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401880091",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/E1.csv",
+    "status": "verified"
+  },
+  "TEST-0365": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "2-0",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401880090",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/E1.csv",
+    "status": "verified"
+  },
+  "TEST-0366": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401880089",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/E1.csv",
+    "status": "verified"
+  },
+  "TEST-0367": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "2-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401880706",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/E2.csv",
+    "status": "verified"
+  },
+  "TEST-0368": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "2-5",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401880705",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/E2.csv",
+    "status": "verified"
+  },
+  "TEST-0369": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401880704",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/E2.csv",
+    "status": "verified"
+  },
+  "TEST-0370": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-0",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401880703",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/E2.csv",
+    "status": "verified"
+  },
+  "TEST-0371": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-3",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401880068",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/E2.csv",
+    "status": "verified"
+  },
+  "TEST-0372": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "0-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401880067",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/E2.csv",
+    "status": "verified"
+  },
+  "TEST-0373": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "4-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401880066",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/E2.csv",
+    "status": "verified"
+  },
+  "TEST-0374": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-0",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401880065",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/E2.csv",
+    "status": "verified"
+  },
+  "TEST-0375": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "3-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401880064",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/E2.csv",
+    "status": "verified"
+  },
+  "TEST-0376": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "0-0",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401880063",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/E2.csv",
+    "status": "verified"
+  },
+  "TEST-0377": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "0-2",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401881227",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/E3.csv",
+    "status": "verified"
+  },
+  "TEST-0378": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "4-2",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401881226",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/E3.csv",
+    "status": "verified"
+  },
+  "TEST-0379": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-0",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401881225",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/E3.csv",
+    "status": "verified"
+  },
+  "TEST-0380": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "2-2",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401881224",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/E3.csv",
+    "status": "verified"
+  },
+  "TEST-0381": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "3-2",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401881223",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/E3.csv",
+    "status": "verified"
+  },
+  "TEST-0382": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "2-0",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401881222",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/E3.csv",
+    "status": "verified"
+  },
+  "TEST-0383": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "3-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401881221",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/E3.csv",
+    "status": "verified"
+  },
+  "TEST-0384": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "0-2",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401881220",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/E3.csv",
+    "status": "verified"
+  },
+  "TEST-0385": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-0",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401881219",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/E3.csv",
+    "status": "verified"
+  },
+  "TEST-0386": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "2-3",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401881218",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/E3.csv",
+    "status": "verified"
+  },
+  "TEST-0387": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-0",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401876376",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/F1.csv",
+    "status": "verified"
+  },
+  "TEST-0388": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "2-0",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401876373",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/F1.csv",
+    "status": "verified"
+  },
+  "TEST-0389": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-2",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401876371",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/F1.csv",
+    "status": "verified"
+  },
+  "TEST-0390": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "2-0",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401876370",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/F1.csv",
+    "status": "verified"
+  },
+  "TEST-0391": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "0-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401876374",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/F1.csv",
+    "status": "verified"
+  },
+  "TEST-0392": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "4-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401884703",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/D1.csv",
+    "status": "verified"
+  },
+  "TEST-0394": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "4-2",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401884709",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/D1.csv",
+    "status": "verified"
+  },
+  "TEST-0395": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "2-2",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401884705",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/D1.csv",
+    "status": "verified"
+  },
+  "TEST-0396": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-4",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401884701",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/D1.csv",
+    "status": "verified"
+  },
+  "TEST-0399": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "2-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401884708",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/D1.csv",
+    "status": "verified"
+  },
+  "TEST-0400": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "0-0",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401874820",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/I1.csv",
+    "status": "verified"
+  },
+  "TEST-0401": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "2-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401874821",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/I1.csv",
+    "status": "verified"
+  },
+  "TEST-0402": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-2",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401888226",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/T1.csv",
+    "status": "verified"
+  },
+  "TEST-0403": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "0-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401888221",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/T1.csv",
+    "status": "verified"
+  },
+  "TEST-0404": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "0-4",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401888227",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/T1.csv",
+    "status": "verified"
+  },
+  "TEST-0405": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "4-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401878746",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/E0.csv",
+    "status": "verified"
+  },
+  "TEST-0406": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "2-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401878745",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/E0.csv",
+    "status": "verified"
+  },
+  "TEST-0407": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "0-6",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401879208",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/E0.csv",
+    "status": "verified"
+  },
+  "TEST-0408": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "2-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401879207",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/E0.csv",
+    "status": "verified"
+  },
+  "TEST-0409": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "2-2",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401878741",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/E0.csv",
+    "status": "verified"
+  },
+  "TEST-0410": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "2-2",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401880096",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/E1.csv",
+    "status": "verified"
+  },
+  "TEST-0413": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "5-0",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401882769",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/SP1.csv",
+    "status": "verified"
+  },
+  "TEST-0414": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "2-0",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401882768",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/SP1.csv",
+    "status": "verified"
+  },
+  "TEST-0416": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-2",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401876368",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/F1.csv",
+    "status": "verified"
+  },
+  "TEST-0417": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "4-2",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401876369",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/F1.csv",
+    "status": "verified"
+  },
+  "TEST-0418": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "2-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401875007",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/I1.csv",
+    "status": "verified"
+  },
+  "TEST-0419": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401875028",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/I1.csv",
+    "status": "verified"
+  },
+  "TEST-0420": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "2-0",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401888225",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/T1.csv",
+    "status": "verified"
+  },
+  "TEST-0421": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "3-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401888223",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/T1.csv",
+    "status": "verified"
+  },
+  "TEST-0422": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "2-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401888222",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/T1.csv",
+    "status": "verified"
+  },
+  "TEST-0423": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "3-0",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401875032",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/I1.csv",
+    "status": "verified"
+  },
+  "TEST-0424": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-2",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401874783",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/I1.csv",
+    "status": "verified"
+  },
+  "TEST-0425": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-3",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401888228",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/T1.csv",
+    "status": "verified"
+  },
+  "TEST-0426": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401880825",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/E2.csv",
+    "status": "verified"
+  },
+  "TEST-0427": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve Football-Data: lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-0",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401880836",
+    "source2": "https://www.football-data.co.uk/mmz4281/2627/E2.csv",
+    "status": "verified"
+  },
+  "TEST-0429": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401881214",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ENG_4_league-two/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0430": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "2-0",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401880078",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ENG_2_championship/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0431": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-0",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401880057",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ENG_3_league-one/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0432": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "2-6",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401875016",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ITA_1_serie-a/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0433": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-5",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401874996",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ITA_1_serie-a/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0434": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "3-0",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401888363",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/TUR_1_super-lig/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0435": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401878740",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ENG_1_premier-league/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0436": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-4",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401879203",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ENG_1_premier-league/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0437": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "3-0",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401879201",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ENG_1_premier-league/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0438": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "2-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401879200",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ENG_1_premier-league/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0439": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "2-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401879199",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ENG_1_premier-league/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0441": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "0-2",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401880088",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ENG_2_championship/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0442": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-4",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401880087",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ENG_2_championship/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0443": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "3-3",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401880086",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ENG_2_championship/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0444": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401880085",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ENG_2_championship/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0445": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-0",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401880084",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ENG_2_championship/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0446": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401880083",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ENG_2_championship/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0447": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "3-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401880082",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ENG_2_championship/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0448": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "3-2",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401880079",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ENG_2_championship/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0449": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "2-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401880077",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ENG_2_championship/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0450": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "0-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401880061",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ENG_3_league-one/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0451": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "3-4",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401880060",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ENG_3_league-one/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0452": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "0-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401880059",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ENG_3_league-one/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0453": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "2-2",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401880055",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ENG_3_league-one/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0454": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "2-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401880054",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ENG_3_league-one/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0455": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401880053",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ENG_3_league-one/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0456": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "0-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401880050",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ENG_3_league-one/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0457": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "3-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401881216",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ENG_4_league-two/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0459": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401881212",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ENG_4_league-two/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0460": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "0-0",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401881211",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ENG_4_league-two/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0461": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "2-2",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401881210",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ENG_4_league-two/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0462": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "3-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401881209",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ENG_4_league-two/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0463": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-0",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401881208",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ENG_4_league-two/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0464": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401881207",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ENG_4_league-two/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0465": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-2",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401881206",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ENG_4_league-two/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0466": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "4-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401880701",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ENG_4_league-two/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0468": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "2-2",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401884695",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/GER_1_bundesliga/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0469": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "4-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401884698",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/GER_1_bundesliga/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0470": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "3-2",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401884696",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/GER_1_bundesliga/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0472": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "2-0",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401884699",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/GER_1_bundesliga/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0474": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401884692",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/GER_1_bundesliga/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0475": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401875044",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ITA_1_serie-a/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0476": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "0-3",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401874813",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ITA_1_serie-a/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0477": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "4-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401874973",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ITA_1_serie-a/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0478": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401888216",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/TUR_1_super-lig/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0479": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401888218",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/TUR_1_super-lig/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0480": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-0",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401888217",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/TUR_1_super-lig/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0481": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "3-2",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401879204",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ENG_1_premier-league/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0482": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "4-0",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401878739",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ENG_1_premier-league/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0483": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "2-2",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401878738",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ENG_1_premier-league/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0485": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "0-2",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401882764",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ESP_1_la-liga/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0486": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "2-0",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401882766",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ESP_1_la-liga/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0488": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-0",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401882761",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ESP_1_la-liga/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0489": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "3-2",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401882759",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ESP_1_la-liga/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0490": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "0-3",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401882763",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ESP_1_la-liga/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0493": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "2-2",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401874777",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ITA_1_serie-a/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0494": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-3",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401874836",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ITA_1_serie-a/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0495": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "0-2",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401875045",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ITA_1_serie-a/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0496": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-0",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401874785",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ITA_1_serie-a/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0497": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-2",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401875118",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/ITA_1_serie-a/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0498": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "3-0",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401888215",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/TUR_1_super-lig/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0499": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "2-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401888362",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/TUR_1_super-lig/results_2627.csv",
+    "status": "verified"
+  },
+  "TEST-0500": {
+    "checkedAt": "2026-12-21T18:53:05Z",
+    "reason": "ESPN ve FixtureDownload (open-matchday): lig, maç tarihi, ev/deplasman sırası ve normal süre skoru eşleşti.",
+    "score": "1-1",
+    "source1": "https://www.espn.com/soccer/match/_/gameId/401888214",
+    "source2": "https://github.com/oladeeayo/open-matchday/blob/d3301f0bf3f62095278b0f1997efffff7e82cfcc/data/TUR_1_super-lig/results_2627.csv",
+    "status": "verified"
+  }
+}

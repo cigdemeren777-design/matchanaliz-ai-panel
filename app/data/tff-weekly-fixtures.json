@@ -1,0 +1,78 @@
+{
+  "season": 2026,
+  "checkedAt": "2026-12-10T04:11:32.421Z",
+  "fixtures": [
+    {
+      "id": "tff-317915",
+      "home": "Çorum",
+      "away": "Amedspor",
+      "kickoff": "2026-12-11T17:00:00.000Z",
+      "score": null,
+      "sourceUrl": "https://www.tff.org/Default.aspx?pageID=29&macID=317915"
+    },
+    {
+      "id": "tff-317918",
+      "home": "Erzurumspor",
+      "away": "Kasimpasa",
+      "kickoff": "2026-12-12T10:30:00.000Z",
+      "score": null,
+      "sourceUrl": "https://www.tff.org/Default.aspx?pageID=29&macID=317918"
+    },
+    {
+      "id": "tff-317912",
+      "home": "Alanyaspor",
+      "away": "Samsunspor",
+      "kickoff": "2026-12-12T13:00:00.000Z",
+      "score": null,
+      "sourceUrl": "https://www.tff.org/Default.aspx?pageID=29&macID=317912"
+    },
+    {
+      "id": "tff-317911",
+      "home": "Eyüpspor",
+      "away": "Galatasaray",
+      "kickoff": "2026-12-12T16:00:00.000Z",
+      "score": null,
+      "sourceUrl": "https://www.tff.org/Default.aspx?pageID=29&macID=317911"
+    },
+    {
+      "id": "tff-317917",
+      "home": "Kocaelispor",
+      "away": "Gençlerbirligi",
+      "kickoff": "2026-12-13T10:30:00.000Z",
+      "score": null,
+      "sourceUrl": "https://www.tff.org/Default.aspx?pageID=29&macID=317917"
+    },
+    {
+      "id": "tff-317913",
+      "home": "Çaykur Rizespor",
+      "away": "Istanbul Basaksehir",
+      "kickoff": "2026-12-13T13:00:00.000Z",
+      "score": null,
+      "sourceUrl": "https://www.tff.org/Default.aspx?pageID=29&macID=317913"
+    },
+    {
+      "id": "tff-317914",
+      "home": "Göztepe",
+      "away": "Konyaspor",
+      "kickoff": "2026-12-13T13:00:00.000Z",
+      "score": null,
+      "sourceUrl": "https://www.tff.org/Default.aspx?pageID=29&macID=317914"
+    },
+    {
+      "id": "tff-317916",
+      "home": "Fenerbahçe",
+      "away": "Trabzonspor",
+      "kickoff": "2026-12-13T16:00:00.000Z",
+      "score": null,
+      "sourceUrl": "https://www.tff.org/Default.aspx?pageID=29&macID=317916"
+    },
+    {
+      "id": "tff-317910",
+      "home": "Gaziantep",
+      "away": "Besiktas",
+      "kickoff": "2026-12-14T17:00:00.000Z",
+      "score": null,
+      "sourceUrl": "https://www.tff.org/Default.aspx?pageID=29&macID=317910"
+    }
+  ]
+}

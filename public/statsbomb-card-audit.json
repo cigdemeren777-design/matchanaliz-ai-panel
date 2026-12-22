@@ -1,0 +1,270 @@
+{
+  "generatedAt": "2026-11-14T14:44:04.903608+00:00",
+  "attribution": "StatsBomb Open Data",
+  "sourceRepository": "https://github.com/statsbomb/open-data",
+  "sourceCommit": "4b73468fc5b0f1950f9f66fada70ad3a4f9327cb",
+  "competition": "UEFA Euro 2024",
+  "sources": [
+    {
+      "path": "data/matches/55/282.json",
+      "sha256": "70aa07d8a73e899d501c3edcd39b4bea0d4ae1d48bce7b59c4619869a13adc1b"
+    },
+    {
+      "path": "data/events/3930158.json",
+      "sha256": "4c7412bf2e4a25d7bdf9c0e5f78fbb55c8fc30a918c68a48eb7c7a434d3e91a9"
+    },
+    {
+      "path": "data/events/3930159.json",
+      "sha256": "694c7c4422592ee3a38a1f6375004d23355d40f8918c705a9df967e063dcce40"
+    },
+    {
+      "path": "data/events/3930160.json",
+      "sha256": "e04ef2100f09adeab65d8a63c389fbf9487323223f9027b12abbeb4b577b8790"
+    },
+    {
+      "path": "data/events/3930161.json",
+      "sha256": "4c87b1547af72dabb5eb812f16749b24f196d4735606efd06a20c494372f32e5"
+    },
+    {
+      "path": "data/events/3930162.json",
+      "sha256": "e97379bf5fc05d24d07c7ac98defc2856203d0fd8c52b64c05dec19f0e768e37"
+    },
+    {
+      "path": "data/events/3930163.json",
+      "sha256": "1e73b8517f4a51d08eced1c77995c188b9eddcec0cb599c8f5067fd007b29b13"
+    },
+    {
+      "path": "data/events/3938637.json",
+      "sha256": "031b6bcc24b43b9d5e0ef444f65db4dba2f7504391532eafe891ecd1e7ad6130"
+    },
+    {
+      "path": "data/events/3930164.json",
+      "sha256": "573e66df5216af87f1d90fcea9981717a2fb7a1d8c634cd358c8df5347298c60"
+    },
+    {
+      "path": "data/events/3930165.json",
+      "sha256": "3450034b725d7e8145a283ba2a8de31499a9c2b44d8b0164302805c2f3f22698"
+    },
+    {
+      "path": "data/events/3938638.json",
+      "sha256": "b642135a6ac4e0b10c5a96d26498eb1d9a7a3c00abc2cef989f873bbc4cccfef"
+    },
+    {
+      "path": "data/events/3930166.json",
+      "sha256": "aae2a1e51c98abb3f35f7898ddadc5641132907bd0a758b45ca0f5776e33c3a2"
+    },
+    {
+      "path": "data/events/3938639.json",
+      "sha256": "328aca7629193a2780f449d0026e8d356096fc20b47a0305219c192fe661c15f"
+    },
+    {
+      "path": "data/events/3930167.json",
+      "sha256": "4dbd82ba45e05f8b3ec16965f221fcbf6b788256ee49419c15bab3fbbf8048f8"
+    },
+    {
+      "path": "data/events/3930168.json",
+      "sha256": "c125d9215805fbf285226b89e5de5b87376111a7a969eaf4de3d01be69bf6272"
+    },
+    {
+      "path": "data/events/3930169.json",
+      "sha256": "07b490aeec4ea23dd77c05351f0d846e2ad8210d1cf40458b63d9a3c0aef137c"
+    },
+    {
+      "path": "data/events/3930170.json",
+      "sha256": "3d0641d64fd8c76ef7797902405ef68178488c754518ad52d42597d09a05699c"
+    },
+    {
+      "path": "data/events/3930171.json",
+      "sha256": "d4f834a5c560f9af3095351aaaf5f308dde96fae230a00da788b468e18606d7f"
+    },
+    {
+      "path": "data/events/3930172.json",
+      "sha256": "abf0a997a0723ad593eee176d4dff387a1e72ce95093942dd47125a4d783b9c3"
+    },
+    {
+      "path": "data/events/3930173.json",
+      "sha256": "acf4f80fdf726920ccfed08359e8b6853da676abb9f5e9b8cc3b26c387d69f1a"
+    },
+    {
+      "path": "data/events/3938640.json",
+      "sha256": "eb9e13650dcab1bc41738f5b9577377b5e3c55c9528fcfbaf947dd28a62d9975"
+    },
+    {
+      "path": "data/events/3938641.json",
+      "sha256": "6ca66b263f739a45abb783ea10f8d4ba7ca58e4634fbdde0fbbf557328e9ab48"
+    },
+    {
+      "path": "data/events/3930174.json",
+      "sha256": "eb07ab0fe87cd5ecf06863ecf4d1ff878d5b23dbdf808fb7742c14b7e5cc6a80"
+    },
+    {
+      "path": "data/events/3930175.json",
+      "sha256": "47ca0ed1482c400b7cbb4abd8dbe00791f68f50a765f4019ee47080bcfda79f4"
+    },
+    {
+      "path": "data/events/3938642.json",
+      "sha256": "a370edcf9fc4d809314c3768579eee2926e7136a4e1a9eec618749fd1171766e"
+    },
+    {
+      "path": "data/events/3930176.json",
+      "sha256": "7f4043b0afe1a97ce5c47a674c56edf8cc9d02773a9b0cf38419b6c1cd423cdd"
+    },
+    {
+      "path": "data/events/3930177.json",
+      "sha256": "3f996dc352237a3260abdc128099c554d49bdbf64e27250647b072ceaa370bb2"
+    },
+    {
+      "path": "data/events/3930178.json",
+      "sha256": "c30cf383f2c3f85ce28dff572cdc8d8d1a51217755a70a05090ef36e90ba801a"
+    },
+    {
+      "path": "data/events/3930179.json",
+      "sha256": "a65d0878381a7acdaebc74ad937f6451c4c1ddd6f47ae08abaf018867fdf47c6"
+    },
+    {
+      "path": "data/events/3930180.json",
+      "sha256": "aff9750bc5b7223c89c805e048d412616e627f45378ded0ac79f642e498f5b3b"
+    },
+    {
+      "path": "data/events/3930181.json",
+      "sha256": "3cf0b798289f035d0880f789126b1eee83cd947280d16488ba62978b69c294c7"
+    },
+    {
+      "path": "data/events/3930182.json",
+      "sha256": "48cd23ecd5e033fb3a5d3084757a833fe024d26ff02ee05ff206e2577027e768"
+    },
+    {
+      "path": "data/events/3938643.json",
+      "sha256": "6dfb69ed3be4797cb610756c07e72e81c86c211479b3ff16fa668d73141581ea"
+    },
+    {
+      "path": "data/events/3930183.json",
+      "sha256": "d9127adb5f8ca29137912a8d30744496e011599fdfcdae41434a937ceb39ca80"
+    },
+    {
+      "path": "data/events/3930184.json",
+      "sha256": "b32ec79b13e1a1606634f677bd7713ad272bbe38e9c7ef955d6237ac1b689765"
+    },
+    {
+      "path": "data/events/3938644.json",
+      "sha256": "e3505f31e5ecb6ea6b94514dccdff7c63d82ec2e4244dff40b91dabe8f1b1494"
+    },
+    {
+      "path": "data/events/3938645.json",
+      "sha256": "f93b68287bf0c334574d8331c8bf298db1ebb363b6e8d764f3872d64a0e9a1bf"
+    },
+    {
+      "path": "data/events/3940878.json",
+      "sha256": "3fcb21720b9df15390e996f76f2e8713e6756aeedd502b62a5ea5bd955351a60"
+    },
+    {
+      "path": "data/events/3940983.json",
+      "sha256": "e46855568db36550730428cbdf0251716d8e6768639482ad9c56ce0c1d5c377f"
+    },
+    {
+      "path": "data/events/3941017.json",
+      "sha256": "45b618a2b04258310bb696370b83251ec79846783eac7c0e9ac9e2be7f90c07e"
+    },
+    {
+      "path": "data/events/3941018.json",
+      "sha256": "62f65d56f69ce4ed8e9d7950d0c8897acbcac9db318e7abbe469c1f77f698aad"
+    },
+    {
+      "path": "data/events/3941019.json",
+      "sha256": "3d2e6e72f95bf7c4aca447f8e8c082ada20f5fc78a64a4ea50456a8159f29428"
+    },
+    {
+      "path": "data/events/3941020.json",
+      "sha256": "fed12f03582eb53308e6f831130e81924d17023f29b199e28e3672812f5cb696"
+    },
+    {
+      "path": "data/events/3941021.json",
+      "sha256": "63913270d365347be4367a699cf6c8e77225cb4fd8e5cb4d8a33063244f6fe9e"
+    },
+    {
+      "path": "data/events/3941022.json",
+      "sha256": "6d8a1604a6db456e98279f1cb31cd4f556bb55bd6534bed18e293ca7e70246a5"
+    },
+    {
+      "path": "data/events/3942226.json",
+      "sha256": "e4e0aba5eecdc7d136a54173fc5a3a51b3f179efc5e815be3aa8291e0ae5437c"
+    },
+    {
+      "path": "data/events/3942349.json",
+      "sha256": "331477f8fb6adc208588a20bc7329ba00396ae3f711bd91b441feaacf96e626a"
+    },
+    {
+      "path": "data/events/3942227.json",
+      "sha256": "b0bc13e5fa3b548afe8a8435ca932f304fd9d8bb994df51882d54ddaa766a6be"
+    },
+    {
+      "path": "data/events/3942382.json",
+      "sha256": "31a3da99f63c52f83d69e5cdf2b26c14851da6d51765320d95f80b85b50a0a5f"
+    },
+    {
+      "path": "data/events/3942752.json",
+      "sha256": "2422cf9024265c773c1002e51a707db15d2b890c3851a9321ffbeb0c23c5b72d"
+    },
+    {
+      "path": "data/events/3942819.json",
+      "sha256": "5bf91f83b4ea6e5fa6fd3207c347b65ccce5124ae2040689509895ef5c0ab1b5"
+    },
+    {
+      "path": "data/events/3943043.json",
+      "sha256": "cd6ab2cf6c129cdc35d43242006582f69f6419d9041dd417405171f91ab26989"
+    }
+  ],
+  "matches": 51,
+  "verifiedFirstHalfCounts": 49,
+  "missingCounts": [
+    {
+      "id": "3930184",
+      "reason": "ambiguous_or_second_yellow_card"
+    },
+    {
+      "id": "3942226",
+      "reason": "ambiguous_or_second_yellow_card"
+    }
+  ],
+  "eligiblePredictions": 1,
+  "metrics": {
+    "brier": 0.19551837655700052,
+    "logLoss": 0.583709268125845
+  },
+  "predictions": [
+    {
+      "id": "3942819",
+      "home": "Netherlands",
+      "away": "England",
+      "date": "2024-07-10",
+      "historyIds": [
+        [
+          "3942382",
+          "3941021",
+          "3930180",
+          "3930173",
+          "3938637"
+        ],
+        [
+          "3942227",
+          "3941017",
+          "3930181",
+          "3930171",
+          "3930163"
+        ]
+      ],
+      "lambda": 1.5,
+      "over15": 0.44217459962892547,
+      "actualOver15": false,
+      "brier": 0.19551837655700052,
+      "logLoss": 0.583709268125845
+    }
+  ],
+  "limitations": [
+    "Single selected tournament; no parameter tuning or claim of general calibration.",
+    "Only earlier tournament dates count; pre-tournament histories are unavailable here.",
+    "Exact five games per team; no replacement for missing/ambiguous card records.",
+    "Second-yellow semantics treated as missing; extra-time cards excluded from first half.",
+    "Each reported yellow/red card counts once; not Iddaa settlement points."
+  ]
+}

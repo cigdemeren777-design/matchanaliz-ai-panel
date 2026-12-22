@@ -1,0 +1,98 @@
+{
+  "season": 2026,
+  "checkedAt": "2026-12-10T14:11:45.908Z",
+  "fixtures": [
+    {
+      "id": "tff-375078",
+      "home": "Ümraniyespor",
+      "away": "Boluspor",
+      "kickoff": "2026-12-10T12:30:00.000Z",
+      "score": [
+        3,
+        2
+      ],
+      "resumeFrom": "56:30",
+      "sourceUrl": "https://www.tff.org/Default.aspx?pageID=29&macID=375078"
+    },
+    {
+      "id": "tff-318262",
+      "home": "Antalyaspor",
+      "away": "Manisa FK",
+      "kickoff": "2026-12-11T17:00:00.000Z",
+      "score": null,
+      "sourceUrl": "https://www.tff.org/Default.aspx?pageID=29&macID=318262"
+    },
+    {
+      "id": "tff-318260",
+      "home": "Ankara Keçiörengücü",
+      "away": "Mardin 1969 Spor",
+      "kickoff": "2026-12-12T10:30:00.000Z",
+      "score": null,
+      "sourceUrl": "https://www.tff.org/Default.aspx?pageID=29&macID=318260"
+    },
+    {
+      "id": "tff-318268",
+      "home": "Sivasspor",
+      "away": "Fatih Karagümrük",
+      "kickoff": "2026-12-12T10:30:00.000Z",
+      "score": null,
+      "sourceUrl": "https://www.tff.org/Default.aspx?pageID=29&macID=318268"
+    },
+    {
+      "id": "tff-318261",
+      "home": "Pendikspor",
+      "away": "Muğlaspor",
+      "kickoff": "2026-12-12T13:00:00.000Z",
+      "score": null,
+      "sourceUrl": "https://www.tff.org/Default.aspx?pageID=29&macID=318261"
+    },
+    {
+      "id": "tff-318269",
+      "home": "Bodrum FK",
+      "away": "Iğdır FK",
+      "kickoff": "2026-12-12T16:00:00.000Z",
+      "score": null,
+      "sourceUrl": "https://www.tff.org/Default.aspx?pageID=29&macID=318269"
+    },
+    {
+      "id": "tff-318263",
+      "home": "Bandırmaspor",
+      "away": "Kayserispor",
+      "kickoff": "2026-12-13T10:30:00.000Z",
+      "score": null,
+      "sourceUrl": "https://www.tff.org/Default.aspx?pageID=29&macID=318263"
+    },
+    {
+      "id": "tff-318266",
+      "home": "Boluspor",
+      "away": "İstanbulspor",
+      "kickoff": "2026-12-13T10:30:00.000Z",
+      "score": null,
+      "sourceUrl": "https://www.tff.org/Default.aspx?pageID=29&macID=318266"
+    },
+    {
+      "id": "tff-318265",
+      "home": "Ümraniyespor",
+      "away": "Batman Petrolspor",
+      "kickoff": "2026-12-13T13:00:00.000Z",
+      "score": null,
+      "sourceUrl": "https://www.tff.org/Default.aspx?pageID=29&macID=318265"
+    },
+    {
+      "id": "tff-318264",
+      "home": "Sarıyer",
+      "away": "Bursaspor",
+      "kickoff": "2026-12-13T16:00:00.000Z",
+      "score": null,
+      "sourceUrl": "https://www.tff.org/Default.aspx?pageID=29&macID=318264"
+    },
+    {
+      "id": "tff-318267",
+      "home": "Van Spor FK",
+      "away": "Esenler Erokspor",
+      "kickoff": "2026-12-14T17:00:00.000Z",
+      "score": null,
+      "sourceUrl": "https://www.tff.org/Default.aspx?pageID=29&macID=318267"
+    }
+  ]
+}

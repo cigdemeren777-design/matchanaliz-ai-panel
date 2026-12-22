@@ -1,0 +1,49 @@
+﻿Kesit,Pazar,Yöntem,Maç,İsabet,İsabet payı,Brier,Logaritmik kayıp,Ortalama olasılık,Gerçekleşme payı veya 1X2 isabeti
+12 lig 2024/25 ve 2025/26,Maç sonucu 1 X 2,Referans,6794,3486,0.5131,0.597891,1.000689,0.503826,0.5131
+12 lig 2024/25 ve 2025/26,Maç sonucu 1 X 2,Rakip gücü ve tempo,6794,3559,0.523845,0.587031,0.98477,0.516418,0.523845
+Eğitim dışı 10 lig 2024/25–2026/27 kesiti,Maç sonucu 1 X 2,Referans,7251,3415,0.47097,0.628037,1.043584,0.467092,0.47097
+Eğitim dışı 10 lig 2024/25–2026/27 kesiti,Maç sonucu 1 X 2,Rakip gücü ve tempo,7251,3490,0.481313,0.62061,1.033095,0.463914,0.481313
+Maç öncesi kaynak kopyaları 7 Eki–7 Ara 2026,Maç sonucu 1 X 2,Referans,881,492,0.558456,0.576004,0.971509,0.528304,0.558456
+Maç öncesi kaynak kopyaları 7 Eki–7 Ara 2026,Maç sonucu 1 X 2,Rakip gücü ve tempo,881,503,0.570942,0.567172,0.959155,0.523309,0.570942
+12 lig 2024/25 ve 2025/26,Çifte şans X2,Referans,6794,4367,0.642773,0.217693,0.624523,0.563223,0.565057
+12 lig 2024/25 ve 2025/26,Çifte şans X2,Rakip gücü ve tempo,6794,4473,0.658375,0.212249,0.612254,0.565833,0.565057
+Eğitim dışı 10 lig 2024/25–2026/27 kesiti,Çifte şans X2,Referans,7251,4372,0.602951,0.234199,0.660798,0.578745,0.561854
+Eğitim dışı 10 lig 2024/25–2026/27 kesiti,Çifte şans X2,Rakip gücü ve tempo,7251,4470,0.616467,0.230065,0.651728,0.578477,0.561854
+Maç öncesi kaynak kopyaları 7 Eki–7 Ara 2026,Çifte şans X2,Referans,881,565,0.641317,0.215906,0.621353,0.551427,0.542565
+Maç öncesi kaynak kopyaları 7 Eki–7 Ara 2026,Çifte şans X2,Rakip gücü ve tempo,881,575,0.652667,0.210325,0.607899,0.563604,0.542565
+12 lig 2024/25 ve 2025/26,"Toplam gol 2,5 Üst",Referans,6794,3741,0.550633,0.246475,0.686039,0.517328,0.527083
+12 lig 2024/25 ve 2025/26,"Toplam gol 2,5 Üst",Rakip gücü ve tempo,6794,3873,0.570062,0.2422,0.677099,0.513573,0.527083
+Eğitim dışı 10 lig 2024/25–2026/27 kesiti,"Toplam gol 2,5 Üst",Referans,7251,3913,0.53965,0.250074,0.693717,0.49026,0.509585
+Eğitim dışı 10 lig 2024/25–2026/27 kesiti,"Toplam gol 2,5 Üst",Rakip gücü ve tempo,7251,4016,0.553855,0.246653,0.686406,0.479328,0.509585
+Maç öncesi kaynak kopyaları 7 Eki–7 Ara 2026,"Toplam gol 2,5 Üst",Referans,881,500,0.567537,0.239555,0.671875,0.561124,0.583428
+Maç öncesi kaynak kopyaları 7 Eki–7 Ara 2026,"Toplam gol 2,5 Üst",Rakip gücü ve tempo,881,506,0.574347,0.239799,0.67253,0.54708,0.583428
+12 lig 2024/25 ve 2025/26,"İlk yarı 0,5 Üst",Referans,6791,4867,0.716684,0.201673,0.592334,0.70158,0.716389
+12 lig 2024/25 ve 2025/26,"İlk yarı 0,5 Üst",Rakip gücü ve tempo,6791,4865,0.716389,0.20024,0.58896,0.702352,0.716389
+Eğitim dışı 10 lig 2024/25–2026/27 kesiti,"İlk yarı 0,5 Üst",Referans,7251,5085,0.701283,0.210674,0.61258,0.685315,0.700869
+Eğitim dışı 10 lig 2024/25–2026/27 kesiti,"İlk yarı 0,5 Üst",Rakip gücü ve tempo,7251,5082,0.700869,0.208686,0.607784,0.682914,0.700869
+Maç öncesi kaynak kopyaları 7 Eki–7 Ara 2026,"İlk yarı 0,5 Üst",Referans,881,656,0.744608,0.189111,0.565009,0.723708,0.744608
+Maç öncesi kaynak kopyaları 7 Eki–7 Ara 2026,"İlk yarı 0,5 Üst",Rakip gücü ve tempo,881,656,0.744608,0.188962,0.564848,0.721078,0.744608
+12 lig 2024/25 ve 2025/26,5+ kart,Referans,6791,4189,0.616846,0.229859,0.651562,0.42643,0.401708
+12 lig 2024/25 ve 2025/26,5+ kart,Rakip gücü ve tempo,6791,4286,0.631129,0.225312,0.641653,0.400274,0.401708
+Eğitim dışı 10 lig 2024/25–2026/27 kesiti,5+ kart,Referans,6304,3798,0.602475,0.236059,0.664756,0.450821,0.453839
+Eğitim dışı 10 lig 2024/25–2026/27 kesiti,5+ kart,Rakip gücü ve tempo,6304,3827,0.607075,0.233905,0.660266,0.447094,0.453839
+Maç öncesi kaynak kopyaları 7 Eki–7 Ara 2026,5+ kart,Referans,881,530,0.601589,0.237977,0.66967,0.356988,0.415437
+Maç öncesi kaynak kopyaları 7 Eki–7 Ara 2026,5+ kart,Rakip gücü ve tempo,881,535,0.607264,0.236473,0.665238,0.362386,0.415437
+12 lig 2024/25 ve 2025/26,10+ korner,Referans,6791,3773,0.555588,0.246216,0.685636,0.499884,0.504638
+12 lig 2024/25 ve 2025/26,10+ korner,Rakip gücü ve tempo,6791,3846,0.566338,0.245211,0.683532,0.505926,0.504638
+Eğitim dışı 10 lig 2024/25–2026/27 kesiti,10+ korner,Referans,6303,3334,0.528954,0.249843,0.692959,0.498437,0.502618
+Eğitim dışı 10 lig 2024/25–2026/27 kesiti,10+ korner,Rakip gücü ve tempo,6303,3408,0.540695,0.248427,0.690021,0.496932,0.502618
+Maç öncesi kaynak kopyaları 7 Eki–7 Ara 2026,10+ korner,Referans,881,494,0.560726,0.248303,0.689943,0.506167,0.522134
+Maç öncesi kaynak kopyaları 7 Eki–7 Ara 2026,10+ korner,Rakip gücü ve tempo,881,489,0.555051,0.246665,0.686523,0.515917,0.522134
+12 lig 2024/25 ve 2025/26,Ev sahibi 4+ isabetli şut,Referans,6627,4433,0.66893,0.21235,0.61344,0.654766,0.662592
+12 lig 2024/25 ve 2025/26,Ev sahibi 4+ isabetli şut,Rakip gücü ve tempo,6627,4531,0.683718,0.199879,0.582782,0.650603,0.662592
+Eğitim dışı 10 lig 2024/25–2026/27 kesiti,Ev sahibi 4+ isabetli şut,Referans,6129,3879,0.632893,0.226788,0.645252,0.622966,0.633219
+Eğitim dışı 10 lig 2024/25–2026/27 kesiti,Ev sahibi 4+ isabetli şut,Rakip gücü ve tempo,6129,4000,0.652635,0.217895,0.625749,0.628161,0.633219
+Maç öncesi kaynak kopyaları 7 Eki–7 Ara 2026,Ev sahibi 4+ isabetli şut,Referans,819,592,0.722833,0.190655,0.563947,0.704505,0.727717
+Maç öncesi kaynak kopyaları 7 Eki–7 Ara 2026,Ev sahibi 4+ isabetli şut,Rakip gücü ve tempo,819,595,0.726496,0.178789,0.535102,0.684403,0.727717
+12 lig 2024/25 ve 2025/26,Deplasman 4+ isabetli şut,Referans,6627,3846,0.580353,0.23935,0.671305,0.516007,0.511544
+12 lig 2024/25 ve 2025/26,Deplasman 4+ isabetli şut,Rakip gücü ve tempo,6627,4095,0.617927,0.22672,0.643896,0.519477,0.511544
+Eğitim dışı 10 lig 2024/25–2026/27 kesiti,Deplasman 4+ isabetli şut,Referans,6129,3377,0.550987,0.245981,0.68527,0.493102,0.497308
+Eğitim dışı 10 lig 2024/25–2026/27 kesiti,Deplasman 4+ isabetli şut,Rakip gücü ve tempo,6129,3695,0.602872,0.235809,0.66406,0.498277,0.497308
+Maç öncesi kaynak kopyaları 7 Eki–7 Ara 2026,Deplasman 4+ isabetli şut,Referans,819,511,0.623932,0.231319,0.655561,0.569792,0.551893
+Maç öncesi kaynak kopyaları 7 Eki–7 Ara 2026,Deplasman 4+ isabetli şut,Rakip gücü ve tempo,819,529,0.64591,0.216891,0.622997,0.566785,0.551893

@@ -1,0 +1,11 @@
+import {readFileSync,writeFileSync} from 'node:fs';import {createHash} from 'node:crypto';
+const hash=bytes=>createHash('sha256').update(bytes).digest('hex');
+const seedBytes=readFileSync(new URL('../app/data/seed.json',import.meta.url)),seriesBytes=readFileSync(new URL('../public/daily-series-20261116.json',import.meta.url));
+const meta=JSON.parse(readFileSync(new URL('../app/data/daily-series-meta.json',import.meta.url),'utf8'));
+if(hash(seedBytes)!=='0c5b03e212ece365be6278b9e208599932676c60cc0ef9db709f1de7c4b8d798'||hash(seriesBytes)!==meta.sha256)throw Error('Kilitli kaynak dosyası değişmiş; manifest üretilmedi.');
+const seed=JSON.parse(seedBytes),series=JSON.parse(seriesBytes);
+const primary=seed.pros.map(m=>({id:m.id,league:m.league,home:m.home,away:m.away,day:m.date,lockedAt:m.predictedAt,markets:[({1:'home',X:'draw',2:'away'})[m.pick]]}));
+const calibrationMarkets=new Set(["1x","over-1.5","iy-over-0.5","x2"]);
+const daily=series.matches.map(m=>({id:m.id,league:m.league,leagueId:m.leagueId,season:Number(m.fixtureId.slice(m.leagueId.length+1).split('-')[0]),fixtureId:m.fixtureId,home:m.home,away:m.away,day:m.day,kickoff:m.kickoff,lockedAt:series.generatedAt,markets:m.selections.map(s=>s.market),probabilities:Object.fromEntries(m.selections.filter(s=>calibrationMarkets.has(s.market)).map(s=>[s.market,s.p]))}));
+const rows=[...primary,...daily];if(rows.length!==1000||new Set(rows.map(r=>r.id)).size!==1000||rows.some(r=>r.markets.some(m=>!m)))throw Error('Kilitli defter doğrulanamadı.');
+writeFileSync(new URL('../app/data/accuracy-manifest.json',import.meta.url),JSON.stringify({version:1,sources:{seed:hash(seedBytes),daily:hash(seriesBytes)},rows})+'\n');console.log('1000 kilitli maç için salt okunur tarama manifesti üretildi.');

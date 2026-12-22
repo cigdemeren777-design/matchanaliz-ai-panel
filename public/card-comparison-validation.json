@@ -1,0 +1,41 @@
+{
+  "generatedAt": "2026-11-15T09:41:09.534Z",
+  "source": "football-data.co.uk historical mirror",
+  "season": "2025/26",
+  "sources": [
+    {
+      "path": "data/fd/2526/E0.csv",
+      "sha256": "3e3a8352f9ada6789c508d6ca184424421fed56a30400904a4a327c583407e62"
+    },
+    {
+      "path": "data/fd/2526/D1.csv",
+      "sha256": "618301a4b39918225a8ccc57f0f839d675e1abd92fa3a3ccd9a67acd7c79dd7f"
+    },
+    {
+      "path": "data/fd/2526/I1.csv",
+      "sha256": "709ae279617d16af226312bcceac941e71241745ddaf950bdac2b83afad4fcbb"
+    },
+    {
+      "path": "data/fd/2526/SP1.csv",
+      "sha256": "4ca2e285f3ee0702f6bc55fcaa4f5a15cb3aef6220735a1d15398131e21d63f5"
+    },
+    {
+      "path": "data/fd/2526/F1.csv",
+      "sha256": "898b7ddcd373cfe955ae353b1a98cf7f1c8757ca10b69d53039f4e098e88f192"
+    },
+    {
+      "path": "data/fd/2526/T1.csv",
+      "sha256": "d35e97d42b53ca870b13683da3998aa2758eeb43280fbe71d5d935bae47cdd23"
+    }
+  ],
+  "n": 1769,
+  "accuracy": 0.4584511023176936,
+  "brier": 0.6360619313027953,
+  "baselineBrier": 0.6461629254376257,
+  "limitations": [
+    "Kart adedi sarı=1, kırmızı=1; İddaa kart puanı değildir.",
+    "Her tahminde yalnız önceki tarihler kullanıldı; eş tarihli sonuçlar dışlandı.",
+    "Bu değerlendirme ilk yarı korneri, kupon kârlılığı veya günlük İddaa oranlarını doğrulamaz.",
+    "Modelin takım kart dağılımlarının bağımsızlığı varsayımı korunmuştur."
+  ]
+}

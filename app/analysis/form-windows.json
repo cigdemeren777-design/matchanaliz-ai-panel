@@ -1,0 +1,12 @@
+{
+  "BEL_1_pro-league": {
+    "cards": 20
+  },
+  "ENG_1_premier-league": {
+    "cards": 20
+  },
+  "ESP_1_la-liga": {
+    "awayShots": 10,
+    "half": 10
+  }
+}

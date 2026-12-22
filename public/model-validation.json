@@ -1,0 +1,555 @@
+{
+  "generatedAt": "2026-11-14T06:49:02.990Z",
+  "sourceRepository": "https://github.com/Char2mant/futbol-veri-aynasi",
+  "sourceCommit": "920eb5b49593d7c81e6975e19a5186d8c8686819",
+  "validationSeason": "2024/25",
+  "holdoutSeason": "2025/26",
+  "leagues": [
+    "ENG_1_premier-league",
+    "GER_1_bundesliga",
+    "ITA_1_serie-a",
+    "ESP_1_la-liga",
+    "FRA_1_ligue-1",
+    "TUR_1_super-lig"
+  ],
+  "sources": [
+    {
+      "season": "2425",
+      "league": "E0",
+      "sha256": "d0c8ce4a96d886cf60cf101f570f4a3893844226f91c7bd769eb568c49edbfa4"
+    },
+    {
+      "season": "2425",
+      "league": "D1",
+      "sha256": "a295c58033cfe6393cbbc28f7db85671839b960c5f1153fd3678e20ad2adb92e"
+    },
+    {
+      "season": "2425",
+      "league": "I1",
+      "sha256": "79d87a5b18771e066ac7419b7876bfd9771a68ca117a9712375d6bc9685abee3"
+    },
+    {
+      "season": "2425",
+      "league": "SP1",
+      "sha256": "c086e96d6a53f6e6c0fce4e35db0d1728c773b4362323da0161a34769e315a36"
+    },
+    {
+      "season": "2425",
+      "league": "F1",
+      "sha256": "fe6ae6a0c30d05f0ac88e0fc4a31452c7203e2b444703dfa941e22f38f20ab63"
+    },
+    {
+      "season": "2425",
+      "league": "T1",
+      "sha256": "fd91680cc815f356c94fdd733078431ca771707305994ec49c5f1270cf9c9f5c"
+    },
+    {
+      "season": "2526",
+      "league": "E0",
+      "sha256": "3e3a8352f9ada6789c508d6ca184424421fed56a30400904a4a327c583407e62"
+    },
+    {
+      "season": "2526",
+      "league": "D1",
+      "sha256": "618301a4b39918225a8ccc57f0f839d675e1abd92fa3a3ccd9a67acd7c79dd7f"
+    },
+    {
+      "season": "2526",
+      "league": "I1",
+      "sha256": "709ae279617d16af226312bcceac941e71241745ddaf950bdac2b83afad4fcbb"
+    },
+    {
+      "season": "2526",
+      "league": "SP1",
+      "sha256": "4ca2e285f3ee0702f6bc55fcaa4f5a15cb3aef6220735a1d15398131e21d63f5"
+    },
+    {
+      "season": "2526",
+      "league": "F1",
+      "sha256": "898b7ddcd373cfe955ae353b1a98cf7f1c8757ca10b69d53039f4e098e88f192"
+    },
+    {
+      "season": "2526",
+      "league": "T1",
+      "sha256": "d35e97d42b53ca870b13683da3998aa2758eeb43280fbe71d5d935bae47cdd23"
+    }
+  ],
+  "baselineSourceCommit": "6ca39a5916bf1c5d50e8b56b1808eb745a6ea11d",
+  "protocol": "Same-season expanding history; prediction-day games excluded; choice locked on validation Brier and log loss. Deployment also requires negative upper 95% league-week bootstrap Brier difference on holdout. Count metrics pool three lines per match; lines are correlated, not independent matches. Recent corner replay has no tactical crosses/blocks. Goals compare frozen v28 venue Poisson with the exact proposed production prediction, including its eligibility checks. No 2026/27 locked forward predictions are used.",
+  "datasets": {
+    "goals": {
+      "validation": {
+        "current": {
+          "n": 1726,
+          "brier": 0.5976270266663692,
+          "logLoss": 1.0021516539573774,
+          "accuracy": 0.5208574739281576
+        },
+        "cold": {
+          "n": 1726,
+          "brier": 0.5826717082254002,
+          "logLoss": 0.979875429878164,
+          "accuracy": 0.5312862108922364
+        }
+      },
+      "holdout": {
+        "current": {
+          "n": 1698,
+          "brier": 0.6195222703195307,
+          "logLoss": 1.0328119868419299,
+          "accuracy": 0.49646643109540634
+        },
+        "cold": {
+          "n": 1698,
+          "brier": 0.6009554180139008,
+          "logLoss": 1.0055217173267998,
+          "accuracy": 0.525323910482921
+        }
+      },
+      "selectedOnValidation": "cold",
+      "adopted": "cold",
+      "holdoutBrierDifference95": {
+        "method": "paired league-week block bootstrap",
+        "iterations": 2000,
+        "blocks": 175,
+        "lower": -0.025147034399107492,
+        "upper": -0.01171471736949514
+      },
+      "uniqueHoldoutMatches": 1698,
+      "perLeague": {
+        "E0": {
+          "current": {
+            "n": 320,
+            "brier": 0.6330540171303053,
+            "logLoss": 1.051633342199999,
+            "accuracy": 0.475
+          },
+          "cold": {
+            "n": 320,
+            "brier": 0.6171081769701877,
+            "logLoss": 1.0280529998400039,
+            "accuracy": 0.496875
+          }
+        },
+        "D1": {
+          "current": {
+            "n": 248,
+            "brier": 0.60119100168201,
+            "logLoss": 1.0115678274950295,
+            "accuracy": 0.5161290322580645
+          },
+          "cold": {
+            "n": 248,
+            "brier": 0.5808581524098076,
+            "logLoss": 0.9812455007557509,
+            "accuracy": 0.5483870967741935
+          }
+        },
+        "I1": {
+          "current": {
+            "n": 317,
+            "brier": 0.6176712760236716,
+            "logLoss": 1.0293170637000704,
+            "accuracy": 0.501577287066246
+          },
+          "cold": {
+            "n": 317,
+            "brier": 0.6025815494663824,
+            "logLoss": 1.0053315685405622,
+            "accuracy": 0.5299684542586751
+          }
+        },
+        "SP1": {
+          "current": {
+            "n": 314,
+            "brier": 0.5994112620602771,
+            "logLoss": 1.0014440736907229,
+            "accuracy": 0.5
+          },
+          "cold": {
+            "n": 314,
+            "brier": 0.5890127877023789,
+            "logLoss": 0.9903154197707051,
+            "accuracy": 0.5286624203821656
+          }
+        },
+        "F1": {
+          "current": {
+            "n": 251,
+            "brier": 0.6339634139029071,
+            "logLoss": 1.052336642696295,
+            "accuracy": 0.4820717131474104
+          },
+          "cold": {
+            "n": 251,
+            "brier": 0.6063541216597291,
+            "logLoss": 1.0116289567053283,
+            "accuracy": 0.5258964143426295
+          }
+        },
+        "T1": {
+          "current": {
+            "n": 248,
+            "brier": 0.6336065057567137,
+            "logLoss": 1.054192811638113,
+            "accuracy": 0.5080645161290323
+          },
+          "cold": {
+            "n": 248,
+            "brier": 0.6077887512238985,
+            "logLoss": 1.0140403819204824,
+            "accuracy": 0.5282258064516129
+          }
+        }
+      }
+    },
+    "corners": {
+      "validation": {
+        "current": {
+          "n": 5412,
+          "brier": 0.24093047769728126,
+          "logLoss": 0.6754811257391784,
+          "accuracy": 0.5877679231337768
+        },
+        "league": {
+          "n": 5412,
+          "brier": 0.23716744854114596,
+          "logLoss": 0.6670017712451064,
+          "accuracy": 0.5912786400591279
+        },
+        "blend": {
+          "n": 5412,
+          "brier": 0.23821275012366197,
+          "logLoss": 0.6692173364704562,
+          "accuracy": 0.5918329637841833
+        }
+      },
+      "holdout": {
+        "current": {
+          "n": 5307,
+          "brier": 0.2411405663718005,
+          "logLoss": 0.675576360732359,
+          "accuracy": 0.5845110231769362
+        },
+        "league": {
+          "n": 5307,
+          "brier": 0.23925314142860174,
+          "logLoss": 0.6713470422195799,
+          "accuracy": 0.5879027699265121
+        },
+        "blend": {
+          "n": 5307,
+          "brier": 0.23993035105012836,
+          "logLoss": 0.6728183235793526,
+          "accuracy": 0.5839457320520068
+        }
+      },
+      "selectedOnValidation": "league",
+      "adopted": "current",
+      "holdoutBrierDifference95": {
+        "method": "paired league-week block bootstrap",
+        "iterations": 2000,
+        "blocks": 179,
+        "lower": -0.004175735245540554,
+        "upper": 0.0004222156504982636
+      },
+      "uniqueHoldoutMatches": 1769,
+      "perLeague": {
+        "E0": {
+          "current": {
+            "n": 990,
+            "brier": 0.24389268493426075,
+            "logLoss": 0.6816340167537713,
+            "accuracy": 0.5838383838383838
+          },
+          "league": {
+            "n": 990,
+            "brier": 0.24233561644800405,
+            "logLoss": 0.6778297371897984,
+            "accuracy": 0.5818181818181818
+          },
+          "blend": {
+            "n": 990,
+            "brier": 0.24357709546696468,
+            "logLoss": 0.6804916044939372,
+            "accuracy": 0.5757575757575758
+          }
+        },
+        "D1": {
+          "current": {
+            "n": 783,
+            "brier": 0.24444012779202515,
+            "logLoss": 0.6829936597326594,
+            "accuracy": 0.5798212005108557
+          },
+          "league": {
+            "n": 783,
+            "brier": 0.242173242446025,
+            "logLoss": 0.6774994128317395,
+            "accuracy": 0.5823754789272031
+          },
+          "blend": {
+            "n": 783,
+            "brier": 0.24199599944149933,
+            "logLoss": 0.6771602205726772,
+            "accuracy": 0.5747126436781609
+          }
+        },
+        "I1": {
+          "current": {
+            "n": 990,
+            "brier": 0.2359730391944018,
+            "logLoss": 0.6644332689246787,
+            "accuracy": 0.6
+          },
+          "league": {
+            "n": 990,
+            "brier": 0.23084747288755839,
+            "logLoss": 0.6537462612374727,
+            "accuracy": 0.597979797979798
+          },
+          "blend": {
+            "n": 990,
+            "brier": 0.23213594747097518,
+            "logLoss": 0.6565282176854462,
+            "accuracy": 0.6101010101010101
+          }
+        },
+        "SP1": {
+          "current": {
+            "n": 987,
+            "brier": 0.2389516402226379,
+            "logLoss": 0.6706136011088394,
+            "accuracy": 0.5866261398176292
+          },
+          "league": {
+            "n": 987,
+            "brier": 0.23569570615175714,
+            "logLoss": 0.6638603567899363,
+            "accuracy": 0.6038500506585613
+          },
+          "blend": {
+            "n": 987,
+            "brier": 0.23687809511586655,
+            "logLoss": 0.6662605718607134,
+            "accuracy": 0.5916919959473151
+          }
+        },
+        "F1": {
+          "current": {
+            "n": 783,
+            "brier": 0.23709169142188635,
+            "logLoss": 0.6669935304518043,
+            "accuracy": 0.5951468710089399
+          },
+          "league": {
+            "n": 783,
+            "brier": 0.2420240758295108,
+            "logLoss": 0.6772427808189179,
+            "accuracy": 0.5823754789272031
+          },
+          "blend": {
+            "n": 783,
+            "brier": 0.2411314919132302,
+            "logLoss": 0.6754311684444899,
+            "accuracy": 0.5810983397190294
+          }
+        },
+        "T1": {
+          "current": {
+            "n": 774,
+            "brier": 0.24777937403557393,
+            "logLoss": 0.6895885521654967,
+            "accuracy": 0.5568475452196382
+          },
+          "league": {
+            "n": 774,
+            "brier": 0.24484108648301833,
+            "logLoss": 0.6829266212353792,
+            "accuracy": 0.5736434108527132
+          },
+          "blend": {
+            "n": 774,
+            "brier": 0.24582293915290757,
+            "logLoss": 0.6851666372752789,
+            "accuracy": 0.5633074935400517
+          }
+        }
+      }
+    },
+    "cards": {
+      "validation": {
+        "current": {
+          "n": 5412,
+          "brier": 0.2209468504388696,
+          "logLoss": 0.6322199947252577,
+          "accuracy": 0.643569844789357
+        },
+        "league": {
+          "n": 5412,
+          "brier": 0.2209468504388696,
+          "logLoss": 0.6322199947252577,
+          "accuracy": 0.643569844789357
+        },
+        "blend": {
+          "n": 5412,
+          "brier": 0.22087950028491934,
+          "logLoss": 0.6320438208804818,
+          "accuracy": 0.6437546193643755
+        }
+      },
+      "holdout": {
+        "current": {
+          "n": 5307,
+          "brier": 0.21740160291827546,
+          "logLoss": 0.6241234865876586,
+          "accuracy": 0.649896363293763
+        },
+        "league": {
+          "n": 5307,
+          "brier": 0.21740160291827546,
+          "logLoss": 0.6241234865876586,
+          "accuracy": 0.649896363293763
+        },
+        "blend": {
+          "n": 5307,
+          "brier": 0.21832564685726188,
+          "logLoss": 0.6263464353349818,
+          "accuracy": 0.6468814772941398
+        }
+      },
+      "selectedOnValidation": "blend",
+      "adopted": "current",
+      "holdoutBrierDifference95": {
+        "method": "paired league-week block bootstrap",
+        "iterations": 2000,
+        "blocks": 179,
+        "lower": 0.00014045119610069405,
+        "upper": 0.0016949584047925403
+      },
+      "uniqueHoldoutMatches": 1769,
+      "perLeague": {
+        "E0": {
+          "current": {
+            "n": 990,
+            "brier": 0.21209138354416066,
+            "logLoss": 0.6123966800172418,
+            "accuracy": 0.6535353535353535
+          },
+          "league": {
+            "n": 990,
+            "brier": 0.21209138354416066,
+            "logLoss": 0.6123966800172418,
+            "accuracy": 0.6535353535353535
+          },
+          "blend": {
+            "n": 990,
+            "brier": 0.21302605717036166,
+            "logLoss": 0.614763579035043,
+            "accuracy": 0.6606060606060606
+          }
+        },
+        "D1": {
+          "current": {
+            "n": 783,
+            "brier": 0.21285744996075284,
+            "logLoss": 0.6142192584115366,
+            "accuracy": 0.6666666666666666
+          },
+          "league": {
+            "n": 783,
+            "brier": 0.21285744996075284,
+            "logLoss": 0.6142192584115366,
+            "accuracy": 0.6666666666666666
+          },
+          "blend": {
+            "n": 783,
+            "brier": 0.2135807077150613,
+            "logLoss": 0.6160790375229684,
+            "accuracy": 0.6551724137931034
+          }
+        },
+        "I1": {
+          "current": {
+            "n": 990,
+            "brier": 0.20667517327446755,
+            "logLoss": 0.6008186418744279,
+            "accuracy": 0.6797979797979798
+          },
+          "league": {
+            "n": 990,
+            "brier": 0.20667517327446755,
+            "logLoss": 0.6008186418744279,
+            "accuracy": 0.6797979797979798
+          },
+          "blend": {
+            "n": 990,
+            "brier": 0.20645524292779224,
+            "logLoss": 0.6007007411369775,
+            "accuracy": 0.6787878787878788
+          }
+        },
+        "SP1": {
+          "current": {
+            "n": 987,
+            "brier": 0.23848697454945994,
+            "logLoss": 0.6705749732546198,
+            "accuracy": 0.5957446808510638
+          },
+          "league": {
+            "n": 987,
+            "brier": 0.23848697454945994,
+            "logLoss": 0.6705749732546198,
+            "accuracy": 0.5957446808510638
+          },
+          "blend": {
+            "n": 987,
+            "brier": 0.23904247214189336,
+            "logLoss": 0.6718623912715052,
+            "accuracy": 0.5947315096251267
+          }
+        },
+        "F1": {
+          "current": {
+            "n": 783,
+            "brier": 0.20364492907662884,
+            "logLoss": 0.5929042968296876,
+            "accuracy": 0.6807151979565773
+          },
+          "league": {
+            "n": 783,
+            "brier": 0.20364492907662884,
+            "logLoss": 0.5929042968296876,
+            "accuracy": 0.6807151979565773
+          },
+          "blend": {
+            "n": 783,
+            "brier": 0.2051781903050455,
+            "logLoss": 0.5962043833875583,
+            "accuracy": 0.6717752234993615
+          }
+        },
+        "T1": {
+          "current": {
+            "n": 774,
+            "brier": 0.22953928781686672,
+            "logLoss": 0.6512983621340499,
+            "accuracy": 0.627906976744186
+          },
+          "league": {
+            "n": 774,
+            "brier": 0.22953928781686672,
+            "logLoss": 0.6512983621340499,
+            "accuracy": 0.627906976744186
+          },
+          "blend": {
+            "n": 774,
+            "brier": 0.23196974627974312,
+            "logLoss": 0.6568020111040414,
+            "accuracy": 0.6214470284237726
+          }
+        }
+      }
+    }
+  }
+}
